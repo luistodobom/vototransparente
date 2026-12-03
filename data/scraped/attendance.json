@@ -87076,14 +87076,6 @@
      "status_text": "Ausência em Missão Parlamentar (AMP)"
     },
     {
-     "id": "6706",
-     "name": "Miguel Matos",
-     "party": "PS",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
-    },
-    {
      "id": "2071",
      "name": "Miguel Santos",
      "party": "PSD",
@@ -87167,7 +87159,7 @@
    "bid": "387369",
    "meeting": "20",
    "n_deputies": 230,
-   "n_present": 206,
+   "n_present": 207,
    "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387369",
    "type": "Ordinária"
   },
@@ -87216,14 +87208,6 @@
      "status_text": "Falta"
     },
     {
-     "id": "1458",
-     "name": "Carlos Alberto Gonçalves",
-     "party": "PSD",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
-    },
-    {
      "id": "162",
      "name": "Edite Estrela",
      "party": "PS",
@@ -87259,9 +87243,9 @@
      "id": "4452",
      "name": "Isabel Alves Moreira",
      "party": "PS",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Doença",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "9149",
@@ -87339,7 +87323,7 @@
    "bid": "387371",
    "meeting": "22",
    "n_deputies": 230,
-   "n_present": 213,
+   "n_present": 214,
    "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387371",
    "type": "Solene"
   }
