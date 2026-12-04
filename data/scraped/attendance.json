@@ -86770,14 +86770,6 @@
      "status_text": "Ausência em Missão Parlamentar (AMP)"
     },
     {
-     "id": "7948",
-     "name": "Carlos Barbosa",
-     "party": "CH",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
-    },
-    {
      "id": "7890",
      "name": "Cristina Vieira Henriques",
      "party": "CH",
@@ -86965,7 +86957,7 @@
    "bid": "387368",
    "meeting": "19",
    "n_deputies": 230,
-   "n_present": 204,
+   "n_present": 205,
    "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387368",
    "type": "Ordinária"
   },
@@ -87135,9 +87127,9 @@
      "id": "7337",
      "name": "Rui Tavares",
      "party": "L",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Dificuldades de transportes",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "5749",
@@ -87146,20 +87138,12 @@
      "reason": "Doença",
      "status": "FJ",
      "status_text": "Falta Justificada (FJ)"
-    },
-    {
-     "id": "2445",
-     "name": "Tiago Barbosa Ribeiro",
-     "party": "PS",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
     }
    ],
    "bid": "387369",
    "meeting": "20",
    "n_deputies": 230,
-   "n_present": 207,
+   "n_present": 208,
    "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387369",
    "type": "Ordinária"
   },
@@ -87251,9 +87235,9 @@
      "id": "9149",
      "name": "Joana Seabra",
      "party": "PSD",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Motivo justificado",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "2209",
@@ -87283,9 +87267,9 @@
      "id": "7504",
      "name": "Paulo Edson Cunha",
      "party": "PSD",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "8719",
@@ -87315,9 +87299,9 @@
      "id": "7731",
      "name": "Ricardo Lima",
      "party": "PS",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     }
    ],
    "bid": "387371",
@@ -87326,6 +87310,312 @@
    "n_present": 214,
    "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387371",
    "type": "Solene"
+  },
+  "2026-12-02": {
+   "absent": [
+    {
+     "id": "817",
+     "name": "Alfredo Maia",
+     "party": "PCP",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "6050",
+     "name": "André Pinotes Batista",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "8230",
+     "name": "André Rijo",
+     "party": "PS",
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "8783",
+     "name": "Carlos Silva Santiago",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "9483",
+     "name": "Dália Miranda",
+     "party": "PS",
+     "reason": "Trabalho Parlamentar",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "8863",
+     "name": "Dulcineia Catarina Moura",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8465",
+     "name": "Eliseu Neves",
+     "party": "CH",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "4186",
+     "name": "Eurídice Pereira",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8476",
+     "name": "Eva Brás Pinho",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "9332",
+     "name": "Eva Cruzeiro",
+     "party": "PS",
+     "reason": "Assistência à família",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "7359",
+     "name": "Francisco Figueira",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "9331",
+     "name": "Frederico Francisco",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "8551",
+     "name": "Idalina Durães",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "2885",
+     "name": "Joana Lima",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "9149",
+     "name": "Joana Seabra",
+     "party": "PSD",
+     "reason": "Motivo justificado",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "1657",
+     "name": "João Pinho de Almeida",
+     "party": "CDS-PP",
+     "reason": "Doença",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "7330",
+     "name": "Jorge Galveias",
+     "party": "CH",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "2105",
+     "name": "José Luís Carneiro",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "2061",
+     "name": "José Pedro Aguiar-Branco",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "5677",
+     "name": "Luís Graça",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "4484",
+     "name": "Marco Claudino",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "5841",
+     "name": "Miguel Cabrita",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "6878",
+     "name": "Nuno Fazenda",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8693",
+     "name": "Nuno Gabriel",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "7355",
+     "name": "Patrícia Carvalho",
+     "party": "CH",
+     "reason": "Motivo justificado",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "3918",
+     "name": "Paula Cardoso",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "9357",
+     "name": "Paulo Lopes Marcelo",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "6178",
+     "name": "Paulo Neves",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "8723",
+     "name": "Paulo Núncio",
+     "party": "CDS-PP",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "7346",
+     "name": "Pedro Correia",
+     "party": "CH",
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "1992",
+     "name": "Pedro Roque",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "7586",
+     "name": "Ricardo Carlos",
+     "party": "PSD",
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "8916",
+     "name": "Ricardo Carvalho",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "8918",
+     "name": "Ricardo Dias Pinto",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "7731",
+     "name": "Ricardo Lima",
+     "party": "PS",
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "9543",
+     "name": "Ricardo Lopes Reis",
+     "party": "CH",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "7369",
+     "name": "Vanessa Barata",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    }
+   ],
+   "bid": "387553",
+   "meeting": "23",
+   "n_deputies": 230,
+   "n_present": 193,
+   "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387553",
+   "type": "Ordinária"
   }
  }
 }

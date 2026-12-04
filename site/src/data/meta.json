@@ -116,137 +116,137 @@
  "categories": {
   "saude": {
    "label": "Saúde",
-   "count": 1373
+   "count": 1643
   },
   "educacao": {
    "label": "Educação",
-   "count": 769
+   "count": 934
   },
   "habitacao": {
    "label": "Habitação",
-   "count": 608
+   "count": 710
   },
   "economia": {
    "label": "Economia e Finanças",
-   "count": 1669
+   "count": 1937
   },
   "fiscalidade": {
    "label": "Impostos",
-   "count": 76
+   "count": 198
   },
   "trabalho": {
    "label": "Trabalho e Segurança Social",
-   "count": 1281
+   "count": 1628
   },
   "justica": {
    "label": "Justiça",
-   "count": 1065
+   "count": 1231
   },
   "seguranca": {
    "label": "Segurança e Proteção Civil",
-   "count": 39
+   "count": 233
   },
   "defesa": {
    "label": "Defesa",
-   "count": 148
+   "count": 189
   },
   "ambiente": {
    "label": "Ambiente e Clima",
-   "count": 802
+   "count": 929
   },
   "energia": {
    "label": "Energia",
-   "count": 241
+   "count": 300
   },
   "agricultura": {
    "label": "Agricultura, Pescas e Mar",
-   "count": 41
+   "count": 126
   },
   "transportes": {
    "label": "Transportes e Infraestruturas",
-   "count": 364
+   "count": 494
   },
   "cultura": {
    "label": "Cultura e Património",
-   "count": 45
+   "count": 112
   },
   "desporto": {
    "label": "Desporto e Juventude",
-   "count": 16
+   "count": 27
   },
   "ciencia": {
    "label": "Ciência, Tecnologia e Digital",
-   "count": 251
+   "count": 311
   },
   "administracao": {
    "label": "Administração Pública e Estado",
-   "count": 96
+   "count": 338
   },
   "instituicoes": {
    "label": "Instituições, Constituição e Eleições",
-   "count": 104
+   "count": 249
   },
   "internacional": {
    "label": "Assuntos Europeus e Internacionais",
-   "count": 391
+   "count": 586
   },
   "direitos": {
    "label": "Direitos, Liberdades e Igualdade",
-   "count": 124
+   "count": 399
   },
   "imigracao": {
    "label": "Imigração",
-   "count": 18
+   "count": 57
   },
   "territorio": {
    "label": "Regiões, Autarquias e Território",
-   "count": 119
+   "count": 360
   },
   "animais": {
    "label": "Animais",
-   "count": 47
+   "count": 89
   },
   "comunicacao": {
    "label": "Comunicação Social",
-   "count": 27
+   "count": 55
   },
   "familia": {
    "label": "Família e Ação Social",
-   "count": 112
+   "count": 355
   },
   "consumidores": {
    "label": "Consumidores e Concorrência",
-   "count": 70
+   "count": 176
   }
  },
  "types": {
   "projeto-lei": {
    "label": "Projeto de Lei",
-   "count": 1797
+   "count": 2291
   },
   "proposta-lei": {
    "label": "Proposta de Lei",
-   "count": 230
+   "count": 307
   },
   "projeto-resolucao": {
    "label": "Projeto de Resolução",
-   "count": 2489
+   "count": 3400
   },
   "proposta-resolucao": {
    "label": "Proposta de Resolução",
-   "count": 61
+   "count": 79
   },
   "projeto-deliberacao": {
    "label": "Projeto de Deliberação",
-   "count": 52
+   "count": 81
   },
   "apreciacao-parlamentar": {
    "label": "Apreciação Parlamentar",
-   "count": 24
+   "count": 29
   },
   "inquerito-parlamentar": {
    "label": "Inquérito Parlamentar",
-   "count": 22
+   "count": 31
   },
   "revisao-constitucional": {
    "label": "Projeto de Revisão Constitucional",
@@ -258,23 +258,23 @@
   }
  },
  "stats": {
-  "initiatives": 4693,
-  "votes": 7928,
-  "summarized": 4693,
+  "initiatives": 6236,
+  "votes": 9976,
+  "summarized": 6236,
   "byStatus": {
-   "aprovado": 2094,
-   "em_curso": 120,
-   "rejeitado": 2479
+   "aprovado": 2785,
+   "rejeitado": 3269,
+   "em_curso": 182
   },
   "byLeg": {
-   "XVII": 105,
+   "XVII": 1648,
    "XVI": 973,
    "XV": 1590,
    "XIV": 2025
   }
  },
  "sources": {
-  "generated": "2026-12-03T05:26Z",
+  "generated": "2026-12-04T06:12Z",
   "files": [
    {
     "label": "Iniciativas — XIV Legislatura (dados abertos)",
@@ -336,25 +336,25 @@
     "label": "Iniciativas — XVII Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
     "file": "IniciativasXVII.json",
-    "retrieved": "2026-12-03T05:22Z",
-    "bytes": 4607786,
-    "sha256": "0748377d3974831908fd732ba7b9f06337a98f55d4f7ab495a58daf6b57bc955"
+    "retrieved": "2026-12-04T06:10Z",
+    "bytes": 107076689,
+    "sha256": "d78e7767452f56a8e06c4e654a2bf602e3c1d3cbc32af779e58503bc95d0b9c8"
    },
    {
     "label": "Informação Base — deputados da XVII Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
     "file": "InformacaoBaseXVII.json",
-    "retrieved": "2026-12-03T05:22Z",
+    "retrieved": "2026-12-04T06:10Z",
     "bytes": 566037,
-    "sha256": "2709017bf28b2732dad032c82a9daccc414e17423899b5c83c8ab5c6f4b1245d"
+    "sha256": "d8efce9de6f0c9e78c230ff084f990b06cb9a8d26420d5c0ed2782883586479d"
    },
    {
-    "label": "Registo de presenças nas reuniões plenárias (626 reuniões)",
+    "label": "Registo de presenças nas reuniões plenárias (627 reuniões)",
     "page": "https://www.parlamento.pt/DeputadoGP/Paginas/reunioesplenarias.aspx",
     "file": "attendance.json",
-    "retrieved": "2026-12-03T05:26Z",
-    "bytes": 2037508,
-    "sha256": "92c26241c637f379c96ce9c766321cd7f527e6ea19029845ddb89121ae352120"
+    "retrieved": "2026-12-04T06:12Z",
+    "bytes": 2044720,
+    "sha256": "e7d542cf2a4501a6514d4d3bc7c207b666b1e38f3401630c129d0973c50e6d23"
    }
   ],
   "summaries": 6236
