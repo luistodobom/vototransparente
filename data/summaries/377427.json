@@ -1,0 +1,43 @@
+{
+ "short_title": "Eleição dos presidentes das Unidades Locais de Saúde",
+ "summary": "O Projeto de Lei do LIVRE altera o Estatuto do Serviço Nacional de Saúde (SNS) para substituir a nomeação governamental direta dos presidentes dos conselhos de administração das Unidades Locais de Saúde (ULS) por um modelo eleitoral. O procedimento começa com um concurso aberto pela Direção Executiva do SNS, seguindo-se a pré-seleção de três finalistas pela Comissão de Recrutamento e Seleção para a Administração Pública (CReSAP). Posteriormente, os trabalhadores com contrato de trabalho com a respetiva ULS elegem, por voto direto, o presidente, cabendo ao membro do Governo responsável pela Saúde formalizar a nomeação do candidato mais votado. O presidente eleito passa também a designar até dois diretores-clínicos e um enfermeiro-diretor. Além disso, a dissolução do conselho de administração passa a exigir um parecer prévio, não vinculativo, do conselho consultivo da instituição, após audição dos diretores de serviço. O Governo dispõe de 90 dias para regulamentar o processo eleitoral.",
+ "key_points": [
+  "Retira ao Governo e à Direção Executiva do SNS a escolha discricionária dos presidentes dos conselhos de administração das Unidades Locais de Saúde (ULS).",
+  "Cria um concurso público conduzido pela Direção Executiva do SNS, cabendo à CReSAP selecionar três candidatos finalistas.",
+  "Atribui aos trabalhadores com contrato de trabalho com a ULS o direito de eleger o presidente por sufrágio direto, sendo o vencedor nomeado pelo ministro da Saúde.",
+  "Confere ao presidente eleito o poder de designar até dois diretores-clínicos e um enfermeiro-diretor.",
+  "Obriga à emissão de um parecer prévio não vinculativo do conselho consultivo, ouvidos os diretores de serviço, antes de qualquer dissolução do conselho de administração.",
+  "Estabelece um prazo de 90 dias para o Governo regulamentar o procedimento eleitoral."
+ ],
+ "plain_language": "Atualmente, é o Governo quem escolhe os líderes das Unidades Locais de Saúde (ULS), que juntam hospitais e centros de saúde públicos. Este projeto propõe que esses presidentes passem a ser escolhidos em parte por quem lá trabalha. Primeiro, abre-se um concurso e uma entidade pública independente escolhe os três melhores candidatos. Depois, todos os trabalhadores com contrato naquela unidade votam para escolher o vencedor, que o Governo tem de nomear. O novo presidente escolhe depois a sua equipa clínica principal. Além disso, antes de o Governo poder demitir uma administração, terá de ouvir a própria instituição.",
+ "context": "O LIVRE aponta a instabilidade e a alegada partidarização das administrações do SNS, referindo que, desde abril de 2024, o Governo escolheu presidentes em 27 das 39 ULS, dois terços com ligações partidárias ao Executivo. Cita as demissões de novembro de 2026 no Algarve e na Região de Aveiro — esta após detenção por suspeitas de corrupção e alegada interferência na CReSAP —, bem como piores resultados assistenciais e contestação local. O proponente defende que a eleição pelos trabalhadores reforçará a transparência, a estabilidade institucional e a adequação da gestão às necessidades reais.",
+ "analysis": "A proposta combina o crivo técnico da CReSAP com participação dos trabalhadores e introduz um contrapeso local contra exonerações abruptas. Porém, apresenta fragilidades relevantes. Embora o preâmbulo aponte suspeitas de interferência na CReSAP, o projeto mantém-na como filtro único dos finalistas sem reforçar o seu escrutínio. Existem também lacunas legais: o articulado não define quem nomeia os restantes vogais do conselho de administração além dos diretores clínicos e do enfermeiro-diretor, nem esclarece se a «maioria dos votos» entre três candidatos é relativa ou absoluta. Adicionalmente, a entrada em vigor no dia seguinte, antes da regulamentação em 90 dias, arrisca bloquear nomeações em falta. Por fim, eleições internas podem gerar riscos de corporativismo e dificultar a responsabilização perante a tutela pública.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O projeto não prevê dotações orçamentais nem alterações remuneratórias, tendo um caráter essencialmente organizativo. Contudo, a realização regular de processos concursais e de eleições diretas nas várias ULS poderá gerar custos administrativos não quantificados no documento."
+ },
+ "affected": [
+  "trabalhadores das Unidades Locais de Saúde",
+  "conselhos de administração das ULS",
+  "Direção Executiva do SNS",
+  "utentes do Serviço Nacional de Saúde"
+ ],
+ "categories": [
+  "saude",
+  "administracao"
+ ],
+ "tags": [
+  "unidades locais de saúde",
+  "serviço nacional de saúde",
+  "gestão hospitalar",
+  "cresap",
+  "eleições"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "gemini-4-hydrogen",
+  "prompt_version": 1,
+  "source": "pdf",
+  "generated": "2026-12-05"
+ }
+}

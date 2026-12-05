@@ -1,0 +1,42 @@
+{
+ "short_title": "Profissionalização da gestão dos hospitais e Unidades Locais de Saúde",
+ "summary": "O Projeto de Resolução recomenda ao Governo medidas para reforçar a qualificação técnica e a estabilidade dos Conselhos de Administração dos hospitais EPE e das Unidades Locais de Saúde (ULS). Por se tratar de um projeto de resolução, não tem força de lei vinculativa. Concretamente, propõe que o Governo avalie o atual modelo de governação desde a entrada em vigor do Estatuto do SNS e divulgue o respetivo relatório em 90 dias. Recomenda ainda que a Direção Executiva do SNS defina um Modelo Nacional de Competências para Dirigentes e que seja criada uma Comissão Setorial de Avaliação para a Saúde junto da CReSAP. Por fim, sugere alterar o Estatuto do SNS para exigir que pelo menos dois membros do conselho de administração das ULS tenham experiência de gestão em saúde ou carreira de Administração Hospitalar, fixando mandatos de três anos, renováveis até três vezes e dependentes de objetivos.",
+ "key_points": [
+  "Avaliar o modelo de governação das ULS e hospitais EPE, com foco nas qualificações dos administradores, entregando um relatório público em 90 dias.",
+  "Definir um Modelo Nacional de Competências para Dirigentes do SNS através da Direção Executiva, incluindo requisitos formativos e percursos profissionais.",
+  "Criar uma Comissão Setorial de Avaliação para a Saúde junto da CReSAP para avaliar currículos, competências e adequação dos candidatos.",
+  "Alterar o Estatuto do SNS para garantir que pelo menos dois membros da administração das ULS tenham carreira de Administração Hospitalar com três anos de gestão no SNS ou sete anos de gestão na saúde.",
+  "Estabelecer mandatos preferencialmente de três anos, renováveis até três vezes, condicionando a permanência ao cumprimento dos objetivos de gestão definidos."
+ ],
+ "plain_language": "Esta iniciativa é uma recomendação do Parlamento ao Governo e não obriga a mudanças imediatas na lei. Propõe que as equipas que administram os hospitais públicos e os centros de saúde tenham mais experiência técnica e estabilidade. Para isso, sugere avaliar como estas entidades têm sido geridas, criar regras claras sobre as competências exigidas aos dirigentes e criar uma comissão independente para avaliar os candidatos. Além disso, recomenda alterar a lei para que pelo menos dois administradores tenham experiência comprovada em gestão na saúde e mandatos ligados ao cumprimento de metas.",
+ "context": "O proponente argumenta que a generalização das Unidades Locais de Saúde aumentou a complexidade da gestão, ao reunir hospitais e cuidados primários numa só entidade. Sustenta que ciclos políticos curtos e mudanças de tutela exigem memória institucional e conhecimento técnico contínuo, assegurados por profissionais com percurso no Serviço Nacional de Saúde. Rejeita ainda eleições internas para os órgãos de gestão, apontando riscos de politização e fragmentação organizacional, defendendo antes processos de seleção públicos e transparentes.",
+ "analysis": "A iniciativa tem como ponto forte propor critérios objetivos de qualificação, avaliação prévia do modelo vigente em 90 dias e escrutínio técnico junto da CReSAP (comissão de recrutamento da administração pública), além de associar mandatos ao cumprimento de objetivos. Contudo, apresenta fragilidades. Sendo um projeto de resolução, não vincula o Governo nem define prazos para a alteração legal ou criação da comissão setorial. Há também inconsistências internas: a justificação destaca a integração obrigatória da carreira de Administração Hospitalar, mas o texto recomendatório permite cumprir o requisito apenas com sete anos de experiência em gestão na saúde; além disso, o título abrange hospitais EPE, mas o ponto cinco refere apenas as ULS. A exigência de sete anos pode ainda restringir o universo de candidatos disponíveis.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "Por ser uma recomendação sem força vinculativa e não apresentar estimativas financeiras, o impacto orçamental é incerto. A eventual criação de uma comissão setorial junto da CReSAP e a realização do estudo de avaliação poderão gerar custos administrativos não quantificados no documento."
+ },
+ "affected": [
+  "membros dos Conselhos de Administração do SNS",
+  "administradores hospitalares",
+  "candidatos a cargos dirigentes na saúde",
+  "CReSAP e Direção Executiva do SNS"
+ ],
+ "categories": [
+  "saude",
+  "administracao"
+ ],
+ "tags": [
+  "sns",
+  "unidades locais de saúde",
+  "gestão hospitalar",
+  "cresap",
+  "administração pública"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "gemini-4-hydrogen",
+  "prompt_version": 1,
+  "source": "pdf",
+  "generated": "2026-12-05"
+ }
+}

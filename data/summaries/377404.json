@@ -1,0 +1,42 @@
+{
+ "short_title": "Escolha de dirigentes por concurso e eleição no Serviço Nacional de Saúde",
+ "summary": "O Projeto de Lei n.º 825/XVII/2.ª, apresentado pelo PCP, altera o Estatuto do Serviço Nacional de Saúde (Decreto-Lei n.º 52/2022) para modificar a forma de designação dos conselhos de administração dos estabelecimentos constituídos como entidades públicas empresariais. Propõe que os presidentes passem a ser recrutados por concurso público, aberto a licenciados há mais de dez anos, vinculados ou não à Administração Pública, segundo o Estatuto do Pessoal Dirigente. Os diretores clínicos e enfermeiros-diretores passam a ser eleitos pelos seus pares, de entre médicos assistentes graduados ou graduados seniores e enfermeiros especialistas ou gestores vinculados há mais de seis meses à instituição. O diploma retira ainda a obrigatoriedade de um vogal indicado pelo Ministério das Finanças, mantém os restantes vogais com exigência de formação em Administração ou Gestão, impede a renovação dos atuais mandatos e fixa um prazo de 60 dias para o Governo regulamentar as eleições.",
+ "key_points": [
+  "Os presidentes dos conselhos de administração das unidades E. P. E. do SNS passam a ser recrutados por concurso público, entre licenciados há mais de dez anos, dentro ou fora da Administração Pública.",
+  "Os diretores clínicos e os enfermeiros-diretores são eleitos pelos seus pares, de entre médicos assistentes graduados ou seniores e enfermeiros especialistas ou gestores com mais de seis meses de vínculo à instituição.",
+  "É eliminada a obrigatoriedade de o conselho de administração integrar um vogal indicado pelo Ministério das Finanças.",
+  "Os restantes vogais mantêm a forma de designação atual, mas passam a ter de possuir formação em Administração ou Gestão, preferencialmente na área da saúde, além dos requisitos do Estatuto do Gestor Público.",
+  "Os atuais administradores mantêm-se em funções até ao fim do mandato sem possibilidade de renovação, cabendo ao Governo regulamentar o processo eleitoral no prazo de 60 dias."
+ ],
+ "plain_language": "Atualmente, o Governo escolhe diretamente os responsáveis que gerem os hospitais e centros de saúde públicos. Este projeto de lei quer mudar essa regra. Se for aprovado, o presidente da administração de cada unidade passa a ser escolhido através de um concurso público aberto a candidatos qualificados, em vez de ser uma nomeação política. Além disso, quem lidera os médicos e os enfermeiros na administração passa a ser eleito pelos próprios colegas da instituição. O Ministério das Finanças deixa também de ter lugar obrigatório nestas administrações, mantendo os atuais administradores os seus lugares apenas até terminarem o mandato.",
+ "context": "O PCP sustenta que a gestão do SNS tem sido prejudicada por subfinanciamento, falta de autonomia e nomeações governamentais pouco transparentes, alegando critérios de filiação partidária em mais de 200 designações recentes e sucessivas substituições. Aponta ainda que a nomeação em cascata de diretores clínicos e enfermeiros-diretores sem reconhecimento dos pares desagrega as equipas e leva profissionais a abandonar o serviço público. Considera também desajustado o controlo exercido pelo Ministério das Finanças nos conselhos de administração.",
+ "analysis": "A iniciativa apresenta como ponto positivo a tentativa de reduzir a discricionariedade política na gestão hospitalar, promovendo critérios técnicos no recrutamento dos presidentes e maior legitimidade interna para as direções clínica e de enfermagem. Contudo, o modelo comporta riscos práticos. Um conselho de administração misto, com um presidente selecionado por concurso, dirigentes eleitos pelos trabalhadores e vogais nomeados pelo Governo ou entidades intermunicipais, pode gerar bloqueios ou falta de coesão estratégica. Além disso, as eleições entre pares podem favorecer dinâmicas corporativas e deixam de fora outros profissionais de saúde, apesar de a exposição de motivos admitir essa hipótese no futuro. A saída do representante das Finanças pode enfraquecer a articulação orçamental, e o texto não define regras mínimas para o processo eleitoral, delegando-as totalmente no Governo num prazo curto de 60 dias.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "A proposta altera apenas o método de escolha e os requisitos dos membros dos conselhos de administração, sem criar novos cargos nem alterar remunerações. A realização de concursos públicos e eleições internas poderá envolver custos administrativos residuais não quantificados no diploma."
+ },
+ "affected": [
+  "membros dos conselhos de administração do SNS",
+  "médicos do SNS",
+  "enfermeiros do SNS",
+  "utentes do SNS"
+ ],
+ "categories": [
+  "saude",
+  "administracao"
+ ],
+ "tags": [
+  "sns",
+  "gestão hospitalar",
+  "concurso público",
+  "direção clínica",
+  "administração pública"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "gemini-4-hydrogen",
+  "prompt_version": 1,
+  "source": "pdf",
+  "generated": "2026-12-05"
+ }
+}

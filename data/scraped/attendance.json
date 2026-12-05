@@ -86563,9 +86563,9 @@
      "id": "6050",
      "name": "André Pinotes Batista",
      "party": "PS",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Assistência à família",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "1713",
@@ -87187,9 +87187,9 @@
      "id": "6050",
      "name": "André Pinotes Batista",
      "party": "PS",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Assistência à família",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "162",
@@ -87325,9 +87325,9 @@
      "id": "6050",
      "name": "André Pinotes Batista",
      "party": "PS",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Doença",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "8230",
@@ -87381,9 +87381,9 @@
      "id": "8476",
      "name": "Eva Brás Pinho",
      "party": "PSD",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Trabalho Parlamentar",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "9332",
@@ -87405,9 +87405,9 @@
      "id": "9331",
      "name": "Frederico Francisco",
      "party": "PS",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Assistência à família",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "8551",
@@ -87525,17 +87525,9 @@
      "id": "9357",
      "name": "Paulo Lopes Marcelo",
      "party": "PSD",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
-    },
-    {
-     "id": "6178",
-     "name": "Paulo Neves",
-     "party": "PSD",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Trabalho Parlamentar",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "8723",
@@ -87613,8 +87605,348 @@
    "bid": "387553",
    "meeting": "23",
    "n_deputies": 230,
-   "n_present": 193,
+   "n_present": 194,
    "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387553",
+   "type": "Ordinária"
+  },
+  "2026-12-03": {
+   "absent": [
+    {
+     "id": "8783",
+     "name": "Carlos Silva Santiago",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8863",
+     "name": "Dulcineia Catarina Moura",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8476",
+     "name": "Eva Brás Pinho",
+     "party": "PSD",
+     "reason": "Trabalho Parlamentar",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "7359",
+     "name": "Francisco Figueira",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "7358",
+     "name": "João Paulo Graça",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "2061",
+     "name": "José Pedro Aguiar-Branco",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "5677",
+     "name": "Luís Graça",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "4328",
+     "name": "Maurício Marques",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "6878",
+     "name": "Nuno Fazenda",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "3918",
+     "name": "Paula Cardoso",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "9357",
+     "name": "Paulo Lopes Marcelo",
+     "party": "PSD",
+     "reason": "Trabalho Parlamentar",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "8916",
+     "name": "Ricardo Carvalho",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "8918",
+     "name": "Ricardo Dias Pinto",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "6081",
+     "name": "Sonia dos Reis",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "1897",
+     "name": "Teresa Morais",
+     "party": "PSD",
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    }
+   ],
+   "bid": "387554",
+   "meeting": "24",
+   "n_deputies": 230,
+   "n_present": 215,
+   "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387554",
+   "type": "Ordinária"
+  },
+  "2026-12-04": {
+   "absent": [
+    {
+     "id": "7240",
+     "name": "Alexandre Poço",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "4396",
+     "name": "Andreia Neto",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "1458",
+     "name": "Carlos Alberto Gonçalves",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "8783",
+     "name": "Carlos Silva Santiago",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "5852",
+     "name": "Davide Amado",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "7359",
+     "name": "Francisco Figueira",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "8525",
+     "name": "Gonçalo Valente",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "4300",
+     "name": "Hugo Soares",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "7408",
+     "name": "João Pedro Louro",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "4405",
+     "name": "João Torres",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "77",
+     "name": "José Cesário",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "7396",
+     "name": "José Dotti",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "5677",
+     "name": "Luís Graça",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "4328",
+     "name": "Maurício Marques",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "9428",
+     "name": "Miguel Rangel",
+     "party": "IL",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "6878",
+     "name": "Nuno Fazenda",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "9409",
+     "name": "Patrícia Nascimento",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "3918",
+     "name": "Paula Cardoso",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "7504",
+     "name": "Paulo Edson Cunha",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "7346",
+     "name": "Pedro Correia",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "416",
+     "name": "Pedro do Carmo",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "2106",
+     "name": "Regina Bastos",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "8916",
+     "name": "Ricardo Carvalho",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "8918",
+     "name": "Ricardo Dias Pinto",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    },
+    {
+     "id": "2445",
+     "name": "Tiago Barbosa Ribeiro",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta ao Quórum de Votação",
+     "status_text": "Falta ao Quórum de Votação"
+    }
+   ],
+   "bid": "387556",
+   "meeting": "25",
+   "n_deputies": 230,
+   "n_present": 205,
+   "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387556",
    "type": "Ordinária"
   }
  }

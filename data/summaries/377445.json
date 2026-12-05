@@ -1,0 +1,45 @@
+{
+ "short_title": "Concurso obrigatório para administrações de hospitais e ULS do SNS",
+ "summary": "O Projeto de Lei estabelece o procedimento concursal obrigatório, conduzido pela Comissão de Recrutamento e Seleção para a Administração Pública (CReSAP), como regra para escolher os membros dos conselhos de administração e conselhos diretivos das unidades locais de saúde, hospitais e institutos de oncologia do Serviço Nacional de Saúde (SNS). Os concursos passam a abrir oficiosamente seis meses antes do fim de cada mandato, com requisitos mínimos de habilitações e experiência e um júri que inclui peritos sorteados e um representante do conselho consultivo local. Os finalistas apresentam o seu programa em sessão pública e o Conselho de Ministros fica obrigado a nomear o primeiro classificado, respeitando regras de paridade de género. Quem entra por concurso deixa de poder ser demitido por mera conveniência. A iniciativa impõe ainda regras de exclusividade, um período de impedimento de três anos após o mandato para cargos no setor privado ou fornecedores, e a apreciação obrigatória da idoneidade em caso de acusação criminal.",
+ "key_points": [
+  "Torna obrigatório o concurso público conduzido pela CReSAP para todos os cargos dos conselhos de administração e diretivos dos estabelecimentos do SNS, aberto automaticamente seis meses antes do fim dos mandatos.",
+  "Obriga o Conselho de Ministros a designar o candidato classificado em primeiro lugar no prazo de 20 dias, aplicando-se a designação automática por força da lei em caso de atraso.",
+  "Inclui no júri peritos sorteados e um membro indicado pelo conselho consultivo do estabelecimento, prevendo a apresentação pública do programa de ação pelos finalistas.",
+  "Elimina a demissão por mera conveniência para os gestores recrutados por concurso e limita as substituições internas a um máximo de 120 dias sem vantagem concursal.",
+  "Proíbe a acumulação de funções e estabelece um impedimento de três anos após o mandato para exercer cargos ou prestar consultoria em entidades privadas, sociais ou fornecedoras contratadas pelo estabelecimento.",
+  "Impõe ao Governo uma decisão fundamentada e pública em 20 dias sobre a idoneidade de administradores acusados de crimes dolosos no exercício de funções públicas."
+ ],
+ "plain_language": "Atualmente, o Governo escolhe diretamente os administradores dos hospitais públicos e a CReSAP apenas dá uma opinião que não é obrigatória, podendo também o Governo demiti-los a qualquer momento mediante indemnização. Esta proposta acaba com as nomeações políticas e obriga a que todos os administradores hospitalares sejam escolhidos por concurso público, avaliados pelo currículo, por um plano de ação apresentado em público e por entrevista. O Governo passa a ter de nomear quem ficar em primeiro lugar. Além disso, proíbe estes gestores de trabalharem para hospitais privados ou fornecedores do hospital durante o mandato e nos três anos seguintes.",
+ "context": "O Bloco de Esquerda aponta que o atual modelo permitiu a sucessivos governos nomear administradores com ligações partidárias, substituindo rapidamente dois terços das presidências das unidades locais de saúde desde 2024 e gerando instabilidade clínica e de gestão. O proponente destaca casos recentes de 2026 em Aveiro, Tâmega e Sousa e Algarve, envolvendo suspeitas judiciais, acusações criminais e falhas na resposta assistencial, para sustentar que o parecer não vinculativo da CReSAP é insuficiente para garantir mérito, imparcialidade e transparência.",
+ "analysis": "A iniciativa apresenta pontos fortes na promoção da transparência e da estabilidade institucional, ao eliminar a demissão por mera conveniência, abrir a discussão dos programas à comunidade hospitalar, combater portas giratórias com o setor privado e reduzir a margem de captura partidária na CReSAP através de peritos sorteados e júris alargados. Contudo, levanta riscos operacionais relevantes: concentrar dezenas de concursos urgentes de 90 dias na CReSAP pode gerar estrangulamentos administrativos, sobretudo porque o reforço financeiro e humano previsto só produz efeitos no Orçamento do Estado seguinte. Adicionalmente, a nomeação automática ao fim de 20 dias sem decisão governamental e a impossibilidade de exonerar gestores fora de causas tipificadas podem criar impasses políticos caso um conselho de administração perca a confiança operacional na execução da política de saúde sem violar formalmente a lei.",
+ "fiscal_impact": {
+  "direction": "misto",
+  "explanation": "A iniciativa determina que o Governo dote a CReSAP dos meios humanos e financeiros necessários para realizar os concursos, o que aumenta a despesa pública a partir do Orçamento do Estado subsequente. Em sentido inverso, elimina a exoneração por mera conveniência, que confere direito a indemnização, não sendo quantificados montantes no documento."
+ },
+ "affected": [
+  "membros dos órgãos de administração do SNS",
+  "profissionais de saúde do SNS",
+  "utentes do SNS",
+  "CReSAP",
+  "entidades privadas, sociais e fornecedores da área da saúde"
+ ],
+ "categories": [
+  "saude",
+  "administracao",
+  "instituicoes"
+ ],
+ "tags": [
+  "sns",
+  "concurso publico",
+  "cresap",
+  "gestao hospitalar",
+  "incompatibilidades"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "gemini-4-hydrogen",
+  "prompt_version": 1,
+  "source": "pdf",
+  "generated": "2026-12-05"
+ }
+}
