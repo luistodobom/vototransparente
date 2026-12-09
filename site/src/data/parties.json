@@ -911,15 +911,15 @@
     "favor": 1228,
     "total": 1698,
     "winning": 706,
-    "contra": 182,
-    "abstencao": 288
+    "abstencao": 288,
+    "contra": 182
    },
    "PCP": {
     "favor": 899,
     "total": 1696,
     "winning": 608,
-    "abstencao": 446,
-    "contra": 351
+    "contra": 351,
+    "abstencao": 446
    },
    "BE": {
     "favor": 1244,
@@ -932,15 +932,15 @@
     "favor": 1374,
     "total": 1641,
     "winning": 712,
-    "contra": 101,
-    "abstencao": 166
+    "abstencao": 166,
+    "contra": 101
    },
    "JPP": {
     "favor": 1482,
     "total": 1686,
     "winning": 762,
-    "contra": 59,
-    "abstencao": 145
+    "abstencao": 145,
+    "contra": 59
    },
    "PSD": {
     "contra": 1016,
@@ -974,8 +974,8 @@
     "abstencao": 508,
     "total": 1698,
     "winning": 890,
-    "favor": 925,
-    "contra": 265
+    "contra": 265,
+    "favor": 925
    }
   },
   "agreement": {
@@ -1167,18 +1167,6 @@
     "aprovado": 34,
     "em_curso": 4
    },
-   "L": {
-    "total": 239,
-    "rejeitado": 162,
-    "em_curso": 7,
-    "aprovado": 70
-   },
-   "BE": {
-    "total": 166,
-    "rejeitado": 140,
-    "aprovado": 24,
-    "em_curso": 2
-   },
    "JPP": {
     "total": 64,
     "rejeitado": 37,
@@ -1191,11 +1179,17 @@
     "em_curso": 10,
     "aprovado": 39
    },
-   "Governo": {
-    "total": 96,
-    "em_curso": 14,
-    "aprovado": 81,
-    "rejeitado": 1
+   "L": {
+    "total": 239,
+    "rejeitado": 162,
+    "em_curso": 7,
+    "aprovado": 70
+   },
+   "BE": {
+    "total": 166,
+    "rejeitado": 140,
+    "aprovado": 24,
+    "em_curso": 2
    },
    "PSD": {
     "total": 68,
@@ -1203,11 +1197,11 @@
     "em_curso": 8,
     "rejeitado": 1
    },
-   "PAN": {
-    "total": 225,
-    "rejeitado": 143,
-    "aprovado": 76,
-    "em_curso": 6
+   "CH": {
+    "total": 310,
+    "rejeitado": 170,
+    "aprovado": 127,
+    "em_curso": 13
    },
    "PS": {
     "total": 176,
@@ -1215,11 +1209,17 @@
     "aprovado": 112,
     "em_curso": 6
    },
-   "CH": {
-    "total": 310,
-    "aprovado": 127,
-    "rejeitado": 170,
-    "em_curso": 13
+   "PAN": {
+    "total": 225,
+    "rejeitado": 143,
+    "aprovado": 76,
+    "em_curso": 6
+   },
+   "Governo": {
+    "total": 96,
+    "em_curso": 14,
+    "aprovado": 81,
+    "rejeitado": 1
    },
    "CDS-PP": {
     "total": 65,
