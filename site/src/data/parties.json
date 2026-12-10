@@ -918,15 +918,15 @@
     "favor": 899,
     "total": 1696,
     "winning": 608,
-    "contra": 351,
-    "abstencao": 446
+    "abstencao": 446,
+    "contra": 351
    },
    "BE": {
     "favor": 1244,
     "total": 1639,
     "winning": 709,
-    "contra": 220,
-    "abstencao": 175
+    "abstencao": 175,
+    "contra": 220
    },
    "PAN": {
     "favor": 1374,
@@ -953,8 +953,8 @@
     "contra": 492,
     "total": 1699,
     "winning": 979,
-    "abstencao": 439,
-    "favor": 768
+    "favor": 768,
+    "abstencao": 439
    },
    "CDS-PP": {
     "contra": 915,
@@ -974,8 +974,8 @@
     "abstencao": 508,
     "total": 1698,
     "winning": 890,
-    "contra": 265,
-    "favor": 925
+    "favor": 925,
+    "contra": 265
    }
   },
   "agreement": {
@@ -1167,23 +1167,17 @@
     "aprovado": 34,
     "em_curso": 4
    },
-   "JPP": {
-    "total": 64,
-    "rejeitado": 37,
-    "aprovado": 26,
-    "em_curso": 1
-   },
-   "IL": {
-    "total": 116,
-    "rejeitado": 67,
-    "em_curso": 10,
-    "aprovado": 39
+   "Governo": {
+    "total": 96,
+    "aprovado": 81,
+    "em_curso": 14,
+    "rejeitado": 1
    },
    "L": {
     "total": 239,
     "rejeitado": 162,
-    "em_curso": 7,
-    "aprovado": 70
+    "aprovado": 70,
+    "em_curso": 7
    },
    "BE": {
     "total": 166,
@@ -1199,15 +1193,15 @@
    },
    "CH": {
     "total": 310,
-    "rejeitado": 170,
     "aprovado": 127,
+    "rejeitado": 170,
     "em_curso": 13
    },
-   "PS": {
-    "total": 176,
-    "rejeitado": 58,
-    "aprovado": 112,
-    "em_curso": 6
+   "IL": {
+    "total": 116,
+    "rejeitado": 67,
+    "em_curso": 10,
+    "aprovado": 39
    },
    "PAN": {
     "total": 225,
@@ -1215,16 +1209,22 @@
     "aprovado": 76,
     "em_curso": 6
    },
-   "Governo": {
-    "total": 96,
-    "em_curso": 14,
-    "aprovado": 81,
-    "rejeitado": 1
+   "PS": {
+    "total": 176,
+    "rejeitado": 58,
+    "aprovado": 112,
+    "em_curso": 6
    },
    "CDS-PP": {
     "total": 65,
     "aprovado": 59,
     "em_curso": 6
+   },
+   "JPP": {
+    "total": 64,
+    "rejeitado": 37,
+    "aprovado": 26,
+    "em_curso": 1
    }
   }
  }

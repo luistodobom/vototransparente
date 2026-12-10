@@ -87413,9 +87413,9 @@
      "id": "8551",
      "name": "Idalina Durães",
      "party": "CH",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "2885",
@@ -87833,9 +87833,9 @@
      "id": "7396",
      "name": "José Dotti",
      "party": "CH",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Motivo considerado relevante",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "5677",
@@ -87932,21 +87932,119 @@
      "reason": "Assistência à família",
      "status": "FJ",
      "status_text": "Falta Justificada (FJ)"
-    },
-    {
-     "id": "2445",
-     "name": "Tiago Barbosa Ribeiro",
-     "party": "PS",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
     }
    ],
    "bid": "387556",
    "meeting": "25",
    "n_deputies": 230,
-   "n_present": 205,
+   "n_present": 206,
    "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387556",
+   "type": "Ordinária"
+  },
+  "2026-12-09": {
+   "absent": [
+    {
+     "id": "8165",
+     "name": "Catarina Louro",
+     "party": "PS",
+     "reason": "Força Maior",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "7928",
+     "name": "Célia Freire",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "6858",
+     "name": "Diogo Pacheco de Amorim",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "4209",
+     "name": "Elza Pais",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8546",
+     "name": "Hernâni Dias",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "6857",
+     "name": "Hugo Patrício Oliveira",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "7494",
+     "name": "Irene Costa",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "7317",
+     "name": "João Antunes dos Santos",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "1657",
+     "name": "João Pinho de Almeida",
+     "party": "CDS-PP",
+     "reason": "Doença",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "77",
+     "name": "José Cesário",
+     "party": "PSD",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "9428",
+     "name": "Miguel Rangel",
+     "party": "IL",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "8719",
+     "name": "Paulo Raimundo",
+     "party": "PCP",
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    }
+   ],
+   "bid": "387558",
+   "meeting": "26",
+   "n_deputies": 230,
+   "n_present": 218,
+   "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387558",
    "type": "Ordinária"
   }
  }
