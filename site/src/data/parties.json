@@ -907,324 +907,324 @@
  },
  "XVII": {
   "votes": {
-   "L": {
-    "favor": 1197,
-    "total": 1656,
-    "winning": 687,
-    "abstencao": 284,
-    "contra": 175
-   },
-   "PCP": {
-    "favor": 878,
-    "total": 1654,
-    "winning": 594,
-    "contra": 342,
-    "abstencao": 434
+   "CH": {
+    "favor": 1031,
+    "total": 1720,
+    "winning": 936,
+    "abstencao": 400,
+    "contra": 289
    },
    "BE": {
-    "favor": 1215,
-    "total": 1597,
-    "winning": 692,
-    "contra": 214,
-    "abstencao": 168
+    "favor": 1263,
+    "total": 1660,
+    "winning": 717,
+    "contra": 221,
+    "abstencao": 176
    },
    "PAN": {
-    "favor": 1342,
-    "total": 1600,
-    "winning": 692,
-    "contra": 95,
-    "abstencao": 163
+    "favor": 1390,
+    "total": 1665,
+    "winning": 719,
+    "contra": 104,
+    "abstencao": 171
    },
    "JPP": {
-    "favor": 1446,
-    "total": 1644,
-    "winning": 745,
-    "contra": 58,
-    "abstencao": 140
+    "favor": 1498,
+    "total": 1707,
+    "winning": 769,
+    "abstencao": 150,
+    "contra": 59
    },
    "PSD": {
-    "contra": 985,
-    "total": 1657,
-    "winning": 1280,
-    "favor": 443,
-    "abstencao": 229
-   },
-   "IL": {
-    "contra": 481,
-    "total": 1657,
-    "winning": 956,
-    "favor": 746,
-    "abstencao": 430
-   },
-   "CDS-PP": {
-    "contra": 890,
-    "total": 1652,
-    "winning": 1217,
-    "favor": 476,
-    "abstencao": 286
-   },
-   "CH": {
-    "abstencao": 378,
-    "total": 1657,
-    "winning": 906,
-    "favor": 998,
-    "contra": 281
+    "contra": 1027,
+    "total": 1720,
+    "winning": 1325,
+    "favor": 451,
+    "abstencao": 242
    },
    "PS": {
-    "abstencao": 493,
-    "total": 1656,
-    "winning": 868,
-    "favor": 907,
-    "contra": 256
+    "abstencao": 521,
+    "total": 1719,
+    "winning": 895,
+    "favor": 932,
+    "contra": 266
+   },
+   "IL": {
+    "abstencao": 449,
+    "total": 1719,
+    "winning": 987,
+    "favor": 774,
+    "contra": 496
+   },
+   "L": {
+    "abstencao": 296,
+    "total": 1719,
+    "winning": 711,
+    "favor": 1239,
+    "contra": 184
+   },
+   "PCP": {
+    "abstencao": 453,
+    "total": 1717,
+    "winning": 612,
+    "favor": 910,
+    "contra": 354
+   },
+   "CDS-PP": {
+    "abstencao": 306,
+    "total": 1715,
+    "winning": 1257,
+    "contra": 925,
+    "favor": 484
    }
   },
   "agreement": {
    "BE|CDS-PP": {
-    "same": 384,
-    "total": 1592
-   },
-   "BE|CH": {
-    "same": 735,
-    "total": 1597
-   },
-   "BE|IL": {
-    "same": 604,
-    "total": 1597
-   },
-   "BE|JPP": {
-    "same": 1252,
-    "total": 1584
-   },
-   "BE|L": {
-    "same": 1314,
-    "total": 1596
-   },
-   "BE|PAN": {
-    "same": 1226,
-    "total": 1540
-   },
-   "BE|PCP": {
-    "same": 1127,
-    "total": 1594
-   },
-   "BE|PS": {
-    "same": 963,
-    "total": 1596
-   },
-   "BE|PSD": {
-    "same": 402,
-    "total": 1597
-   },
-   "CDS-PP|CH": {
-    "same": 659,
-    "total": 1652
-   },
-   "CDS-PP|IL": {
-    "same": 901,
-    "total": 1652
-   },
-   "CDS-PP|JPP": {
-    "same": 428,
-    "total": 1639
-   },
-   "CDS-PP|L": {
-    "same": 455,
-    "total": 1651
-   },
-   "CDS-PP|PAN": {
-    "same": 398,
-    "total": 1600
-   },
-   "CDS-PP|PCP": {
-    "same": 435,
-    "total": 1649
-   },
-   "CDS-PP|PS": {
-    "same": 552,
-    "total": 1651
-   },
-   "CDS-PP|PSD": {
-    "same": 1483,
-    "total": 1652
-   },
-   "CH|IL": {
-    "same": 825,
-    "total": 1657
-   },
-   "CH|JPP": {
-    "same": 907,
-    "total": 1644
-   },
-   "CH|L": {
-    "same": 678,
-    "total": 1656
-   },
-   "CH|PAN": {
-    "same": 847,
-    "total": 1600
-   },
-   "CH|PCP": {
-    "same": 600,
-    "total": 1654
-   },
-   "CH|PS": {
-    "same": 747,
-    "total": 1656
-   },
-   "CH|PSD": {
-    "same": 612,
-    "total": 1657
-   },
-   "IL|JPP": {
-    "same": 674,
-    "total": 1644
-   },
-   "IL|L": {
-    "same": 655,
-    "total": 1656
-   },
-   "IL|PAN": {
-    "same": 645,
-    "total": 1600
-   },
-   "IL|PCP": {
-    "same": 591,
-    "total": 1654
-   },
-   "IL|PS": {
-    "same": 784,
-    "total": 1656
-   },
-   "IL|PSD": {
-    "same": 885,
-    "total": 1657
-   },
-   "JPP|L": {
-    "same": 1241,
-    "total": 1643
-   },
-   "JPP|PAN": {
-    "same": 1385,
-    "total": 1588
-   },
-   "JPP|PCP": {
-    "same": 918,
-    "total": 1642
-   },
-   "JPP|PS": {
-    "same": 992,
-    "total": 1644
-   },
-   "JPP|PSD": {
-    "same": 400,
-    "total": 1644
-   },
-   "L|PAN": {
-    "same": 1232,
-    "total": 1599
-   },
-   "L|PCP": {
-    "same": 1192,
-    "total": 1653
-   },
-   "L|PS": {
-    "same": 1032,
+    "same": 391,
     "total": 1655
    },
-   "L|PSD": {
-    "same": 450,
-    "total": 1656
+   "BE|CH": {
+    "same": 760,
+    "total": 1660
    },
-   "PAN|PCP": {
-    "same": 923,
-    "total": 1597
+   "BE|IL": {
+    "same": 627,
+    "total": 1659
    },
-   "PAN|PS": {
-    "same": 918,
-    "total": 1599
+   "BE|JPP": {
+    "same": 1298,
+    "total": 1647
    },
-   "PAN|PSD": {
-    "same": 391,
-    "total": 1600
+   "BE|L": {
+    "same": 1360,
+    "total": 1659
    },
-   "PCP|PS": {
-    "same": 868,
+   "BE|PAN": {
+    "same": 1276,
+    "total": 1605
+   },
+   "BE|PCP": {
+    "same": 1164,
+    "total": 1657
+   },
+   "BE|PS": {
+    "same": 991,
+    "total": 1659
+   },
+   "BE|PSD": {
+    "same": 413,
+    "total": 1660
+   },
+   "CDS-PP|CH": {
+    "same": 683,
+    "total": 1715
+   },
+   "CDS-PP|IL": {
+    "same": 932,
+    "total": 1714
+   },
+   "CDS-PP|JPP": {
+    "same": 443,
+    "total": 1702
+   },
+   "CDS-PP|L": {
+    "same": 469,
+    "total": 1714
+   },
+   "CDS-PP|PAN": {
+    "same": 411,
+    "total": 1665
+   },
+   "CDS-PP|PCP": {
+    "same": 456,
+    "total": 1712
+   },
+   "CDS-PP|PS": {
+    "same": 574,
+    "total": 1714
+   },
+   "CDS-PP|PSD": {
+    "same": 1538,
+    "total": 1715
+   },
+   "CH|IL": {
+    "same": 852,
+    "total": 1719
+   },
+   "CH|JPP": {
+    "same": 936,
+    "total": 1707
+   },
+   "CH|L": {
+    "same": 697,
+    "total": 1719
+   },
+   "CH|PAN": {
+    "same": 872,
+    "total": 1665
+   },
+   "CH|PCP": {
+    "same": 615,
+    "total": 1717
+   },
+   "CH|PS": {
+    "same": 774,
+    "total": 1719
+   },
+   "CH|PSD": {
+    "same": 634,
+    "total": 1720
+   },
+   "IL|JPP": {
+    "same": 704,
+    "total": 1706
+   },
+   "IL|L": {
+    "same": 683,
+    "total": 1718
+   },
+   "IL|PAN": {
+    "same": 675,
+    "total": 1664
+   },
+   "IL|PCP": {
+    "same": 615,
+    "total": 1716
+   },
+   "IL|PS": {
+    "same": 816,
+    "total": 1718
+   },
+   "IL|PSD": {
+    "same": 914,
+    "total": 1719
+   },
+   "JPP|L": {
+    "same": 1285,
+    "total": 1706
+   },
+   "JPP|PAN": {
+    "same": 1434,
     "total": 1653
    },
+   "JPP|PCP": {
+    "same": 948,
+    "total": 1705
+   },
+   "JPP|PS": {
+    "same": 1023,
+    "total": 1707
+   },
+   "JPP|PSD": {
+    "same": 412,
+    "total": 1707
+   },
+   "L|PAN": {
+    "same": 1280,
+    "total": 1664
+   },
+   "L|PCP": {
+    "same": 1232,
+    "total": 1716
+   },
+   "L|PS": {
+    "same": 1065,
+    "total": 1718
+   },
+   "L|PSD": {
+    "same": 466,
+    "total": 1719
+   },
+   "PAN|PCP": {
+    "same": 959,
+    "total": 1662
+   },
+   "PAN|PS": {
+    "same": 951,
+    "total": 1664
+   },
+   "PAN|PSD": {
+    "same": 403,
+    "total": 1665
+   },
+   "PCP|PS": {
+    "same": 898,
+    "total": 1716
+   },
    "PCP|PSD": {
-    "same": 448,
-    "total": 1654
+    "same": 467,
+    "total": 1717
    },
    "PS|PSD": {
-    "same": 577,
-    "total": 1656
+    "same": 600,
+    "total": 1719
    }
   },
   "authored": {
-   "PCP": {
-    "total": 138,
-    "rejeitado": 102,
-    "aprovado": 32,
-    "em_curso": 4
-   },
-   "PSD": {
-    "total": 67,
-    "aprovado": 58,
-    "em_curso": 8,
-    "rejeitado": 1
+   "CH": {
+    "total": 316,
+    "rejeitado": 173,
+    "aprovado": 129,
+    "em_curso": 14
    },
    "JPP": {
-    "total": 58,
-    "aprovado": 25,
-    "rejeitado": 32,
+    "total": 65,
+    "rejeitado": 38,
+    "aprovado": 26,
     "em_curso": 1
-   },
-   "L": {
-    "total": 233,
-    "rejeitado": 158,
-    "aprovado": 69,
-    "em_curso": 6
-   },
-   "BE": {
-    "total": 162,
-    "rejeitado": 137,
-    "aprovado": 23,
-    "em_curso": 2
-   },
-   "PAN": {
-    "total": 217,
-    "rejeitado": 138,
-    "aprovado": 73,
-    "em_curso": 6
-   },
-   "IL": {
-    "total": 113,
-    "rejeitado": 65,
-    "em_curso": 10,
-    "aprovado": 38
-   },
-   "PS": {
-    "total": 173,
-    "rejeitado": 56,
-    "aprovado": 111,
-    "em_curso": 6
-   },
-   "CH": {
-    "total": 304,
-    "rejeitado": 167,
-    "aprovado": 124,
-    "em_curso": 13
-   },
-   "Governo": {
-    "total": 96,
-    "em_curso": 14,
-    "aprovado": 81,
-    "rejeitado": 1
    },
    "CDS-PP": {
     "total": 65,
     "aprovado": 59,
     "em_curso": 6
+   },
+   "PS": {
+    "total": 177,
+    "aprovado": 112,
+    "em_curso": 7,
+    "rejeitado": 58
+   },
+   "BE": {
+    "total": 167,
+    "aprovado": 24,
+    "rejeitado": 141,
+    "em_curso": 2
+   },
+   "L": {
+    "total": 241,
+    "aprovado": 70,
+    "rejeitado": 165,
+    "em_curso": 6
+   },
+   "PSD": {
+    "total": 69,
+    "em_curso": 9,
+    "aprovado": 59,
+    "rejeitado": 1
+   },
+   "PAN": {
+    "total": 227,
+    "em_curso": 7,
+    "rejeitado": 144,
+    "aprovado": 76
+   },
+   "PCP": {
+    "total": 145,
+    "rejeitado": 107,
+    "aprovado": 34,
+    "em_curso": 4
+   },
+   "Governo": {
+    "total": 97,
+    "aprovado": 82,
+    "em_curso": 14,
+    "rejeitado": 1
+   },
+   "IL": {
+    "total": 116,
+    "rejeitado": 67,
+    "em_curso": 10,
+    "aprovado": 39
    }
   }
  }
