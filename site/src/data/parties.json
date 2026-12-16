@@ -911,15 +911,15 @@
     "favor": 1031,
     "total": 1720,
     "winning": 936,
-    "abstencao": 400,
-    "contra": 289
+    "contra": 289,
+    "abstencao": 400
    },
    "BE": {
     "favor": 1263,
     "total": 1660,
     "winning": 717,
-    "contra": 221,
-    "abstencao": 176
+    "abstencao": 176,
+    "contra": 221
    },
    "PAN": {
     "favor": 1390,
@@ -939,8 +939,8 @@
     "contra": 1027,
     "total": 1720,
     "winning": 1325,
-    "favor": 451,
-    "abstencao": 242
+    "abstencao": 242,
+    "favor": 451
    },
    "PS": {
     "abstencao": 521,
@@ -953,8 +953,8 @@
     "abstencao": 449,
     "total": 1719,
     "winning": 987,
-    "favor": 774,
-    "contra": 496
+    "contra": 496,
+    "favor": 774
    },
    "L": {
     "abstencao": 296,
@@ -967,8 +967,8 @@
     "abstencao": 453,
     "total": 1717,
     "winning": 612,
-    "favor": 910,
-    "contra": 354
+    "contra": 354,
+    "favor": 910
    },
    "CDS-PP": {
     "abstencao": 306,
@@ -1167,22 +1167,29 @@
     "aprovado": 129,
     "em_curso": 14
    },
-   "JPP": {
-    "total": 65,
-    "rejeitado": 38,
-    "aprovado": 26,
-    "em_curso": 1
-   },
-   "CDS-PP": {
-    "total": 65,
-    "aprovado": 59,
+   "L": {
+    "total": 241,
+    "aprovado": 70,
+    "rejeitado": 165,
     "em_curso": 6
+   },
+   "PCP": {
+    "total": 145,
+    "rejeitado": 107,
+    "aprovado": 34,
+    "em_curso": 4
    },
    "PS": {
     "total": 177,
-    "aprovado": 112,
     "em_curso": 7,
+    "aprovado": 112,
     "rejeitado": 58
+   },
+   "Governo": {
+    "total": 97,
+    "aprovado": 82,
+    "em_curso": 14,
+    "rejeitado": 1
    },
    "BE": {
     "total": 167,
@@ -1190,11 +1197,11 @@
     "rejeitado": 141,
     "em_curso": 2
    },
-   "L": {
-    "total": 241,
-    "aprovado": 70,
-    "rejeitado": 165,
-    "em_curso": 6
+   "JPP": {
+    "total": 65,
+    "rejeitado": 38,
+    "aprovado": 26,
+    "em_curso": 1
    },
    "PSD": {
     "total": 69,
@@ -1204,21 +1211,14 @@
    },
    "PAN": {
     "total": 227,
-    "em_curso": 7,
     "rejeitado": 144,
+    "em_curso": 7,
     "aprovado": 76
    },
-   "PCP": {
-    "total": 145,
-    "rejeitado": 107,
-    "aprovado": 34,
-    "em_curso": 4
-   },
-   "Governo": {
-    "total": 97,
-    "aprovado": 82,
-    "em_curso": 14,
-    "rejeitado": 1
+   "CDS-PP": {
+    "total": 65,
+    "aprovado": 59,
+    "em_curso": 6
    },
    "IL": {
     "total": 116,
