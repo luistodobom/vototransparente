@@ -259,11 +259,11 @@
  },
  "stats": {
   "initiatives": 6308,
-  "votes": 10078,
+  "votes": 10111,
   "summarized": 6241,
   "byStatus": {
-   "rejeitado": 3315,
    "aprovado": 2801,
+   "rejeitado": 3315,
    "em_curso": 192
   },
   "byLeg": {
@@ -274,7 +274,7 @@
   }
  },
  "sources": {
-  "generated": "2026-12-16T01:59Z",
+  "generated": "2026-12-17T11:53Z",
   "files": [
    {
     "label": "Iniciativas — XIV Legislatura (dados abertos)",
@@ -336,25 +336,25 @@
     "label": "Iniciativas — XVII Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
     "file": "IniciativasXVII.json",
-    "retrieved": "2026-12-16T01:26Z",
-    "bytes": 118277850,
-    "sha256": "795d9a1bcf5cb5c4da1483580394d1b8c318bb229eb870805324249219b73460"
+    "retrieved": "2026-12-17T11:50Z",
+    "bytes": 118580016,
+    "sha256": "672ac23c96f226d497308dde2f11f5aadc5b83f7a52878fdd3bfbedaaf23fb1c"
    },
    {
     "label": "Informação Base — deputados da XVII Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
     "file": "InformacaoBaseXVII.json",
-    "retrieved": "2026-12-16T01:26Z",
+    "retrieved": "2026-12-17T11:50Z",
     "bytes": 566117,
-    "sha256": "88e3b3a0a5e1ea8ac15e71cacdfd767d5d4f553b2a97bb0f90e1d8ccc451514c"
+    "sha256": "fbb766dc3073fef96e9451141dbdde32380a16075ae2ac143f9c33ab1b22f81f"
    },
    {
-    "label": "Registo de presenças nas reuniões plenárias (632 reuniões)",
+    "label": "Registo de presenças nas reuniões plenárias (633 reuniões)",
     "page": "https://www.parlamento.pt/DeputadoGP/Paginas/reunioesplenarias.aspx",
     "file": "attendance.json",
-    "retrieved": "2026-12-16T01:32Z",
-    "bytes": 2052992,
-    "sha256": "4ff3cdcf7bd1cc645b4686a7d8a0c9772cbc49297f69409c0f591e12dc62eddb"
+    "retrieved": "2026-12-17T11:51Z",
+    "bytes": 2067238,
+    "sha256": "1db39cf8d27664dbebfb5edff4369e944c08ba636553a6211a80509453f61645"
    }
   ],
   "summaries": 6241
