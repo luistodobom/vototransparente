@@ -142,6 +142,10 @@ def export_mps(rows: list[dict]):
 
 def main():
     rows = json.loads((PROCESSED / "initiatives.json").read_text())
+    # The open data drops document links from time to time (all of the current legislature's since 12 Dec 2026)
+    # while the documents stay online: keep the link already published when the new data has none.
+    published = SITE_DATA / "initiatives.json"
+    known_urls = {r["id"]: r.get("docUrl") for r in json.loads(published.read_text())} if published.exists() else {}
     n_sum = 0
     for r in rows:
         sp = SUMMARIES / f"{r['id']}.json"
@@ -152,7 +156,7 @@ def main():
         r["keyVoteId"] = kv["id"]
         r["status"] = status(r)
         r["categories"] = (r["summary"] or {}).get("categories") or []
-        r["docUrl"] = (r.pop("textUrl", None) or "").replace("http://", "https://") or None
+        r["docUrl"] = (r.pop("textUrl", None) or "").replace("http://", "https://") or known_urls.get(r["id"])
 
     # ---- party statistics per legislature (based on each initiative's key vote) ----
     stats: dict = defaultdict(lambda: defaultdict(lambda: Counter()))

@@ -22,11 +22,11 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -44,7 +44,7 @@ jobs:
       # Open-data dumps of closed legislatures never change: keep them in the actions cache.
       # The key only changes when the list of legislatures does; the current one is re-downloaded every run.
       - name: Restore open-data cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: data/raw/opendata
           key: opendata-${{ steps.leg.outputs.all }}-v1

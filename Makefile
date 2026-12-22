@@ -1,7 +1,8 @@
 PY := .venv/bin/python
+PUBLISHED := site/src/data site/public/data data/summaries data/scraped site/public/img/mp
 CUR = $(shell $(PY) -m pipeline.config --current)
 
-.PHONY: setup data history texts summaries site dev all validate
+.PHONY: update texts-new setup data history texts summaries site dev all validate
 
 setup:            ## create venv + install deps
 	uv venv .venv && uv pip install --python $(PY) -r requirements.txt
@@ -21,6 +22,9 @@ history:          ## re-scrape closed history into data/scraped/ (XIV 1st sessio
 texts:            ## download the full text of every voted initiative
 	$(PY) -m pipeline.fetch_texts
 
+texts-new:        ## download only the texts of initiatives without a summary
+	$(PY) -m pipeline.fetch_texts --unsummarized
+
 summaries:        ## generate AI summaries for initiatives without one (needs GEMINI_API_KEY)
 	$(PY) -m pipeline.summarize
 
@@ -35,5 +39,15 @@ dev:              ## run the site in dev mode (search needs a prior `make site`)
 
 validate:         ## compare votes against the old DB and maisliberdade.pt
 	$(PY) validation/validate_votes.py
+
+update:           ## the whole daily update from this computer: pull, refresh, summarize, build, commit, push (= deploy)
+	git pull --ff-only
+	$(MAKE) data
+	$(MAKE) texts-new
+	-$(MAKE) summaries
+	$(MAKE) site
+	git add -- $(PUBLISHED)
+	git diff --cached --quiet -- $(PUBLISHED) || git commit -m "Data update ($$(date -u +%F))" -- $(PUBLISHED)
+	git push
 
 all: data texts summaries site

@@ -96,14 +96,13 @@ Two GitHub Actions workflows:
   MPs, attendance, photos or summaries actually changed does it commit to `main` ("Daily data update (date)") and
   call `deploy.yml`; a day with nothing new produces no commit and no deploy.
 
-To refresh by hand instead, run the same steps locally and push (`deploy.yml` picks it up):
+The Parliament's site refuses connections (403) from many GitHub-hosted runners; the run then stops with `BLOCKED`
+and changes nothing. It also stops, with `TRUNCATED`, when the Parliament serves an incomplete dump.
+
+To refresh from your own computer instead (same steps, then commit and push; `deploy.yml` picks it up):
 
 ```bash
-make data texts summaries site
-```
-
-```bash
-git add site/src/data site/public/data data/summaries data/scraped site/public/img/mp && git commit -m "Update data" && git push
+make update
 ```
 
 `data/scraped/` holds one-off HTML scrapes that the open data lacks (the XIV legislature's 1st session, and

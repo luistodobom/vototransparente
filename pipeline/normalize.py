@@ -9,10 +9,11 @@ from __future__ import annotations
 import html
 import json
 import re
+import sys
 from collections import Counter
 from datetime import date
 
-from .config import LEGISLATURES, OPENDATA_DIR, PROCESSED, SCRAPED
+from .config import LEGISLATURES, OPENDATA_DIR, PROCESSED, SCRAPED, SITE_DATA
 
 VOTE_KEYS = {"A Favor": "favor", "Contra": "contra", "Abstenção": "abstencao", "Ausência": "ausente"}
 
@@ -212,6 +213,23 @@ def _fill_unanimous(rows):
                 v["inferred"] = True
 
 
+MAX_SHRINK = 0.01  # voted initiatives do not disappear; tolerate only small corrections
+
+
+def check_not_truncated(rows: list[dict]) -> None:
+    """Stop if a legislature lost initiatives compared with the published site data: the Parliament sometimes
+    serves an incomplete dump (Dec 2026: ~105 of ~1650), which must not be published."""
+    published = SITE_DATA / "initiatives.json"
+    if not published.exists():
+        return
+    old = Counter(r["leg"] for r in json.loads(published.read_text()))
+    new = Counter(r["leg"] for r in rows)
+    bad = [f"{leg}: {n} -> {new[leg]}" for leg, n in old.items() if new[leg] < n * (1 - MAX_SHRINK)]
+    if bad:
+        sys.exit(f"TRUNCATED open data, not publishing it (voted initiatives {'; '.join(bad)}). "
+                 "Try again later; if the drop is real, rerun with --allow-shrink.")
+
+
 def main():
     allrows = []
     for leg in LEGISLATURES:
@@ -227,6 +245,8 @@ def main():
               f"{sum(len(r['votes']) for r in rows)} votes; parties={dict(parties.most_common())}")
         allrows.extend(rows)
     allrows.sort(key=lambda r: r["lastVoteDate"] or "", reverse=True)
+    if "--allow-shrink" not in sys.argv:
+        check_not_truncated(allrows)
     (PROCESSED / "initiatives.json").write_text(json.dumps(allrows, ensure_ascii=False, separators=(",", ":")))
     print(f"wrote {len(allrows)} initiatives")
 

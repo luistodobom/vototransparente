@@ -24,6 +24,11 @@ def _get(url: str, **kw) -> requests.Response:
     for attempt in range(6):
         try:
             r = S.get(url, timeout=120, **kw)
+            if r.status_code == 403:
+                # The Parliament's site refuses some networks outright (often GitHub-hosted runners).
+                # Repeating the request does not help, so stop here and say what to do.
+                sys.exit(f"BLOCKED: {url} answered 403 Forbidden to this machine's network. "
+                         "Nothing was changed. Run `make update` from a computer that can open the site.")
             r.raise_for_status()
             return r
         except requests.RequestException as e:  # pragma: no cover - network

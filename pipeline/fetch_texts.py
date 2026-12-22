@@ -1,7 +1,7 @@
 """Download the full text (PDF) of every initiative that was voted.
 
-The main document's PDF link is on the initiative's detail page
-(`…_ucLinkDocumento_hplDocumentoPDF`). PDFs from the old project
+The main document's PDF link is on the initiative's detail page: `…_ucLinkDocumento_hplDocumentoPDF`, or
+(since Dec 2026) the "Texto…" entry of the page's own attachments list (see `pdf_link`). PDFs from the old project
 (data/raw/legacy/proposal_docs/proposal_<BID>_formato_PDF.pdf) are reused when present.
 Fallback: the open-data `IniLinkTexto` (.docx/.doc) converted to plain text.
 """
@@ -27,7 +27,12 @@ S.headers["User-Agent"] = USER_AGENT
 S.mount("https://", requests.adapters.HTTPAdapter(pool_maxsize=32))
 
 
+class FetchError(Exception):
+    """The site could not be reached or refused: we do not know whether the document exists."""
+
+
 def get(url: str) -> requests.Response | None:
+    """The response, or None if the page does not exist (404)."""
     for attempt in range(5):
         try:
             r = S.get(url, timeout=90)
@@ -37,7 +42,7 @@ def get(url: str) -> requests.Response | None:
             return r
         except requests.RequestException:
             time.sleep(2 ** attempt)
-    return None
+    raise FetchError(url)
 
 
 def existing(ini_id: str):
@@ -66,6 +71,19 @@ def docx_to_text(content: bytes, suffix: str) -> str | None:
     return None
 
 
+def pdf_link(soup: BeautifulSoup) -> str | None:
+    """Link to the initiative's own text. Never falls back to other attachments (impact assessments, letters,
+    amendments of a later phase): no text is better than summarizing the wrong document."""
+    a = soup.find("a", id=lambda x: x and x.endswith("ucLinkDocumento_hplDocumentoPDF"))
+    if a and a.get("href"):
+        return a["href"]
+    for a in soup.find_all("a", id=lambda x: x and "_rptAnexos_" in x and "_rptFases_" not in x
+                           and x.endswith("ucLinkAnexo_hplDocumentoPDF")):
+        if a.get("href") and a.get_text(strip=True).lower().startswith("texto"):
+            return a["href"]
+    return None
+
+
 def fetch_one(ini: dict) -> tuple[str, str]:
     iid = ini["id"]
     if existing(iid):
@@ -76,10 +94,9 @@ def fetch_one(ini: dict) -> tuple[str, str]:
         return iid, "old"
     r = get(ini["url"])
     if r is not None:
-        soup = BeautifulSoup(r.text, "lxml")
-        a = soup.find("a", id=lambda x: x and x.endswith("ucLinkDocumento_hplDocumentoPDF"))
-        if a and a.get("href"):
-            pdf = get(urljoin(ini["url"], a["href"]))
+        href = pdf_link(BeautifulSoup(r.text, "lxml"))
+        if href:
+            pdf = get(urljoin(ini["url"], href))
             if pdf is not None and pdf.content[:4] == b"%PDF":
                 (TEXTS_DIR / f"{iid}.pdf").write_bytes(pdf.content)
                 return iid, "pdf"
@@ -113,7 +130,10 @@ def main(argv=None):
     with ThreadPoolExecutor(a.workers) as ex:
         futs = [ex.submit(fetch_one, r) for r in rows]
         for i, f in enumerate(as_completed(futs), 1):
-            iid, st = f.result()
+            try:
+                iid, st = f.result()
+            except FetchError:  # not "missing": summarize must wait for the text, not fall back to the title
+                iid, st = None, "error"
             stats[st] = stats.get(st, 0) + 1
             if st == "missing":
                 missing.append(iid)
