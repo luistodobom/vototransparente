@@ -14,12 +14,13 @@ import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
 
 from .config import PROCESSED, ROOT, SUMMARIES, TEXTS_DIR, USER_AGENT
+from .fetch_opendata import warn
 
 OLD_DOCS = ROOT / "data" / "raw" / "legacy" / "proposal_docs"
 S = requests.Session()
@@ -31,11 +32,20 @@ class FetchError(Exception):
     """The site could not be reached or refused: we do not know whether the document exists."""
 
 
+_blocked: set[str] = set()  # hosts that answered 403
+
+
 def get(url: str) -> requests.Response | None:
     """The response, or None if the page does not exist (404)."""
     for attempt in range(5):
         try:
+            if urlsplit(url).netloc in _blocked:
+                raise FetchError(url)
             r = S.get(url, timeout=90)
+            if r.status_code == 403 and urlsplit(url).netloc == "www.parlamento.pt":
+                # this machine's network is refused: do not keep asking that host
+                _blocked.add(urlsplit(url).netloc)
+                raise FetchError(url)
             if r.status_code == 404:
                 return None
             r.raise_for_status()
@@ -92,7 +102,12 @@ def fetch_one(ini: dict) -> tuple[str, str]:
     if old.exists() and old.stat().st_size > 1000:
         shutil.copy(old, TEXTS_DIR / f"{iid}.pdf")
         return iid, "old"
-    r = get(ini["url"])
+    try:
+        r = get(ini["url"])
+    except FetchError:
+        if not ini.get("textUrl"):
+            raise
+        r = None  # the open data links the text directly, on another host
     if r is not None:
         href = pdf_link(BeautifulSoup(r.text, "lxml"))
         if href:
@@ -140,6 +155,9 @@ def main(argv=None):
             if i % 250 == 0:
                 print(f"{i}/{len(rows)} {stats}", file=sys.stderr, flush=True)
     print(stats)
+    if _blocked:
+        warn(f"{', '.join(sorted(_blocked))} refused this machine (403): {stats.get('error', 0)} texts not fetched; "
+             "those initiatives get their AI description after `make update` from a computer that can open the site.")
     (PROCESSED / "texts_missing.json").write_text(json.dumps(sorted(missing)))
 
 

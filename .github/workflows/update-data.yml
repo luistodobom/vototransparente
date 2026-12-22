@@ -7,7 +7,7 @@ name: Update data
 on:
   schedule:
     - cron: "30 5 * * *"   # 05:30 UTC daily
-  workflow_dispatch:
+  workflow_dispatch:   # on a branch other than main: a dry run (no Gemini, no commit, no deploy)
 
 concurrency:
   group: update-data
@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: main
+          ref: ${{ github.ref }}   # the tip of the branch, not the commit that triggered the run
 
       - uses: actions/setup-python@v7
         with:
@@ -70,6 +70,7 @@ jobs:
         run: python -m pipeline.fetch_texts --unsummarized --limit 300
 
       - name: Summarize new initiatives
+        if: github.ref == 'refs/heads/main'
         continue-on-error: true
         timeout-minutes: 40
         env:
@@ -85,8 +86,13 @@ jobs:
       - name: Export site data
         run: python -m pipeline.export_site
 
+      - name: Dry run - show what would change
+        if: github.ref != 'refs/heads/main'
+        run: git status --short | head -50; git diff --stat | tail -30
+
       - name: Commit if data changed
         id: commit
+        if: github.ref == 'refs/heads/main'
         run: |
           # Paths whose changes matter. meta.json (and the provenance timestamps inside it) changes on every
           # run, so it is committed along with real changes but never triggers a commit on its own.

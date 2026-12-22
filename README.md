@@ -96,8 +96,16 @@ Two GitHub Actions workflows:
   MPs, attendance, photos or summaries actually changed does it commit to `main` ("Daily data update (date)") and
   call `deploy.yml`; a day with nothing new produces no commit and no deploy.
 
-The Parliament's site refuses connections (403) from many GitHub-hosted runners; the run then stops with `BLOCKED`
-and changes nothing. It also stops, with `TRUNCATED`, when the Parliament serves an incomplete dump.
+`www.parlamento.pt` refuses connections (403) from GitHub-hosted runners, whatever the client; `app.parlamento.pt`,
+which hosts the open-data files, does not. When `www` is refused, the run shows warnings and:
+
+- votes and the MP roster still update, using the direct file links remembered in `data/scraped/opendata_links.json`
+  (refreshed whenever `www` is reachable, e.g. by `make update`);
+- plenary attendance and the texts (hence AI descriptions) of new initiatives, which only `www` has, wait for the next
+  `make update`.
+
+The run stops with `BLOCKED` if there is no known link, and with `TRUNCATED` when the Parliament serves an incomplete
+dump. Running the workflow on a branch other than `main` is a dry run: no Gemini, no commit, no deploy.
 
 To refresh from your own computer instead (same steps, then commit and push; `deploy.yml` picks it up):
 
