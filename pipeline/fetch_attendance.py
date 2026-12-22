@@ -47,6 +47,7 @@ from bs4 import BeautifulSoup
 import os
 
 from .config import CURRENT_LEG, LEGISLATURES, RAW, SCRAPED, USER_AGENT
+from .fetch_opendata import Blocked, warn
 
 LIST_URL = "https://www.parlamento.pt/DeputadoGP/Paginas/reunioesplenarias.aspx"
 DETAIL_URL = "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID={bid}"
@@ -80,6 +81,8 @@ def _req(method: str, url: str, **kw) -> requests.Response:
         try:
             _throttle()
             r = _session().request(method, url, timeout=180, **kw)
+            if r.status_code == 403:
+                raise Blocked(url)
             r.raise_for_status()
             return r
         except requests.RequestException as e:  # pragma: no cover - network
@@ -331,7 +334,14 @@ def main(argv=None):
         if leg != CURRENT_LEG and old and not a.all:
             print(f"[{leg}] closed legislature already in {OUT.name} ({len(old)} meetings); skipping")
             continue
-        legout = update_leg(leg, old, a)
+        try:
+            legout = update_leg(leg, old, a)
+        except Blocked:
+            if not old:
+                raise
+            warn(f"Attendance not updated: www.parlamento.pt refused this machine (403). Keeping the {len(old)} "
+                 f"known {leg} meetings; run `make update` from a computer that can open the site.")
+            continue
         if legout is not None:
             result[leg] = legout
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1, sort_keys=True))

@@ -20,7 +20,7 @@ from bs4 import BeautifulSoup
 
 from .config import INFOBASE_INDEX, LEGISLATURES, OPENDATA_DIR, PROCESSED
 from .deputies import in_office, norm, party_code, resolve_mp
-from .fetch_opendata import _get
+from .fetch_opendata import _get, direct_link, save_json
 
 PHOTO = "https://app.parlamento.pt/webutils/getimage.aspx?id={}&type=deputado"
 # Situations in which the MP actually holds the seat (and votes).
@@ -50,15 +50,20 @@ def json_link(leg_page: str, leg: str) -> str:
 
 
 def download(legs, force: bool, refresh=()):
-    pages = None
+    pages: dict[str, str] = {}
+
+    def find(leg: str) -> str:
+        pages.update(pages or legislature_pages())
+        return json_link(pages[leg], leg)
+
     for leg in legs:
         dest = OPENDATA_DIR / f"InformacaoBase{leg}.json"
         if dest.exists() and not (force or leg in refresh):
             print(f"{leg}: cached ({dest.stat().st_size / 1e6:.1f} MB)")
             continue
-        pages = pages or legislature_pages()
+        url = direct_link(f"InformacaoBase{leg}", lambda: find(leg))
         print(f"{leg}: downloading…")
-        dest.write_bytes(_get(json_link(pages[leg], leg)).content)
+        save_json(url, dest)
         print(f"{leg}: {dest.stat().st_size / 1e6:.1f} MB")
 
 
