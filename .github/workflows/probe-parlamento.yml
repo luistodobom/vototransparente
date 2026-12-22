@@ -1,0 +1,43 @@
+name: Probe Parliament access
+
+# Temporary diagnostic: which Parliament hosts answer a GitHub-hosted runner? Read-only, no secrets.
+on:
+  push:
+    branches: [fix/parlamento-403]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Request each host once per client identity
+        run: |
+          pip install -q requests
+          python - <<'PY'
+          import time, requests
+          URLS = [
+              "https://www.parlamento.pt/robots.txt",
+              "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
+              "https://www.parlamento.pt/DeputadoGP/Paginas/reunioesplenarias.aspx",
+              "https://app.parlamento.pt/webutils/docs/doc.txt?path=0f6fdff8-1cd9-44c8-86d6-a7c5ce48cff5&fich=IniciativasXVII_json.txt&Inline=true",
+              "https://debates.parlamento.pt/",
+          ]
+          UAS = {
+              "honest": "vototransparente/1.0 (+https://vototransparente.pt)",
+              "current (claims Chrome)": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+          }
+          for u in URLS:
+              for name, ua in UAS.items():
+                  try:
+                      r = requests.get(u, headers={"User-Agent": ua}, timeout=60, stream=True)
+                      body = next(r.iter_content(600), b"")
+                      print(f"{r.status_code} [{name}] {u[:95]}\n    server={r.headers.get('Server')!r} type={r.headers.get('Content-Type')} len={r.headers.get('Content-Length')}")
+                      if r.status_code != 200:
+                          print("    body:", body[:500])
+                  except Exception as e:
+                      print(f"ERR [{name}] {u[:95]} {e!r}"[:300])
+                  time.sleep(2)
+          PY
