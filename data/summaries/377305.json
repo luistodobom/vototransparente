@@ -1,0 +1,42 @@
+{
+ "short_title": "Desconto temporário de 25 cêntimos por litro nos combustíveis",
+ "summary": "Projeto de Lei que cria uma bonificação pública, extraordinária e temporária, de 25 cêntimos por litro, sobre a gasolina e o gasóleo rodoviários adquiridos em Portugal para utilização final, por pessoas singulares ou coletivas. O desconto é aplicado no momento da venda e o Estado reembolsa os postos, através da Autoridade Tributária, até 30 dias após a validação do pedido. Acresce às reduções fiscais em vigor, como no ISP, sem fixar preços. A ERSE acompanha preços e margens, e o Governo presta informação ao Parlamento após três meses. Vigora seis meses, renováveis, a partir do primeiro dia do mês seguinte à publicação.",
+ "key_points": [
+  "Desconto de 25 cêntimos por litro em gasolina e gasóleo rodoviários para consumidores finais.",
+  "Os postos aplicam o desconto e são reembolsados pela Autoridade Tributária até 30 dias após validação.",
+  "Acresce às reduções de impostos já em vigor, mantendo a liberdade de preços.",
+  "Vigência de seis meses, renovável, com acompanhamento pela ERSE.",
+  "Regulamentação pelo Governo em 8 dias."
+ ],
+ "plain_language": "Quem abastecer o carro, seja particular ou empresa, pagaria menos 25 cêntimos por cada litro de gasolina ou gasóleo. O posto faz o desconto na hora e depois o Estado devolve-lhe o dinheiro. A medida duraria seis meses, podendo ser prolongada. Os postos continuariam a decidir os seus preços. O Estado suportaria o custo do desconto.",
+ "context": "O CHEGA refere o aumento dos combustíveis ligado à instabilidade no Médio Oriente, com preços acima de dois euros por litro apesar de reduções fiscais de cerca de 23 cêntimos, e considera o mecanismo atual insuficiente para aliviar famílias e empresas.",
+ "analysis": "O desconto é visível na fatura, simples de entender e tem prazo definido. A principal inconsistência é que a exposição de motivos diz que só se aplica em situações de preços excecionais, segundo o preço médio publicado pela DGEG, mas o articulado não fixa qualquer limiar de ativação ou cessação. Não há estimativa de custo nem fonte de financiamento. O apoio abrange todos os consumidores, incluindo os de maiores rendimentos, pode ser parcialmente absorvido pelas margens e incentiva o consumo fóssil. Os postos adiantam o valor, e o prazo de regulamentação é muito curto.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "O Estado reembolsaria 25 cêntimos por cada litro abrangido; o texto não estima o custo total nem indica como o financiar."
+ },
+ "affected": [
+  "automobilistas",
+  "empresas consumidoras de combustíveis",
+  "postos de abastecimento"
+ ],
+ "categories": [
+  "energia",
+  "economia",
+  "transportes"
+ ],
+ "tags": [
+  "combustíveis",
+  "bonificação",
+  "gasóleo",
+  "gasolina",
+  "preços"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

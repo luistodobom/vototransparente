@@ -1,0 +1,39 @@
+{
+ "short_title": "Financiar as novas instalações da Academia de Amadores de Música",
+ "summary": "Projeto de Resolução do PAN que recomenda ao Governo que, em parceria com a Câmara Municipal de Lisboa, faça os esforços necessários para financiar as obras de adaptação do edifício na Rua de São Sebastião da Pedreira cedido à Academia de Amadores de Música. Pede também que garanta que esta solução é de longo prazo, apoiando a mudança para o novo local e a resolução de eventuais dificuldades de manutenção. Sendo uma resolução, não obriga o Governo a agir. A iniciativa surge depois de a Academia ter de procurar novas instalações.",
+ "key_points": [
+  "Financiar, com a Câmara de Lisboa, as intervenções de adaptação do imóvel cedido.",
+  "Assegurar que a Academia permanece de forma duradoura na Rua de São Sebastião da Pedreira.",
+  "Apoiar a transferência para o novo local.",
+  "Auxiliar a Academia em dificuldades de manutenção que possam surgir."
+ ],
+ "plain_language": "A mais antiga escola privada de música do país teve de procurar nova casa porque não consegue pagar a renda pedida. Foi-lhe disponibilizado um antigo edifício escolar em Lisboa, que precisa de obras. O PAN pede ao Governo que ajude a Câmara a pagá-las e garanta que a escola pode ficar lá durante muito tempo.",
+ "context": "O PAN explica que soluções anteriores falharam, na Rua Vítor Cordon e na Avenida de Berna, e que a escola, com cerca de 320 alunos e 38 professores, tem contratos com 18 escolas. O edifício agora disponibilizado, com cerca de mil metros quadrados, precisa de intervenções de adaptação e segurança.",
+ "analysis": "A recomendação é curta e focada nos dois problemas imediatos: pagar as obras e dar estabilidade à escola. No entanto, não estima custos nem a repartição entre Estado e município, não fixa prazos e não prevê onde funcionará a escola durante as obras, o que pode comprometer a continuidade das aulas. A garantia de permanência de longo prazo num edifício municipal depende sobretudo da Câmara, e o apoio à manutenção fica definido de forma muito aberta.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "Recomenda o financiamento público das obras em parceria com a Câmara, sem indicar montante."
+ },
+ "affected": [
+  "alunos e professores da Academia de Amadores de Música",
+  "escolas com ensino articulado",
+  "Câmara Municipal de Lisboa"
+ ],
+ "categories": [
+  "cultura",
+  "educacao"
+ ],
+ "tags": [
+  "academia de amadores de música",
+  "ensino de música",
+  "obras",
+  "lisboa"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

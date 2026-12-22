@@ -1,0 +1,43 @@
+{
+ "short_title": "Direitos laborais e proteção na parentalidade e doença para advogados",
+ "summary": "Projeto de Lei que aplica o Código do Trabalho, com regras próprias, aos advogados que trabalham em regime de subordinação para sociedades ou escritórios, criando indícios de contrato de trabalho, limites de horário, plano de carreira, inscrição no regime geral de segurança social e fiscalização pela ACT. Reforça o direito ao adiamento de atos e à suspensão de prazos processuais em caso de parentalidade, gravidez de risco, doença grave, incapacidade e luto, alterando o Decreto-Lei n.º 131/2009 e aditando um artigo ao Código de Processo Civil. O objeto prevê ainda princípios de proteção social e a revisão do regulamento da Caixa de Previdência dos Advogados e Solicitadores, mas o texto disponível termina antes desse capítulo.",
+ "key_points": [
+  "Presume contrato de trabalho quando há indícios como objetivos de faturação ou pagamento fixo periódico, convertendo falsos recibos verdes.",
+  "Limita o período normal de trabalho a 8 horas diárias e 40 semanais e garante ao estagiário pelo menos o salário mínimo.",
+  "Obriga à inscrição no regime geral de segurança social e ao pagamento pela entidade empregadora das quotas da Ordem e do seguro profissional.",
+  "Permite suspender prazos e adiar atos na parentalidade (até 120 dias após o nascimento ou adoção), doença grave, gravidez de risco e luto.",
+  "Restringe o pacto de não concorrência a um ano, com compensação mínima de 50% da retribuição base."
+ ],
+ "plain_language": "Muitos advogados trabalham para sociedades como se fossem empregados, mas sem férias pagas, horário ou proteção. O projeto quer reconhecer-lhes contrato de trabalho. Quer também que qualquer advogado que tenha um filho, adoeça gravemente ou perca um familiar possa parar os prazos e adiar diligências nos processos, sem ser penalizado nem prejudicar os clientes.",
+ "context": "O PCP aponta a crescente proletarização da advocacia, com milhares de advogados, sobretudo jovens, dependentes economicamente e sem direitos laborais básicos, e a falta de proteção na doença e na parentalidade, pois o regime atual não suspende prazos nem cobre várias situações de vulnerabilidade.",
+ "analysis": "Dá resposta concreta à dependência disfarçada de prestação de serviços e a lacunas na proteção na doença e parentalidade, salvaguardando o sigilo, a independência e processos urgentes ou com arguidos presos. Há riscos: a suspensão de prazos decidida sem ouvir a parte contrária e sem recurso pode atrasar a justiça e afetar o contraditório; o limite de 24 horas para o juiz pode ser difícil de cumprir. O regime laboral aumentaria custos para pequenos escritórios. A exclusão do advogado de empresa e do consultor e a articulação entre CPAS e segurança social podem gerar dúvidas. A análise não abrange a parte truncada.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "A integração no regime geral pode alterar contribuições para a segurança social e para a CPAS, e o custo das contribuições para a CPAS assumido pelo empregador seria dedutível em IRC e IRS. O texto não quantifica efeitos."
+ },
+ "affected": [
+  "advogados em regime de subordinação",
+  "advogados estagiários",
+  "sociedades e escritórios de advogados",
+  "cidadãos com processos em tribunal"
+ ],
+ "categories": [
+  "trabalho",
+  "justica",
+  "familia"
+ ],
+ "tags": [
+  "advocacia",
+  "contrato de trabalho",
+  "suspensão de prazos",
+  "parentalidade",
+  "falsos recibos verdes"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "short_title": "Estratégia portuguesa de segurança e diplomacia para a IA",
+ "summary": "Recomenda ao Governo, sem caráter vinculativo, que garanta transparência algorítmica na Administração Pública antes das exigências europeias de 2027; defenda na UE a simplificação do Regulamento da IA, sem exigências nacionais adicionais; e trate o acesso a IA defensiva de ponta como dependência estratégica, com acordos para o CERT.PT e operadores de infraestruturas críticas e uma alternativa em caso de interrupção. Propõe incluir cenários de IA avançada na próxima Avaliação Nacional de Risco, priorizar na política externa a coordenação sobre modelos de fronteira, com partilha de incidentes, linhas vermelhas e verificação, e usar o mandato no Conselho de Segurança da ONU em 2027-2028 para colocar esses riscos na agenda.",
+ "key_points": [
+  "Garantir transparência sobre os algoritmos usados pela Administração Pública.",
+  "Simplificar o Regulamento da IA e não acrescentar exigências nacionais.",
+  "Assegurar acesso reforçado a IA defensiva para o CERT.PT e infraestruturas críticas, com plano alternativo.",
+  "Incluir cenários de IA avançada, como perda de controlo humano, na avaliação nacional de risco.",
+  "Propor linhas vermelhas verificáveis e partilha de incidentes, usando o Conselho de Segurança da ONU."
+ ],
+ "plain_language": "A IL pede um plano para Portugal lidar com a inteligência artificial mais poderosa: saber que algoritmos o Estado usa, não ficar sem acesso às ferramentas de defesa informática, preparar-se para cenários graves e ajudar a criar regras internacionais. Quer também regras europeias mais simples para quem usa esta tecnologia. É uma recomendação ao Governo.",
+ "context": "A IL sustenta que a IA se tornou uma questão de poder, concentrada em empresas americanas e chinesas. Cita a suspensão, a 12 de junho, do acesso a modelos da Anthropic por controlos de exportação dos EUA e a falta de referências à IA na estratégia associada à Avaliação Nacional de Risco.",
+ "analysis": "Liga adoção, segurança e diplomacia e identifica riscos concretos, como a interrupção do acesso e a opacidade dos algoritmos públicos. Contudo, a transparência não vem acompanhada de meios, apesar de o texto os apontar como o principal défice, nem de prazos ou catálogo definido. Há tensão entre aliviar o Regulamento para utilizadores e exigir mais controlo dos modelos de fronteira, cuja delimitação não é precisada. Os acordos de acesso dependem de terceiros e a alternativa não é descrita. O autorreporte das empresas, que o texto reconhece ser difícil de verificar, limita o controlo.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "Não há estimativas; a transparência, o planeamento de emergência e os acordos de acesso podem exigir despesa."
+ },
+ "affected": [
+  "Administração Pública",
+  "operadores de infraestruturas críticas",
+  "empresas utilizadoras de IA",
+  "diplomacia portuguesa"
+ ],
+ "categories": [
+  "ciencia",
+  "internacional",
+  "seguranca"
+ ],
+ "tags": [
+  "inteligência artificial",
+  "cibersegurança",
+  "regulamento da ia",
+  "conselho de segurança"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

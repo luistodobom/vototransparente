@@ -1,0 +1,40 @@
+{
+ "short_title": "Ética e primado da pessoa na inteligência artificial",
+ "summary": "O CDS-PP recomenda ao Governo que reforce a dimensão ética da utilização da inteligência artificial (IA). Pede especial atenção ao eixo IV, «Responsabilidade e Ética», da Agenda Nacional de Inteligência Artificial, com a pessoa humana no centro e proteção dos cidadãos. Propõe consagrar o princípio de que decisões administrativas que afetem direitos ou interesses legalmente protegidos não sejam tomadas exclusivamente por um sistema de IA sem supervisão humana. Recomenda ainda que Portugal defenda na UE uma aplicação exigente das obrigações para modelos de finalidade geral com risco sistémico, incluindo relatórios transparentes sobre desenvolvimento automatizado de IA e avaliação independente. Por fim, propõe um grupo de trabalho multidisciplinar para desenvolver propostas de regulamentação. A iniciativa não é vinculativa.",
+ "key_points": [
+  "Dar especial atenção ao eixo de responsabilidade e ética da Agenda Nacional de IA.",
+  "Garantir supervisão humana nas decisões administrativas que afetem direitos dos cidadãos.",
+  "Defender na UE obrigações exigentes para modelos de IA com risco sistémico.",
+  "Criar um grupo de trabalho multidisciplinar para propor regulamentação ética da IA."
+ ],
+ "plain_language": "O CDS-PP quer que o uso da inteligência artificial respeite as pessoas. Pede ao Governo que decisões do Estado que mexam com direitos dos cidadãos não fiquem só nas mãos de uma máquina, que Portugal defenda regras exigentes na União Europeia e que junte especialistas e representantes da sociedade para propor regras. É uma recomendação, não uma lei.",
+ "context": "O partido considera que o avanço acelerado da IA é uma transformação histórica com riscos para a dignidade humana, o trabalho, a família, o debate democrático e o controlo humano sobre os sistemas. Cita um alerta de especialistas sobre IA capaz de acelerar o próprio desenvolvimento e a encíclica Magnifica Humanitas, do Papa Leão XIV.",
+ "analysis": "A supervisão humana em decisões administrativas é uma salvaguarda clara e relevante, e a proposta articula-se com o Regulamento europeu de IA e a Agenda Nacional. Porém, grande parte das recomendações é genérica: não define o que é supervisão suficiente, nem direitos de contestação ou explicação, e o grupo de trabalho não tem prazo, mandato detalhado ou forma de prestar contas. A exposição aborda emprego, família, subsidiariedade e desinformação, temas sem medidas específicas na parte resolutiva. Há risco de sobreposição com obrigações já previstas no direito europeu.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O texto não estima custos. A criação do grupo de trabalho e o reforço da supervisão humana podem implicar encargos administrativos, provavelmente dependentes da forma de execução."
+ },
+ "affected": [
+  "cidadãos sujeitos a decisões administrativas",
+  "Administração Pública",
+  "empresas que desenvolvem ou usam IA"
+ ],
+ "categories": [
+  "ciencia",
+  "direitos",
+  "administracao"
+ ],
+ "tags": [
+  "inteligência artificial",
+  "ética",
+  "supervisão humana",
+  "regulamento europeu de ia"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

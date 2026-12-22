@@ -1,0 +1,41 @@
+{
+ "short_title": "Dispensa do trabalho ao ar livre em condições meteorológicas extremas",
+ "summary": "Projeto de Lei que altera o Código do Trabalho para condicionar ou interditar trabalhos no exterior quando haja avisos laranja ou vermelho do IPMA. Os serviços de segurança e saúde no trabalho do empregador passam a elaborar planos de prevenção e adaptação. Os trabalhadores abrangidos têm direito a dispensa durante o aviso, salvo se puderem fazer outra tarefa sem exposição ou teletrabalho, sem perda de direitos. O empregador paga a remuneração até ao 3.º dia e a Segurança Social a partir do 4.º. A violação é contraordenação grave. O Governo regulamenta a proteção social em 60 dias.",
+ "key_points": [
+  "Trabalhos no exterior condicionados ou interditos com aviso laranja ou vermelho do IPMA, nos termos de planos de prevenção.",
+  "Dispensa do trabalho durante o aviso, salvo se houver tarefa alternativa sem exposição ou teletrabalho.",
+  "A dispensa conta como prestação efetiva de trabalho, sem perda de direitos.",
+  "Remuneração paga pelo empregador até ao 3.º dia e pela Segurança Social a partir do 4.º.",
+  "A violação das novas regras é contraordenação grave."
+ ],
+ "plain_language": "Quem trabalha na rua, por exemplo sujeito a calor extremo ou tempestades, poderia parar quando houvesse aviso laranja ou vermelho, sem perder dinheiro nem direitos. Se a empresa puder dar outra tarefa protegida ou teletrabalho, o trabalhador continua a trabalhar. Nos primeiros três dias paga a empresa; depois paga a Segurança Social.",
+ "context": "O LIVRE aponta o aumento de ondas de calor, cheias e tempestades associado às alterações climáticas, refere mortes causadas por estes fenómenos noutros países europeus, incluindo a de uma trabalhadora em Barcelona, e o comboio de tempestades de 2026 em Portugal. Invoca ainda a licença climática criada em Espanha.",
+ "analysis": "Protege trabalhadores expostos com um critério objetivo e prevê alternativas antes da dispensa. Os avisos abrangem territórios extensos e podem ser frequentes, com custos relevantes para empresas e Segurança Social, não estimados. Não há exceções para serviços essenciais ou de emergência. Há falhas de redação: os n.os 3 e 4 remetem para o n.º 1 quando a dispensa está no n.º 2, e o regime interdita trabalhos segundo planos que ainda terão de ser elaborados. A entrada em vigor depende do Orçamento do Estado seguinte.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A Segurança Social passaria a pagar a remuneração a partir do 4.º dia de dispensa; não há estimativa no texto."
+ },
+ "affected": [
+  "trabalhadores ao ar livre",
+  "empregadores",
+  "Segurança Social"
+ ],
+ "categories": [
+  "trabalho",
+  "seguranca",
+  "ambiente"
+ ],
+ "tags": [
+  "calor extremo",
+  "avisos do ipma",
+  "dispensa climática",
+  "segurança no trabalho"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

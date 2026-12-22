@@ -1,0 +1,38 @@
+{
+ "short_title": "Suspender o prazo do inquérito parlamentar ao INEM no Natal",
+ "summary": "Projeto de Resolução do Presidente da Assembleia da República que suspende a contagem do prazo de funcionamento da Comissão Parlamentar de Inquérito ao Instituto Nacional de Emergência Médica (INEM) entre 11 de dezembro de 2026 e 5 de janeiro de 2027, inclusive. O pedido partiu da própria Comissão, nos termos do artigo 11.º do Regime Jurídico dos Inquéritos Parlamentares (Lei n.º 5/93), tendo em conta a interrupção dos trabalhos parlamentares por ocasião do Natal e do Ano Novo e a necessidade de permitir ao Deputado relator elaborar o relatório preliminar.",
+ "key_points": [
+  "Suspende a contagem do prazo da comissão de inquérito ao INEM.",
+  "A suspensão decorre de 11 de dezembro de 2026 a 5 de janeiro de 2027, inclusive.",
+  "Coincide com a interrupção parlamentar do Natal e Ano Novo.",
+  "Permite ao relator elaborar o relatório preliminar."
+ ],
+ "plain_language": "A comissão do Parlamento que investiga o INEM tem um prazo para concluir o trabalho. Esta resolução pausa essa contagem durante a época do Natal e Ano Novo, enquanto o deputado responsável escreve a primeira versão do relatório. Não muda o tema nem as conclusões da investigação. Assim, a pausa não gasta o prazo.",
+ "context": "A Comissão pediu a suspensão devido à interrupção dos trabalhos parlamentares no Natal e Ano Novo e para permitir ao Deputado relator elaborar o relatório preliminar. O Presidente da Assembleia da República submete esse pedido através deste projeto de resolução, ao abrigo da lei dos inquéritos parlamentares.",
+ "analysis": "É uma medida processual prevista na lei, com um período claramente definido e uma justificação concreta. Evita que a pausa parlamentar reduza o tempo útil do inquérito e dá margem à redação do relatório. Tem como contrapartida adiar no calendário a conclusão dos trabalhos. O texto não indica quanto tempo de prazo resta nem quando se espera o relatório final, o que limita a perceção do efeito total das suspensões sobre a duração do inquérito.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "É uma decisão procedimental sobre a contagem de um prazo, sem despesa ou receita referida no texto."
+ },
+ "affected": [
+  "deputados da comissão de inquérito",
+  "INEM"
+ ],
+ "categories": [
+  "instituicoes",
+  "saude"
+ ],
+ "tags": [
+  "comissão de inquérito",
+  "inem",
+  "suspensão de prazo",
+  "natal"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

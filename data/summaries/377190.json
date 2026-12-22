@@ -1,0 +1,43 @@
+{
+ "short_title": "Contribuição temporária sobre lucros excedentários do setor petrolífero",
+ "summary": "A proposta do Governo cria a Contribuição de Solidariedade Temporária sobre o Setor Petrolífero, aplicável apenas ao período de tributação com início em 2026. Abrange empresas sujeitas a IRC (residentes ou com estabelecimento estável em Portugal) em que pelo menos 37,5% do volume de negócios provenha da extração ou refinação de petróleo. Incide, à taxa de 33%, sobre a parte do lucro tributável que exceda em mais de 20% a média dos lucros de 2024 e 2025, com um ajustamento baseado no método FIFO para os produtos consumidos na refinação. A receita é afeta ao Fundo Ambiental e ao IFAP para financiar apoios a famílias, bombeiros, setor social e transportes. A contribuição não é dedutível em IRC.",
+ "key_points": [
+  "Taxa de 33% sobre os lucros que excedam em 20% a média dos lucros tributáveis de 2024 e 2025, sendo essa média considerada zero se for negativa.",
+  "Aplica-se a empresas do petróleo bruto e da refinação, apenas no exercício com início em 2026.",
+  "O lucro tributável é acrescido da diferença positiva que resultaria da aplicação do método FIFO aos produtos consumidos na refinação.",
+  "A receita financia exclusivamente medidas de apoio adotadas após 28 de fevereiro de 2026.",
+  "A contribuição é autoliquidada pelo sujeito passivo até ao dia 20 do 9.º mês após o fim do período de tributação.",
+  "O valor pago não pode ser deduzido ao lucro tributável em IRC."
+ ],
+ "plain_language": "O Governo quer que as empresas petrolíferas paguem uma contribuição extra sobre os lucros de 2026 que sejam muito superiores ao habitual, porque considera que resultam da subida dos preços e não de mérito próprio. Só paga quem tiver lucros mais de 20% acima da média dos dois anos anteriores, e apenas sobre o excedente. O dinheiro serve para apoiar famílias, bombeiros, instituições sociais e empresas de transporte.",
+ "context": "O Governo invoca a instabilidade dos mercados internacionais de energia e a subida extraordinária dos preços dos combustíveis, que penaliza famílias e empresas, enquanto o setor petrolífero regista lucros excecionais não associados a eficiência ou investimento. Refere precedentes europeus de intervenção de emergência e o princípio da solidariedade.",
+ "analysis": "O desenho é delimitado: incide só sobre o excedente, num único exercício, com receita consignada a apoios. O ajustamento FIFO procura captar ganhos de valorização de existências. Contudo, o texto não apresenta estimativa de receita nem identifica quantas empresas serão abrangidas, podendo o universo ser muito reduzido. Aplica-se a um exercício já em curso à data da aprovação em Conselho de Ministros (julho de 2026), o que pode suscitar dúvidas sobre retroatividade. O limiar de 20% é uma escolha não justificada, e a comparação com apenas dois anos é sensível a resultados atípicos.",
+ "fiscal_impact": {
+  "direction": "aumenta_receita",
+  "explanation": "Cria uma contribuição extraordinária de 33% sobre lucros excedentários, com receita consignada a medidas de apoio; o texto não quantifica o montante esperado."
+ },
+ "affected": [
+  "empresas de extração e refinação de petróleo",
+  "famílias consumidoras de combustíveis",
+  "empresas de transporte de mercadorias e passageiros",
+  "bombeiros e setor social"
+ ],
+ "categories": [
+  "fiscalidade",
+  "energia",
+  "economia"
+ ],
+ "tags": [
+  "lucros excedentários",
+  "setor petrolífero",
+  "combustíveis",
+  "contribuição extraordinária"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

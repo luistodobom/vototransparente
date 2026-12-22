@@ -1,0 +1,41 @@
+{
+ "short_title": "Rever Lei das Finanças Regionais considerando custos da dupla insularidade",
+ "summary": "Este projeto de resolução do JPP, sem caráter vinculativo, recomenda ao Governo que, ao preparar a revisão da Lei das Finanças das Regiões Autónomas, tenha em conta os custos adicionais comprovados que cada Região suporta para prestar serviços públicos devido à insularidade, incluindo os que resultam da dependência de outra ilha, quando não estejam já refletidos no financiamento. Recomenda ainda que o Governo publique o relatório final do grupo de trabalho criado em julho de 2026 e o envie à Assembleia da República e às Assembleias Legislativas regionais, apresentando nos 90 dias seguintes à sua receção uma proposta de lei de revisão, ouvidas as Regiões, com os efeitos financeiros previstos para o Estado, a Madeira e os Açores.",
+ "key_points": [
+  "Considerar na revisão os custos adicionais comprovados da insularidade e da dupla insularidade na prestação de serviços públicos.",
+  "Publicar o relatório final do grupo de trabalho e remetê-lo aos parlamentos nacional e regionais.",
+  "Apresentar uma proposta de lei de revisão nos 90 dias seguintes à receção do relatório.",
+  "Indicar na proposta os efeitos financeiros para o Estado e para cada Região Autónoma."
+ ],
+ "plain_language": "Prestar um serviço numa ilha que depende de outra custa mais, por exemplo quando uma equipa médica tem de viajar. O JPP quer que a lei que regula o dinheiro transferido para a Madeira e os Açores tenha isso em conta. Pede também um prazo para o Governo levar a proposta ao Parlamento depois de receber o estudo já em curso. É uma recomendação, não uma lei.",
+ "context": "O JPP defende que o número de ilhas habitadas, já considerado na fórmula de transferências, não mostra o custo real de servir uma ilha dependente de outra. Nota que o grupo de trabalho tem até 31 de dezembro de 2027 para entregar o relatório, mas não há prazo para o Governo legislar.",
+ "analysis": "A proposta é focada, aproveita trabalho já em curso em vez de pedir novos estudos e acrescenta transparência quanto aos efeitos financeiros. Exigir custos «comprovados» e não cobertos evita duplicações, mas pode ser difícil de demonstrar, e o texto não propõe método, indicadores ou ponderações, nem apresenta qualquer quantificação. O prazo de 90 dias é claro, mas, sendo uma resolução, não obriga o Governo. O calendário depende da entrega do relatório, que pode ocorrer apenas no final de 2027.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "A recomendação não altera transferências; uma eventual revisão da lei poderia mudar o financiamento das Regiões, mas o texto não quantifica valores."
+ },
+ "affected": [
+  "Região Autónoma dos Açores",
+  "Região Autónoma da Madeira",
+  "residentes nas ilhas",
+  "Orçamento do Estado"
+ ],
+ "categories": [
+  "territorio",
+  "fiscalidade"
+ ],
+ "tags": [
+  "finanças regionais",
+  "insularidade",
+  "dupla insularidade",
+  "açores",
+  "madeira"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

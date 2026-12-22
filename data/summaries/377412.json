@@ -1,0 +1,44 @@
+{
+ "short_title": "Proteção contra deepfakes e conteúdos íntimos não consentidos feitos com IA",
+ "summary": "O LIVRE propõe que a Assembleia da República recomende ao Governo medidas contra a geração ou manipulação abusiva de imagem, voz e identidade com inteligência artificial. Pede um objetivo específico na Agenda Nacional de Inteligência Artificial, com metas e calendário, que inclua literacia nas escolas e famílias, formação de polícias e magistrados, ferramentas de deteção e dados nacionais por sexo e idade. Recomenda ainda a transposição da Diretiva (UE) 2024/1385 até 14 de junho de 2027, a remoção mais rápida de conteúdos ilícitos, mais meios para ANACOM, CNPD e ERC, orientações sobre as proibições e a rotulagem aplicáveis e um mecanismo único de informação, denúncia e apoio às vítimas.",
+ "key_points": [
+  "Incluir na Agenda Nacional de IA um objetivo de proteção da imagem, voz, identidade e intimidade, com metas e calendário.",
+  "Formar polícias e magistrados e disponibilizar ferramentas de deteção de conteúdos manipulados.",
+  "Transpor a Diretiva (UE) 2024/1385 até 14 de junho de 2027.",
+  "Acelerar a remoção de conteúdos, apoiando sinalizadores de confiança e defendendo prazos máximos na União Europeia.",
+  "Reforçar os meios da ANACOM, CNPD e ERC.",
+  "Criar um mecanismo único de denúncia e apoio psicológico e jurídico às vítimas."
+ ],
+ "plain_language": "Hoje é fácil usar inteligência artificial para criar vídeos falsos ou imagens de nudez de pessoas reais sem autorização. O LIVRE pede ao Governo que previna estes abusos, ensine a reconhecê-los, ajude a polícia a investigar, faça apagar os conteúdos mais depressa e crie um ponto único onde as vítimas possam denunciar e receber apoio. É uma recomendação, não uma lei.",
+ "context": "O partido aponta a generalização das ferramentas de IA generativa e o seu impacto sobretudo sobre mulheres e crianças, citando o caso da ferramenta Grok e dados da Internet Watch Foundation. Considera que o quadro europeu depende da ação do Estado e que a agenda nacional não tem medidas específicas.",
+ "analysis": "O projeto é abrangente e concreto, ligando prevenção, investigação, remoção e apoio às vítimas a instrumentos já existentes, com especial atenção à recolha de dados. Como resolução, não vincula o Governo. Não apresenta custos, indicadores ou prazos, exceto o da transposição da diretiva. Reconhece ser preciso avaliar a lei civil e penal, mas não o recomenda expressamente na parte resolutiva. As ferramentas de deteção têm fiabilidade limitada, questão que o texto não aborda. O mecanismo único pode simplificar o acesso, mas exige coordenação clara para não duplicar canais existentes.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A formação, as ferramentas de deteção, o reforço das autoridades e o mecanismo de apoio implicariam despesa se concretizados; o texto não apresenta montantes."
+ },
+ "affected": [
+  "vítimas de deepfakes",
+  "crianças e jovens",
+  "mulheres",
+  "plataformas digitais",
+  "autoridades de investigação"
+ ],
+ "categories": [
+  "direitos",
+  "ciencia",
+  "justica"
+ ],
+ "tags": [
+  "deepfakes",
+  "inteligência artificial",
+  "conteúdos íntimos",
+  "violência digital"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

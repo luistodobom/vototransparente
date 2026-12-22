@@ -1,0 +1,42 @@
+{
+ "short_title": "Dia Nacional da Comunicação e mais terapia da fala",
+ "summary": "Projeto de Resolução do BE para que a Assembleia da República consagre o dia 8 de janeiro como Dia Nacional da Comunicação e recomende ao Governo o reforço das respostas públicas às perturbações da comunicação: contratar mais terapeutas da fala para o SNS, integrá-los com vínculos estáveis nas escolas e nas equipas de intervenção precoce, simplificar e financiar o acesso a produtos de apoio à comunicação aumentativa e alternativa e promover campanhas e acessibilidade comunicacional nos serviços públicos. As recomendações ao Governo não são vinculativas.",
+ "key_points": [
+  "Consagrar 8 de janeiro como Dia Nacional da Comunicação.",
+  "Contratar terapeutas da fala para os cuidados primários, hospitalares e continuados do SNS.",
+  "Integrar terapeutas da fala com vínculos estáveis nas escolas e na intervenção precoce.",
+  "Simplificar e financiar os produtos de apoio à comunicação aumentativa e alternativa.",
+  "Promover campanhas e acessibilidade comunicacional nos serviços públicos."
+ ],
+ "plain_language": "O BE propõe criar o Dia Nacional da Comunicação e pede que haja mais terapeutas da fala nos hospitais, centros de saúde e escolas. Quer também que as pessoas que não conseguem falar consigam mais depressa os equipamentos que as ajudam a comunicar, e que os serviços públicos sejam acessíveis a todos.",
+ "context": "O BE invoca a Convenção sobre os Direitos das Pessoas com Deficiência e refere listas de espera no SNS, escolas sem capacidade para todas as crianças referenciadas e acesso lento aos produtos de apoio. Entende que uma efeméride só tem consequência se for acompanhada de meios.",
+ "analysis": "Ao juntar a data simbólica a medidas concretas de recursos humanos e produtos de apoio, a iniciativa vai além da sensibilização. Falta, porém, quantificar: não indica quantos terapeutas contratar, rácios por aluno, prazos, custos nem dados sobre tempos de espera que permitam medir o problema. A contratação depende da disponibilidade de profissionais e de decisões orçamentais, e as recomendações podem ficar por executar, dado não serem obrigatórias.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A contratação de terapeutas e o financiamento de produtos de apoio aumentariam a despesa, sem montantes indicados."
+ },
+ "affected": [
+  "pessoas com perturbações da comunicação",
+  "terapeutas da fala",
+  "alunos referenciados e famílias",
+  "utentes do SNS"
+ ],
+ "categories": [
+  "saude",
+  "educacao",
+  "direitos"
+ ],
+ "tags": [
+  "terapia da fala",
+  "dia nacional",
+  "produtos de apoio",
+  "intervenção precoce"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

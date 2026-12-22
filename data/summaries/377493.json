@@ -1,0 +1,40 @@
+{
+ "short_title": "Prevenir o abandono e apoiar quem cuida de animais",
+ "summary": "Projeto de resolução, não vinculativo, que recomenda ao Governo três linhas de ação. Primeiro, lançar uma campanha nacional de esterilização de animais, incluindo errantes, com prioridade para os recolhidos por associações de proteção animal e os de famílias carenciadas, em complemento das campanhas municipais e dos centros de recolha oficial. Segundo, reforçar os serviços veterinários e a alimentação de animais desses centros, de famílias carenciadas, de colónias registadas e de associações, incluindo protocolos com hospitais veterinários universitários e centros de atendimento, para consolidar uma rede pública veterinária. Terceiro, reforçar a comparticipação de despesas veterinárias e de alimentação e criar um banco alimentar animal, com armazenagem e transporte.",
+ "key_points": [
+  "Campanha nacional de esterilização, com prioridade para associações e famílias carenciadas.",
+  "Reforço dos cuidados veterinários e da alimentação, com protocolos com hospitais veterinários universitários.",
+  "Maior comparticipação das despesas de famílias carenciadas e associações.",
+  "Criação de um banco alimentar animal, com armazenagem e transporte."
+ ],
+ "plain_language": "O Bloco de Esquerda pede ao Governo que ajude a esterilizar mais animais, para haver menos animais abandonados, e que apoie famílias com poucos rendimentos e associações a pagar o veterinário e a comida. Propõe também um banco alimentar para animais, semelhante aos que existem para recolher e distribuir alimentos.",
+ "context": "O BE refere um censo que estimou mais de 930 mil animais errantes em Portugal continental. Considera que, após a proibição do abate em 2016, o Estado não assegurou meios suficientes, recaindo o esforço sobre associações, voluntários e famílias, e que os custos veterinários e de alimentação levam ao abandono.",
+ "analysis": "A proposta ataca causas do abandono com medidas preventivas e prioriza quem tem menos recursos. Não apresenta custos, metas de esterilização nem calendário, e não define “carência económica” nem critérios de acesso. A “comparticipação” a reforçar não é identificada ou quantificada. A articulação entre a Direção-Geral de Alimentação e Veterinária, referida na exposição, as autarquias e as associações não consta da parte resolutiva, o que deixa em aberto quem coordena a execução.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A campanha, os apoios veterinários e alimentares e o banco alimentar implicariam despesa pública, não quantificada no texto."
+ },
+ "affected": [
+  "associações zoófilas",
+  "famílias carenciadas com animais",
+  "centros de recolha oficial",
+  "médicos veterinários"
+ ],
+ "categories": [
+  "animais",
+  "familia"
+ ],
+ "tags": [
+  "animais errantes",
+  "esterilização",
+  "abandono animal",
+  "banco alimentar animal"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

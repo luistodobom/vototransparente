@@ -1,0 +1,41 @@
+{
+ "short_title": "Concluir a revisão da carreira dos bombeiros sapadores",
+ "summary": "Projeto de resolução, não vinculativo, que recomenda ao Governo que retome e conclua, com calendário acordado com os sindicatos, a negociação da revisão da carreira de bombeiro sapador e do estatuto dos bombeiros profissionais da administração local, cumprindo o protocolo negocial. Propõe negociar um sistema de avaliação de desempenho próprio e sem quotas; a organização do tempo de trabalho, assegurando o pagamento de todas as horas, incluindo a 36.ª hora semanal, o trabalho suplementar e os feriados; e a revisão da posição remuneratória de entrada. Recomenda ainda a aplicação uniforme do estatuto em todas as autarquias, impedindo que trabalhadores de outras carreiras exerçam funções de bombeiro sapador.",
+ "key_points": [
+  "Concluir a negociação da carreira, com calendário acordado com os sindicatos.",
+  "Negociar uma avaliação de desempenho própria e sem quotas.",
+  "Pagar todas as horas trabalhadas, incluindo a 36.ª hora semanal, horas extra e feriados.",
+  "Rever a remuneração de entrada na carreira.",
+  "Aplicar o estatuto de forma igual em todas as autarquias."
+ ],
+ "plain_language": "O Bloco de Esquerda pede ao Governo que termine as negociações com os sindicatos sobre a carreira dos bombeiros sapadores. Quer que todas as horas de trabalho sejam pagas, que a avaliação não limite o número de boas notas, que o salário inicial seja revisto e que as regras sejam iguais em todos os municípios.",
+ "context": "O BE afirma que a carreira esteve mais de duas décadas sem revisão e que o acordo de janeiro de 2025 foi um avanço, mas teve aplicação incorreta em várias autarquias e permanece parcialmente por cumprir. Aponta quotas na avaliação, horas não pagas e críticas sindicais à proposta negocial de outubro de 2026.",
+ "analysis": "A iniciativa identifica problemas concretos e respeita a negociação coletiva, em vez de fixar soluções unilateralmente. Ao mesmo tempo, já define resultados, como o fim das quotas e o pagamento de todas as horas, que condicionam essa negociação. Não estima custos nem indica quem os suporta, apesar de recaírem em boa parte sobre as autarquias. Não quantifica as autarquias com incumprimentos nem prevê um mecanismo de fiscalização da aplicação uniforme. As matérias de aposentação ficam para um projeto de lei separado.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "O pagamento de todas as horas e a revisão da remuneração de entrada tenderiam a aumentar a despesa com pessoal, sobretudo municipal; não há montantes."
+ },
+ "affected": [
+  "bombeiros sapadores",
+  "autarquias com corpos de bombeiros profissionais",
+  "sindicatos"
+ ],
+ "categories": [
+  "trabalho",
+  "seguranca",
+  "administracao"
+ ],
+ "tags": [
+  "bombeiros sapadores",
+  "carreira",
+  "negociação sindical",
+  "tempo de trabalho"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "short_title": "Criar um Instituto Nacional para a Computação Avançada",
+ "summary": "Recomenda ao Governo, sem caráter vinculativo apesar de o título dizer «determina», que constitua uma comissão instaladora de um Instituto Nacional para a Computação Avançada, Laboratório do Estado sob a forma de instituto público. O instituto atuaria como autoridade para a segurança digital e cibernética, fiscalizando software e hardware, promoveria a soberania digital, evitando clouds privadas, apoiaria o Estado na avaliação da inteligência artificial e faria investigação própria, divulgação e cooperação, incluindo na CPLP. A comissão teria o apoio de um conselho consultivo e científico alargado e um ano para propor missão, quadro de pessoal, sede e orçamento inicial, após o que o instituto seria criado.",
+ "key_points": [
+  "Criar uma comissão instaladora do instituto, com conselho consultivo e científico alargado.",
+  "Atribuir ao instituto funções de autoridade de segurança digital e de fiscalização de software e hardware.",
+  "Promover a soberania digital, com servidores e redes em território nacional sempre que possível.",
+  "Fazer investigação sobre cibersegurança, transparência, equidade e impactos das tecnologias.",
+  "Apresentar no prazo de um ano proposta de missão, pessoal, sede e orçamento."
+ ],
+ "plain_language": "O PCP quer que o Estado tenha um instituto público especializado em inteligência artificial e computação, que vigie riscos para os direitos das pessoas, apoie decisões públicas, faça investigação e reduza a dependência de grandes empresas estrangeiras. Primeiro seria nomeada uma equipa para preparar o projeto. É um pedido ao Governo, não uma obrigação.",
+ "context": "O PCP aponta violações de direitos ligadas a algoritmos, como invasão da privacidade, discriminação e decisões opacas, além dos impactos ambientais. Defende que dispersar competências por vários serviços deixaria o país mais frágil e dependente de interesses estrangeiros ou privados.",
+ "analysis": "Prevê uma fase preparatória antes da criação, concentra competências técnicas no Estado e dá atenção a custos ambientais e direitos. Contudo, junta no mesmo organismo regulação, fiscalização e investigação, o que pode criar conflitos de papéis. Não explica como se articula com as autoridades de cibersegurança existentes nem com o quadro europeu, do qual a exposição de motivos se demarca. O inventário de custos ambientais referido nos motivos não surge entre as funções recomendadas. Não há estimativa de custos, e o conselho consultivo numeroso pode dificultar a decisão.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A criação de um instituto com pessoal, instalações e infraestrutura própria implicaria despesa; o texto não indica montantes."
+ },
+ "affected": [
+  "administração pública",
+  "investigadores",
+  "cidadãos",
+  "empresas tecnológicas"
+ ],
+ "categories": [
+  "ciencia",
+  "administracao",
+  "direitos"
+ ],
+ "tags": [
+  "inteligência artificial",
+  "soberania digital",
+  "cibersegurança",
+  "laboratório do estado"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

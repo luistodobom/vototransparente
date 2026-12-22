@@ -1,0 +1,42 @@
+{
+ "short_title": "Subsídio para cuidadores informais sem condição de recursos",
+ "summary": "Projeto de lei que altera o Estatuto do Cuidador Informal e o Código do Trabalho. Passa a distinguir o cuidador principal a tempo completo, que não recebe remuneração profissional, do cuidador não principal a tempo parcial, que pode trabalhar. Admite o subsídio de apoio a cuidadores principais a tempo completo ou parcial e determina que a atribuição e o montante não dependam da composição nem dos rendimentos do agregado. Abrange pessoas cuidadas com ou sem prestações por dependência, mexe nas regras do descanso do cuidador em unidades de cuidados continuados e adapta a definição de trabalhador cuidador. O valor de referência é fixado em diploma próprio. Entra em vigor com o Orçamento do Estado subsequente.",
+ "key_points": [
+  "Atribuição e montante do subsídio independentes dos rendimentos do agregado, revogando-se o artigo sobre a condição de recursos.",
+  "Distinção entre cuidador a tempo completo e a tempo parcial, podendo este último trabalhar.",
+  "Possibilidade de reconhecimento quando a pessoa cuidada não recebe complemento por dependência.",
+  "Alterações ao pagamento do internamento temporário usado para o descanso do cuidador.",
+  "Ajuste no Código do Trabalho: trabalhador cuidador é o cuidador não principal reconhecido."
+ ],
+ "plain_language": "O LIVRE quer que mais pessoas que cuidam de familiares ou de outras pessoas possam receber apoio em dinheiro, sem que os rendimentos da família contem. Quem cuida a tempo parcial poderia continuar a trabalhar. A pessoa cuidada não teria de já receber um apoio por dependência para o cuidador ser reconhecido.",
+ "context": "O LIVRE considera que o Estatuto de 2019 impõe restrições desajustadas da realidade, como exigir certas prestações à pessoa cuidada ou excluir quem trabalha. Refere que o cuidado informal a idosos vale cerca de 5,9 mil milhões de euros por ano e que faltam respostas coletivas suficientes.",
+ "analysis": "A proposta simplifica o acesso e reconhece situações hoje menos protegidas. Contudo, o texto disponível mantém a expressão “condição de recursos” nos artigos 7.º e 10.º, apesar de a eliminar noutros; pode resultar da perda de formatação das supressões, mas tal como está é contraditório. Os artigos 10.º e 2.º também não são coerentes sobre quem é cuidador principal a tempo parcial, e o principal a tempo completo continua sem poder ter remuneração profissional. Não há estimativa de custos, e o valor do subsídio fica por definir.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "O alargamento do subsídio e o fim da dependência dos rendimentos aumentariam a despesa da Segurança Social; o texto não a quantifica."
+ },
+ "affected": [
+  "cuidadores informais",
+  "pessoas em situação de dependência",
+  "Segurança Social",
+  "entidades empregadoras"
+ ],
+ "categories": [
+  "familia",
+  "trabalho",
+  "saude"
+ ],
+ "tags": [
+  "cuidador informal",
+  "subsídio de apoio",
+  "condição de recursos",
+  "conciliação"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

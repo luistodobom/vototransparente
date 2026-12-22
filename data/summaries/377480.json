@@ -1,0 +1,45 @@
+{
+ "short_title": "Rever o Estatuto do Cuidador Informal e reforçar apoios",
+ "summary": "Projeto de resolução, não vinculativo, que recomenda ao Governo a revisão do Estatuto do Cuidador Informal. Propõe alargar o estatuto de cuidador principal a quem exerce atividade profissional; eliminar a condição de recursos e a idade da reforma como critérios do subsídio, atribuindo-o a todos os cuidadores; fixar o subsídio entre o salário mínimo nacional e um valor não inferior a 1,5 vezes o IAS; reconhecer a carreira contributiva anterior ao Estatuto e suportar as contribuições futuras; rever a lei laboral e criar licenças para cuidar pagas pela Segurança Social; garantir descanso gratuito, incluindo apoio domiciliário 24 horas; e reforçar a proteção dos ex-cuidadores, com subsídio social de desemprego e apoio psicológico.",
+ "key_points": [
+  "Reconhecer como principais os cuidadores que também trabalham.",
+  "Atribuir o subsídio a todos, sem condição de recursos nem limite ligado à idade da reforma.",
+  "Fixar o subsídio entre o salário mínimo e um valor não inferior a 1,5 vezes o IAS.",
+  "Reconhecer a carreira contributiva e criar licenças remuneradas para cuidar.",
+  "Garantir descanso gratuito, incluindo apoio domiciliário 24 horas.",
+  "Apoiar ex-cuidadores com subsídio social de desemprego e apoio psicológico durante um ano."
+ ],
+ "plain_language": "O PAN quer que o Governo melhore os direitos de quem cuida de pessoas dependentes. Todos os cuidadores poderiam receber um subsídio, mesmo tendo emprego ou outros rendimentos. Teriam descanso gratuito, licenças pagas e proteção na Segurança Social, e quem deixasse de cuidar, por exemplo após uma morte, receberia apoio para recomeçar.",
+ "context": "O PAN afirma que o reconhecimento legal de 2019 não se traduziu em apoio efetivo: cita cerca de 19 373 cuidadores reconhecidos e apenas cerca de 8 mil com subsídio, além de burocracia, perda de rendimentos, falta de descanso e reivindicações de uma petição da associação de cuidadores.",
+ "analysis": "A proposta é abrangente e inclui uma fase muitas vezes esquecida, a dos ex-cuidadores. O seu alcance financeiro é muito elevado, sobretudo com subsídio universal, sem estimativa de custo, fontes de financiamento, faseamento ou número de beneficiários. A eliminação da condição de recursos beneficia também agregados de rendimentos altos. A formulação do intervalo do subsídio é ambígua quanto ao valor máximo. A exposição sublinha a burocracia, mas a parte resolutiva não contém qualquer medida de simplificação. Falta capacidade demonstrada para assegurar apoio 24 horas.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "Alargar o subsídio, assumir contribuições, criar licenças pagas e descanso gratuito aumentaria significativamente a despesa; o texto não a quantifica."
+ },
+ "affected": [
+  "cuidadores informais",
+  "ex-cuidadores informais",
+  "pessoas em situação de dependência",
+  "Segurança Social",
+  "entidades empregadoras"
+ ],
+ "categories": [
+  "familia",
+  "trabalho",
+  "saude"
+ ],
+ "tags": [
+  "cuidador informal",
+  "subsídio de apoio",
+  "carreira contributiva",
+  "ex-cuidadores",
+  "licença para cuidar"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

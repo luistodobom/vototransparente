@@ -1,0 +1,38 @@
+{
+ "short_title": "Falta justificada quando há risco meteorológico no acesso ao trabalho",
+ "summary": "Projeto de Lei que altera o artigo 249.º do Código do Trabalho, sobre faltas justificadas. Acrescenta que a impossibilidade de prestar trabalho por facto não imputável ao trabalhador abrange a impossibilidade de aceder em segurança ao local de trabalho em consequência de aviso formal de entidade oficial com competência na área. A iniciativa pretende tornar expressa uma interpretação já possível na lei atual, aplicando-a a situações de risco meteorológico grave ou de calamidade. O texto não prevê regras novas sobre retribuição, comunicação ou prova da falta. A lei entraria em vigor no dia seguinte à publicação.",
+ "key_points": [
+  "Acrescenta um novo n.º 4 ao artigo 249.º do Código do Trabalho.",
+  "Considera justificada a falta quando não é possível chegar em segurança ao local de trabalho na sequência de aviso oficial.",
+  "Dirige-se a situações de risco meteorológico grave ou de calamidade.",
+  "Entra em vigor no dia seguinte ao da publicação."
+ ],
+ "plain_language": "Se uma tempestade, cheia ou outra situação de risco impedir um trabalhador de chegar ao trabalho em segurança, e houver um aviso oficial, a falta passaria claramente a ser justificada. Hoje essa solução depende da interpretação de uma regra geral. O projeto quer escrevê-la na lei para evitar dúvidas entre patrões e trabalhadores.",
+ "context": "O Chega refere as depressões de 2026, que fecharam estradas e suprimiram comboios, e um dia de novembro com 1857 ocorrências. Considera que a lei já permite justificar estas faltas, mas não o diz expressamente, o que abre espaço a interpretações diferentes.",
+ "analysis": "Clarificar a lei pode reduzir conflitos e dar segurança a trabalhadores e empregadores. Porém, há uma inconsistência: a exposição de motivos diz que um aviso meteorológico ou alerta, por si só, não basta e que deve haver impedimento concreto, mas a redação proposta liga a impossibilidade ao aviso formal e não exprime claramente essa condição nem a duração. Também não define que entidades ou níveis de aviso contam, nem esclarece a retribuição, o teletrabalho ou a prova. O risco no trabalho ao ar livre não é abordado.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Trata-se de uma clarificação do regime de faltas do Código do Trabalho, sem despesa pública prevista no texto."
+ },
+ "affected": [
+  "trabalhadores",
+  "empregadores"
+ ],
+ "categories": [
+  "trabalho",
+  "seguranca"
+ ],
+ "tags": [
+  "faltas justificadas",
+  "mau tempo",
+  "calamidade",
+  "código do trabalho"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

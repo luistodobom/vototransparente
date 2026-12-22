@@ -1,0 +1,42 @@
+{
+ "short_title": "Fiscalização e gestão em rede dos canis e gatis municipais",
+ "summary": "O LIVRE recomenda ao Governo que determine que cada Direção de Serviços da Direção-Geral de Alimentação e Veterinária (DGAV) elabore e execute um plano anual de fiscalização dos Centros de Recolha Oficial de animais de companhia, com um número mínimo de inspeções e prioridade a centros com denúncias antigas, sobrelotação, incumprimentos anteriores, instalações degradadas ou mortalidade elevada. Propõe um levantamento nacional da capacidade e lotação, indicando para cada centro alojamentos, capacidade máxima, ocupação e vagas. Recomenda ainda uma plataforma nacional gerida pela DGAV, com registo por microchip de todos os animais alojados e das entradas e saídas em tempo real, incluindo motivo e destino. A recomendação não é vinculativa.",
+ "key_points": [
+  "Planos anuais de fiscalização dos centros, com número mínimo de inspeções.",
+  "Priorizar centros sobrelotados, degradados, com denúncias, incumprimentos ou mortalidade elevada.",
+  "Fazer um levantamento nacional da capacidade e ocupação dos centros.",
+  "Criar uma plataforma nacional com registo dos animais por microchip em tempo real."
+ ],
+ "plain_language": "Muitos canis e gatis oficiais estão cheios e nem sempre são bem fiscalizados. O LIVRE quer que o Governo ponha a DGAV a fazer inspeções planeadas todos os anos, saiba quantas vagas há em cada centro e crie um sistema nacional para acompanhar cada animal através do microchip. É uma recomendação ao Governo.",
+ "context": "O partido refere mais de 40 mil animais recolhidos e pouco mais de 22 mil adoções em 2025, sobrelotação, ausência de planos de fiscalização com metas e informação dispersa. Cita casos de maus-tratos ou falhas em Foz Côa e Torre de Moncorvo, detetados muitas vezes após denúncias.",
+ "analysis": "A iniciativa propõe instrumentos concretos e mensuráveis, com critérios de risco, e a plataforma pode facilitar a gestão de vagas e o rastreio dos animais. Contudo, não fixa o número mínimo de inspeções, não estima custos nem avalia os recursos da DGAV e dos municípios para alimentar o sistema em tempo real. Não explica a articulação com os registos de animais de companhia já existentes, com risco de duplicação. Também não atua diretamente sobre as causas da sobrelotação, como abandono, esterilização ou adoção, referidas na exposição.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "As inspeções regulares, o levantamento e a plataforma nacional implicariam meios adicionais. O texto não apresenta montantes para estas medidas."
+ },
+ "affected": [
+  "Centros de Recolha Oficial",
+  "municípios",
+  "DGAV",
+  "animais de companhia acolhidos",
+  "associações de proteção animal"
+ ],
+ "categories": [
+  "animais",
+  "administracao"
+ ],
+ "tags": [
+  "centros de recolha oficial",
+  "dgav",
+  "fiscalização",
+  "microchip",
+  "bem-estar animal"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

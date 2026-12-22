@@ -1,0 +1,41 @@
+{
+ "short_title": "Campanha nacional de esterilização e devolução de cães errantes",
+ "summary": "O PCP recomenda ao Governo que lance em 2027 uma Campanha Nacional de Esterilização e Devolução de Cães Errantes, coordenada pela Direção-Geral de Alimentação e Veterinária em colaboração com os municípios e as associações zoófilas. Os cães só seriam devolvidos à liberdade após uma avaliação que confirme tratar-se de animais assilvestrados não perigosos e exclua fenótipos de raças potencialmente perigosas. Os animais seriam recenseados no sistema de informação de animais de companhia (SICAD), a título apenas informativo, com a identificação genérica «Cães CED», sem que os municípios assumam as responsabilidades de proprietários ou detentores. Propõe ainda a transferência para os municípios dos recursos financeiros adequados. A recomendação não é vinculativa.",
+ "key_points": [
+  "Lançar em 2027 uma campanha nacional de captura, esterilização e devolução de cães errantes.",
+  "Devolver apenas cães assilvestrados avaliados como não perigosos.",
+  "Registar os animais como «Cães CED», sem responsabilidade de detenção para os municípios.",
+  "Transferir para os municípios os meios financeiros necessários."
+ ],
+ "plain_language": "Há muitos cães a viver na rua e os canis municipais estão cheios. O PCP propõe capturar esses cães, esterilizá-los para não se reproduzirem e voltar a soltar os que não sejam perigosos, com dinheiro do Estado para os municípios. É um pedido ao Governo, que não fica obrigado a cumpri-lo.",
+ "context": "O partido aponta o crescimento das populações errantes e a sobrelotação crónica dos centros de recolha. Cita o censo de 2023, com 101 015 cães errantes no continente, e refere que só 13 dos 278 municípios fizeram mais de mil esterilizações. Muitos cães assilvestrados adultos têm poucas hipóteses de adoção.",
+ "analysis": "A esterilização em larga escala pode limitar a reprodução e aliviar os centros, e a proposta prevê avaliação de perigosidade e financiamento municipal. No entanto, a devolução de cães à via pública levanta riscos para a segurança das pessoas, a saúde pública, a fauna, os rebanhos e o bem-estar dos próprios animais, que o texto não analisa. A exclusão de responsabilidade dos municípios pode deixar por definir quem responde por danos ou cuida dos animais. Não há metas, custos, critérios detalhados de avaliação, acompanhamento posterior, nem verificação da compatibilidade com o regime legal em vigor.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A campanha exigiria transferências para os municípios para captura e esterilização. O texto não indica o montante."
+ },
+ "affected": [
+  "municípios",
+  "associações zoófilas",
+  "cães errantes",
+  "populações de zonas com cães assilvestrados"
+ ],
+ "categories": [
+  "animais",
+  "territorio",
+  "saude"
+ ],
+ "tags": [
+  "cães errantes",
+  "esterilização",
+  "captura e devolução",
+  "municípios"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

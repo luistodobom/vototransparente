@@ -1,0 +1,40 @@
+{
+ "short_title": "Garantir espaço para a Academia de Amadores de Música",
+ "summary": "Projeto de Resolução do PCP que recomenda ao Governo que, em articulação com a Câmara Municipal de Lisboa, garanta a continuidade da Academia de Amadores de Música, nomeadamente através de um espaço onde possa manter a atividade como escola de ensino artístico especializado e associação cultural. Para esse efeito, pede que se considere o edifício da ESTAMO inicialmente negociado com a Câmara, na Avenida de Berna, sem acréscimo de despesa face a esse acordo. Trata-se de uma recomendação sem força vinculativa.",
+ "key_points": [
+  "Garantir, com a Câmara de Lisboa, a manutenção da Academia de Amadores de Música.",
+  "Assegurar um espaço para a atividade regular de ensino artístico e cultural.",
+  "Considerar o edifício da ESTAMO na Avenida de Berna inicialmente negociado.",
+  "Aplicar essa solução sem qualquer acréscimo de despesa."
+ ],
+ "plain_language": "Uma escola de música centenária de Lisboa não viu renovado o arrendamento e precisa de novas instalações. O PCP pede ao Governo que ajude a encontrar uma solução, incluindo voltar à hipótese de um edifício do Estado na Avenida de Berna pelo valor que tinha sido combinado com a Câmara.",
+ "context": "Segundo o PCP, a Câmara cabimentou 7,2 milhões de euros para comprar o edifício à ESTAMO, mas a empresa alterou os valores com base em novas avaliações. O partido entende que o património público não deve ser gerido pela rentabilidade e que o Governo não se pode desresponsabilizar.",
+ "analysis": "A proposta é concreta ao indicar um imóvel e um limite de preço, aproveitando uma solução já negociada. Todavia, a própria exposição refere que a Academia e a Câmara avaliam uma localização alternativa com vantagens estruturais, que o articulado não considera. Vender abaixo de avaliações recentes pode colocar questões legais e de gestão patrimonial da ESTAMO, não abordadas. Não há prazos nem solução transitória, e a redação do segundo ponto é pouco clara.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O texto pede que não haja acréscimo de despesa para o comprador face ao acordo inicial, o que pode significar menor receita para a ESTAMO do que o valor agora pretendido."
+ },
+ "affected": [
+  "alunos e professores da Academia de Amadores de Música",
+  "escolas com ensino articulado",
+  "Câmara Municipal de Lisboa",
+  "ESTAMO"
+ ],
+ "categories": [
+  "cultura",
+  "educacao"
+ ],
+ "tags": [
+  "academia de amadores de música",
+  "estamo",
+  "avenida de berna",
+  "ensino artístico"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

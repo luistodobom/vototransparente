@@ -1,0 +1,44 @@
+{
+ "short_title": "Limitar a publicidade ao jogo e prevenir a adição à raspadinha",
+ "summary": "O projeto altera o Código da Publicidade e o decreto-lei da lotaria instantânea (raspadinha). Proíbe a publicidade a jogos e apostas, incluindo online, entre as 7h00 e as 22h30 em qualquer suporte, e proíbe a publicidade a lotarias instantâneas, bem como a exibição das suas marcas em eventos com menores. A partir de 1 de janeiro de 2028, a raspadinha fica limitada a um único tipo de jogo, com uma só denominação, acabando os jogos com nomes e imagens próprios. Prevê ainda a autoexclusão da raspadinha nos pontos de venda, articulada com a do jogo online num único pedido. O Governo regulamenta em 90 dias.",
+ "key_points": [
+  "Proibição da publicidade a jogos e apostas entre as 7h00 e as 22h30, em qualquer suporte.",
+  "Proibição da publicidade a lotarias instantâneas e das suas marcas em eventos com menores.",
+  "A partir de 2028, só pode existir um tipo de raspadinha, com denominação própria.",
+  "Criação de um mecanismo de autoexclusão da raspadinha nas lojas, articulado com o do jogo online.",
+  "A autoexclusão entra em vigor com o Orçamento do Estado subsequente à publicação."
+ ],
+ "plain_language": "O Bloco quer menos publicidade ao jogo: nada entre as 7 da manhã e as 22h30 e nenhuma publicidade às raspadinhas. Em vez de muitas raspadinhas diferentes, passaria a haver só uma a partir de 2028. Quem tem problemas com o jogo poderia pedir para ser impedido de comprar raspadinhas e de jogar online de uma só vez.",
+ "context": "O Bloco refere que a raspadinha representou 60% das vendas de jogos da Santa Casa em 2025 e pesa mais em pessoas de baixos rendimentos e idosos, citando um estudo que estima cerca de 100 mil adultos com problemas de jogo. Invoca também o crescimento do jogo online.",
+ "analysis": "Pontos fortes: atua na publicidade, no produto e na proteção de quem pede exclusão, assente em dados sobre grupos vulneráveis. Fragilidades: não explica como aplicar a autoexclusão em vendas físicas anónimas, o que pode exigir identificação dos compradores e levantar questões de proteção de dados. Não demonstra que ter um só tipo de raspadinha reduza o consumo, podendo a procura deslocar-se para outros jogos, incluindo ilegais. Proibir por horário \"em qualquer suporte\" é difícil de aplicar na internet e nos suportes fixos. Após a renumeração do artigo 21.º, a remissão do novo n.º 8 para o n.º 5 deve ser verificada. Não estima o impacto nas receitas.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "A restrição à raspadinha e à publicidade poderá reduzir receitas da Santa Casa e do setor, e a autoexclusão implicará custos; o texto não quantifica."
+ },
+ "affected": [
+  "jogadores e pessoas com problemas de jogo",
+  "Santa Casa da Misericórdia de Lisboa",
+  "operadores de jogos e apostas",
+  "meios de comunicação e anunciantes",
+  "mediadores de jogos sociais"
+ ],
+ "categories": [
+  "saude",
+  "consumidores",
+  "comunicacao"
+ ],
+ "tags": [
+  "raspadinha",
+  "publicidade ao jogo",
+  "autoexclusão",
+  "jogo patológico",
+  "santa casa"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

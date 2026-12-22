@@ -1,0 +1,41 @@
+{
+ "short_title": "Apoiar a digitalização do controlo e vigilância das pescas",
+ "summary": "Este projeto de resolução, não vinculativo, recomenda ao Governo apoios aos armadores de embarcações entre 12 e 15 metros para adquirir, instalar, manter e atualizar o Diário de Pesca Eletrónico e a monitorização remota exigidos pelo Regulamento (UE) 2023/2842. Propõe formação gratuita para mestres, armadores e tripulações de embarcações com menos de 15 metros, estatísticas por região, comprimento e arte de pesca, e o reforço de meios humanos, técnicos e informáticos do Centro de Controlo e Vigilância da Pesca. Recomenda ainda um relatório anual sobre o progresso, os apoios concedidos, a formação e os principais constrangimentos.",
+ "key_points": [
+  "Apoiar os custos dos equipamentos e software para embarcações de 12 a menos de 15 metros.",
+  "Dar formação gratuita a quem opera embarcações com menos de 15 metros.",
+  "Publicar dados sobre a frota sujeita às obrigações e o grau de cumprimento.",
+  "Reforçar o Centro de Controlo e Vigilância da Pesca para tratar o maior volume de dados.",
+  "Publicar anualmente um relatório de progresso sobre a implementação."
+ ],
+ "plain_language": "Novas regras europeias obrigam os barcos de pesca a registar as capturas por via eletrónica e a ter sistemas que mostram onde estão. O LIVRE quer que o Governo ajude os donos de barcos de 12 a 15 metros a pagar os equipamentos, dê formação gratuita e garanta que os serviços do Estado conseguem analisar os dados.",
+ "context": "O LIVRE refere que as novas obrigações europeias se aplicam de forma faseada até 2029, exigindo grande esforço a pequenas embarcações, e que a Comissão Europeia abriu um processo de infração contra Portugal por falhas no sistema nacional de controlo das pescas.",
+ "analysis": "Pontos fortes: antecipa obrigações já calendarizadas, combina apoio aos pescadores com capacidade de fiscalização e prevê transparência anual. Fragilidades: não indica montantes, fontes de financiamento, critérios de acesso nem prazos. Os apoios financeiros limitam-se às embarcações de 12 a 15 metros, deixando de fora a grande maioria da frota, com menos de 12 metros, que terá obrigações a partir de 2028. Não define medidas concretas para corrigir as falhas apontadas pela Comissão. Sendo uma recomendação, não garante execução dentro dos prazos europeus.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "Os apoios, a formação e o reforço de meios implicariam despesa se concretizados; o texto não apresenta valores."
+ },
+ "affected": [
+  "armadores e pescadores",
+  "Centro de Controlo e Vigilância da Pesca",
+  "consumidores de pescado"
+ ],
+ "categories": [
+  "agricultura",
+  "ciencia"
+ ],
+ "tags": [
+  "pescas",
+  "diário de pesca eletrónico",
+  "vms",
+  "fiscalização",
+  "regulamento de controlo"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

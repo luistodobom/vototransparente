@@ -1,0 +1,40 @@
+{
+ "short_title": "Programa nacional de salvaguarda do vitral histórico português",
+ "summary": "Este projeto de resolução do CHEGA, não vinculativo, recomenda ao Governo um conjunto de medidas para proteger o vitral histórico. Propõe um levantamento nacional em 180 dias, do período medieval ao século XX e independentemente do proprietário, integrado no inventário do património cultural, georreferenciado, acessível em linha e com indicação do estado de conservação. Pede o reforço da oficina de vitral do Mosteiro da Batalha, com quadro técnico estável e estatuto de centro nacional de referência, a continuidade da documentação dos vitrais da Batalha após o financiamento do PRR, formação especializada em parceria com instituições académicas e uma linha permanente no Fundo de Salvaguarda do Património Cultural para paróquias, misericórdias, autarquias e privados.",
+ "key_points": [
+  "Levantamento nacional do vitral histórico em 180 dias, com acesso público em linha.",
+  "Reforço da oficina do Mosteiro da Batalha com conservadores-restauradores em dedicação exclusiva e estatuto de centro nacional de referência.",
+  "Meios estáveis para a documentação dos vitrais da Batalha, a participação no Corpus Vitrearum e a publicação do volume nacional.",
+  "Cursos especializados de fabrico e restauro de vitrais e protocolos com o ensino superior e a investigação.",
+  "Linha de apoio permanente no Fundo de Salvaguarda, acessível a entidades religiosas, autárquicas e privadas."
+ ],
+ "plain_language": "O CHEGA quer que o Governo proteja os vitrais antigos do país, muitos deles frágeis e em degradação. Sugere fazer uma lista de todos os que existem, contratar especialistas para a oficina do Mosteiro da Batalha, formar novos profissionais e criar um apoio financeiro para quem tem vitrais para restaurar. Como é uma recomendação, o Governo não é obrigado a cumpri-la.",
+ "context": "O proponente refere os danos das tempestades de 2026 em monumentos, a degradação dos vitrais quinhentistas da Batalha, a existência de uma única oficina especializada com poucos meios, a falta de inventário exaustivo e o fim previsto do financiamento do PRR que sustenta a documentação em curso.",
+ "analysis": "O diagnóstico é documentado e as medidas são concretas, aproveitando legislação e competências científicas existentes. Porém, não há estimativa de custos nem dotação, e a exposição fala num programa plurianual com hierarquia de riscos e proteção física dos conjuntos quinhentistas que não aparece na parte recomendatória. O prazo de 180 dias para inventariar acervos dispersos, incluindo privados, parece exigente. Parte da informação sobre a oficina baseia-se numa notícia de 2023, que pode estar desatualizada.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A aplicação implicaria contratação de técnicos, inventariação, formação e uma linha de apoio permanente; o texto não quantifica esses custos."
+ },
+ "affected": [
+  "conservadores-restauradores",
+  "Mosteiro da Batalha",
+  "paróquias e misericórdias",
+  "autarquias e proprietários privados"
+ ],
+ "categories": [
+  "cultura"
+ ],
+ "tags": [
+  "vitral",
+  "património cultural",
+  "mosteiro da batalha",
+  "conservação e restauro"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "short_title": "Horários, suplemento e reforma antecipada dos bombeiros sapadores",
+ "summary": "Projeto de lei que altera o estatuto dos bombeiros profissionais da administração local e o regime de pensões. Fixa em lei quatro turnos rotativos (12 horas de dia, 24 de descanso, 12 de noite e 48 de descanso), permitindo por regulamentação coletiva turnos de 24 horas seguidos de 72 de descanso. Cria um suplemento de 40% do vencimento base, pago 12 meses, que substitui o pagamento de trabalho suplementar, com exceções. Reconhece a carreira de bombeiro sapador como profissão de risco e desgaste rápido, com aposentação antecipada sem penalizações após 30 anos de serviço efetivo e limites de idade entre 50 e 60 anos, conforme a categoria.",
+ "key_points": [
+  "Turnos rotativos de 12 horas fixados em lei, com opção de 24 horas de serviço e 72 de descanso por via coletiva.",
+  "Suplemento de 40% do vencimento base, em vez do pagamento de trabalho suplementar, salvo exceções.",
+  "Regras sobre mudança de turno, com aviso mínimo de 30 dias, salvo exceções.",
+  "Reconhecimento como profissão de risco e desgaste rápido.",
+  "Aposentação sem penalizações com 30 anos de serviço, com limites de 50 a 60 anos conforme a categoria.",
+  "Contagem do tempo nas Forças Armadas como serviço efetivo."
+ ],
+ "plain_language": "O Chega propõe regras fixas para os turnos dos bombeiros sapadores das câmaras. Em vez de receberem horas extraordinárias na maior parte dos casos, teriam um acréscimo de 40% sobre o salário base. Poderiam também reformar-se mais cedo, sem cortes na pensão, depois de 30 anos de serviço, em idades que dependem do posto.",
+ "context": "Os proponentes dizem que o modelo de turnos já praticado tem o apoio de sindicatos, comandos e autarquias e deve ficar na lei. Apontam uma média efetiva de 42 horas semanais e um aumento de 81%, em cinco anos, dos bombeiros sapadores com mais de 55 anos, o que põe em risco a resposta.",
+ "analysis": "A consagração dos turnos dá previsibilidade e a reforma antecipada responde ao envelhecimento dos efetivos. Porém, a exposição afirma que o suplemento de 40% não aumenta a despesa municipal, sem apresentar cálculos que o demonstrem, e nada estima quanto ao custo das pensões antecipadas nem à reposição de efetivos. Há falhas de redação: a numeração do artigo 23.º repete o n.º 4, e a exposição refere parecer sindical vinculativo que o articulado não prevê. A escolha do horário de 24 horas pode levantar questões de fadiga e segurança não analisadas.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A aposentação antecipada sem penalizações tenderá a aumentar a despesa com pensões; o efeito líquido do suplemento de 40% é incerto, embora os autores afirmem não haver acréscimo para os municípios."
+ },
+ "affected": [
+  "bombeiros sapadores",
+  "câmaras municipais",
+  "sistemas de pensões (CGA e Segurança Social)"
+ ],
+ "categories": [
+  "trabalho",
+  "seguranca",
+  "administracao"
+ ],
+ "tags": [
+  "bombeiros sapadores",
+  "desgaste rápido",
+  "aposentação antecipada",
+  "horário por turnos",
+  "suplemento remuneratório"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

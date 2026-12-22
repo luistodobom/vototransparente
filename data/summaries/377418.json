@@ -1,0 +1,43 @@
+{
+ "short_title": "Aproveitar os efluentes da pecuária para produzir biometano",
+ "summary": "Este projeto de resolução, não vinculativo, recomenda ao Governo que acelere a Estratégia Nacional para os Efluentes Agropecuários e Agroindustriais 2030 e a articule com o Plano de Ação para o Biometano. Propõe concentrar o aproveitamento em zonas com muitos efluentes, excesso de nutrientes ou risco de contaminação das águas, sem aumentar o efetivo pecuário, criar protocolos de recolha com rastreabilidade e um mapa de zonas prioritárias. Recomenda ainda financiamento prioritário no plano da Política Agrícola Comum para cooperativas e organizações de produtores, e apoios a projetos de pequena e média dimensão, evitando custos sem contrapartida para quem fornece efluentes.",
+ "key_points": [
+  "Acelerar a estratégia nacional para os efluentes e articulá-la com o plano do biometano.",
+  "Priorizar zonas com poluição ou excesso de efluentes, sem aumentar o número de animais.",
+  "Criar protocolos entre municípios, operadores, agricultores e cooperativas, com rastreabilidade das matérias-primas.",
+  "Elaborar um mapa nacional de zonas prioritárias para unidades de tratamento.",
+  "Financiar projetos de valorização energética e de pequena e média dimensão."
+ ],
+ "plain_language": "Os dejetos e águas sujas das explorações de animais podem poluir o solo e a água. O LIVRE propõe usá-los para produzir um gás renovável, o biometano, e um adubo natural. Quer que o Governo comece pelas zonas mais afetadas, apoie agricultores e cooperativas e garanta que isto não serve de pretexto para criar mais animais.",
+ "context": "O LIVRE aponta a poluição de água e solo e as emissões da pecuária, cerca de 13% das emissões nacionais, e a fraca execução da estratégia de 2022. Vê no biometano uma forma de reduzir a dependência de combustíveis fósseis e de adubos químicos.",
+ "analysis": "Pontos fortes: liga o combate à poluição à produção de energia e fertilizante, aproveita estratégias já aprovadas, exige rastreabilidade e tenta evitar o aumento da produção intensiva. Fragilidades: não fixa metas, prazos nem montantes, e não explica como garantir na prática que o efetivo não cresce. Não avalia a viabilidade económica das unidades, sobretudo pequenas, nem os impactos do transporte, das fugas de metano ou dos odores, nem o destino do digerido onde já há excesso de nutrientes. Reorientar o financiamento agrícola pode retirar verbas a outras prioridades. A recomendação não é vinculativa.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "As linhas de financiamento e apoios implicariam despesa pública ou reafetação de fundos da Política Agrícola Comum; o texto não indica montantes."
+ },
+ "affected": [
+  "agricultores e produtores pecuários",
+  "cooperativas e organizações de produtores",
+  "autarquias",
+  "populações de zonas com poluição agropecuária"
+ ],
+ "categories": [
+  "ambiente",
+  "energia",
+  "agricultura"
+ ],
+ "tags": [
+  "biometano",
+  "efluentes pecuários",
+  "digestão anaeróbia",
+  "nitratos",
+  "economia circular"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

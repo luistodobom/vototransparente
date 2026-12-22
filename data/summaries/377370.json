@@ -1,0 +1,40 @@
+{
+ "short_title": "Mostrar o peso dos impostos no preço nas gasolineiras",
+ "summary": "O projeto altera o artigo 30.º do Decreto-Lei n.º 199/2026, que obriga os postos a afixar a redução do imposto sobre os produtos petrolíferos (ISP) face à taxa de referência de 2018. Mantém a diferença entre o ISP de referência e o ISP em vigor, ambos com IVA, e passa a incluir a percentagem que o total dos impostos representa no preço por litro, sob a menção «Redução ISP+IVA Carga fiscal sobre os combustíveis». Revoga ainda o n.º 3 do artigo, eliminando as coimas de 1 000 a 3 000 euros pela falta de afixação ou por informação desatualizada. A lei entraria em vigor no dia seguinte à publicação.",
+ "key_points": [
+  "Os postos passariam a informar também o peso percentual dos impostos no preço de cada combustível.",
+  "A informação deve estar visível junto ou nos equipamentos de abastecimento.",
+  "A menção a afixar passa a ser «Redução ISP+IVA Carga fiscal sobre os combustíveis».",
+  "São revogadas as coimas de 1 000 a 3 000 euros por falta de afixação."
+ ],
+ "plain_language": "Desde há pouco, as bombas têm de mostrar quanto o Governo baixou o imposto sobre os combustíveis. A Iniciativa Liberal não concorda com a obrigação, mas diz que, a existir, deve mostrar também que parte do preço de cada litro são impostos. Quer ainda que os postos deixem de pagar multa se não afixarem a informação.",
+ "context": "A IL critica a obrigação criada pelo Governo, sem debate público e com prazo de 10 dias, por impor custos aos postos e mostrar só o desconto. Defende que o dado útil para o consumidor é o peso dos impostos no preço final, já presente nas faturas.",
+ "analysis": "Ponto forte: dá ao consumidor uma informação mais completa sobre a composição do preço e útil mesmo sem desconto. Fragilidades: a redação do novo n.º 1 é confusa, pois a percentagem dos impostos aparece colada à alínea b), deixando de ser claro o que se deve afixar e como calcular. Sem coimas, o cumprimento passa a ser pouco exigível, embora a obrigação se mantenha. A percentagem varia com o preço de cada posto, o que pode exigir atualizações frequentes e custos adicionais, contrariando a preocupação com os encargos. Não define quem calcula ou fornece o valor, nem um período de adaptação.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Não altera impostos; a revogação das coimas pode eliminar uma receita eventual, sem montante indicado."
+ },
+ "affected": [
+  "postos de abastecimento de combustíveis",
+  "consumidores de combustíveis"
+ ],
+ "categories": [
+  "consumidores",
+  "fiscalidade",
+  "energia"
+ ],
+ "tags": [
+  "combustíveis",
+  "isp",
+  "transparência fiscal",
+  "postos de abastecimento",
+  "coimas"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

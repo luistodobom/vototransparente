@@ -1,0 +1,45 @@
+{
+ "short_title": "Reforçar o subsídio, licenças e descanso dos cuidadores informais",
+ "summary": "Projeto de Lei do BE que altera o Estatuto do Cuidador Informal. O subsídio ao cuidador principal passa a ter valor fixo entre 1,5 vezes o IAS e o salário mínimo, acumulável com pensões, e os complementos por dependência deixam de contar como rendimento. Cria licença e subsídios para cuidadores não principais e um apoio a quem reduz o horário. O descanso passa para 60 dias por ano, sem comparticipação familiar. O tempo como cuidador principal conta para a pensão, sem limite, com majoração. Não familiares podem ser cuidadores principais sem viver com a pessoa cuidada.",
+ "key_points": [
+  "Subsídio mensal fixo, não inferior a 1,5 vezes o IAS nem superior ao salário mínimo, acumulável com pensões.",
+  "Licença e subsídios para cuidadores não principais que trabalham.",
+  "Apoio a quem reduz o horário, garantindo rendimento não inferior ao salário mínimo.",
+  "Descanso de 60 dias por ano, sem pagamento pela família.",
+  "Contagem de todo o tempo de cuidados para a reforma, incluindo períodos passados, com pensão majorada.",
+  "Reconhecimento de não familiares sem coabitação e troca eletrónica de dados entre serviços."
+ ],
+ "plain_language": "Quem cuida de uma pessoa dependente passaria a ter um apoio mensal fixo e mais alto, mesmo sendo reformado. Quem trabalha teria faltas e licenças pagas e compensação se reduzisse o horário. Haveria mais dias de descanso e os anos dedicados a cuidar contariam para a reforma. Ainda é apenas uma proposta, a votar no Parlamento.",
+ "context": "O BE diz que, sete anos após o Estatuto, os apoios deixam de fora quem mais precisa: em julho de 2025 havia 17 796 cuidadores reconhecidos e, à data da petição, pouco mais de 6 mil dos cerca de 16 500 recebiam subsídio. Refere condições de acesso apertadas, licenças não pagas e carreiras contributivas interrompidas.",
+ "analysis": "O projeto responde a falhas identificadas, como licenças sem retribuição e perda de pensão, e respeita a norma-travão. Porém, não apresenta estimativa de custos, apesar de várias medidas serem onerosas, e remete valores e regras essenciais (majoração, apoio à redução de horário, prova de períodos passados) para regulamentação. Provar cuidados antigos pode ser difícil e gerar litígios ou abusos. Garantir apoio domiciliário, até 24 horas, e mais vagas depende de capacidade instalada que pode não existir.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "Alarga subsídios, licenças, descanso gratuito e direitos de pensão suportados pelo Estado e pela Segurança Social; o texto não estima o custo total."
+ },
+ "affected": [
+  "cuidadores informais",
+  "pessoas cuidadas",
+  "Segurança Social",
+  "entidades empregadoras",
+  "instituições de apoio social e cuidados continuados"
+ ],
+ "categories": [
+  "familia",
+  "trabalho",
+  "saude"
+ ],
+ "tags": [
+  "cuidadores informais",
+  "subsídio de apoio",
+  "descanso do cuidador",
+  "pensões",
+  "licença"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

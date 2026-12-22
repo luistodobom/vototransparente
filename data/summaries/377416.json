@@ -1,0 +1,38 @@
+{
+ "short_title": "Salário mínimo de 1010 euros em 2027",
+ "summary": "Projeto de Resolução, não vinculativo, que recomenda ao Governo o aumento do salário mínimo nacional, a retribuição mínima mensal garantida, de 920 para 1010 euros, com efeitos a 1 de janeiro de 2027, e o compromisso de chegar aos 1250 euros em 2029. O valor proposto para 2027 representa mais 90 euros face ao atual e mais 40 euros do que os 970 euros previstos no Acordo Tripartido sobre Valorização Salarial e Crescimento Económico (2025–2028), que aponta para 1020 euros em 2028.",
+ "key_points": [
+  "Aumentar o salário mínimo nacional para 1010 euros a 1 de janeiro de 2027.",
+  "Assumir o compromisso de atingir 1250 euros em 2029.",
+  "Ultrapassar em 40 euros o valor previsto no acordo tripartido para 2027."
+ ],
+ "plain_language": "O LIVRE recomenda que o salário mínimo suba 90 euros em 2027, passando de 920 para 1010 euros por mês, e que chegue a 1250 euros em 2029. Argumenta que o valor atual não chega para acompanhar o custo da habitação e da vida. É uma recomendação ao Governo, que não é obrigado a segui-la.",
+ "context": "O LIVRE aponta as rendas e preços das casas em alta, a inflação prevista de 3,1% em 2026, cerca de um em cada cinco trabalhadores a receber o salário mínimo e a distância face a Espanha. Considera insuficientes os aumentos do acordo tripartido e refere que subidas anteriores não degradaram o emprego.",
+ "analysis": "Define valores e datas claros e fundamenta-os com dados de habitação, inflação e comparação europeia. Um salário mínimo mais alto reforça o poder de compra, mas pode pesar em empresas pequenas e setores de baixo valor acrescentado, e agravar a compressão salarial que o próprio texto reconhece. O argumento baseado na experiência passada não garante efeitos iguais com aumentos maiores. Não apresenta estimativas de impacto no emprego, preços, contas públicas ou Segurança Social, nem medidas de apoio.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "Aumentaria os custos salariais, incluindo no setor público, e as contribuições para a Segurança Social; o texto não apresenta estimativas."
+ },
+ "affected": [
+  "trabalhadores com o salário mínimo",
+  "empregadores",
+  "Segurança Social"
+ ],
+ "categories": [
+  "trabalho",
+  "economia"
+ ],
+ "tags": [
+  "salário mínimo",
+  "rendimentos",
+  "poder de compra",
+  "acordo tripartido"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

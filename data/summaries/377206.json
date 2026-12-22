@@ -1,0 +1,42 @@
+{
+ "short_title": "Jogo online: limites obrigatórios, pausas e restrições a bónus",
+ "summary": "Projeto de Lei que altera o regime jurídico dos jogos e apostas online. Obriga o jogador a definir, no registo, limites diários, semanais e mensais para depósitos e apostas, que não podem exceder os máximos fixados pelo Serviço de Regulação e Inspeção de Jogos. Impõe uma pausa de pelo menos 15 minutos após cada 60 minutos contínuos de jogo na mesma plataforma. Proíbe bónus de boas-vindas, vantagens não pecuniárias e promoções ligadas ao volume de apostas, depósitos ou perdas, ou dirigidas a jogadores autoexcluídos ou com sinais de risco. Os bónus a jogadores registados só são permitidos em contas com pelo menos 30 dias e alguma atividade.",
+ "key_points": [
+  "Limites obrigatórios de depósitos e apostas definidos no registo, com tetos fixados pelo regulador.",
+  "A redução de um limite tem efeito imediato, mas o aumento só produz efeitos passados 7 dias.",
+  "Pausa obrigatória mínima de 15 minutos após 60 minutos contínuos de jogo, com informação sobre tempo e valores apostados.",
+  "Proibição de bónus de registo, de ofertas como bilhetes ou viagens e de bónus ligados a apostas, depósitos ou perdas.",
+  "Bónus apenas para contas com pelo menos 30 dias e atividade, respeitando as restantes proibições."
+ ],
+ "plain_language": "Quem jogar ou apostar pela Internet teria de fixar um máximo de dinheiro que pode usar, dentro de um teto definido pelo regulador. Depois de uma hora seguida de jogo, teria de parar 15 minutos. As empresas deixariam de poder dar bónus a quem se regista ou oferecer prémios para incentivar a apostar mais. O objetivo é reduzir o risco de dependência.",
+ "context": "O LIVRE refere o aumento dos registos autoexcluídos para 413,7 mil no 2.º trimestre de 2026 e dos utentes em tratamento por dependência do jogo, de 358 para 782 entre 2023 e 2025. Sustenta que os atuais limites e pausas são facultativos e que a OMS recomenda mecanismos obrigatórios.",
+ "analysis": "As medidas são concretas e atacam fatores de risco, como as sessões longas e os incentivos comerciais, seguindo recomendações internacionais. Contudo, os limites e pausas aplicam-se por plataforma, podendo o jogador mudar para outra, e regras mais apertadas podem levar alguns para operadores ilegais, risco que o texto não aborda. Não há critérios para fixar os tetos nem sanções específicas para o incumprimento. O regulador teria de fixar limites até ao final de 2026, prazo que parece difícil de articular com a entrada em vigor 90 dias após publicação.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "Menos jogo pode reduzir a receita fiscal associada e, eventualmente, os custos com tratamento; o texto não apresenta estimativas."
+ },
+ "affected": [
+  "jogadores online",
+  "operadores de jogos e apostas online",
+  "Serviço de Regulação e Inspeção de Jogos"
+ ],
+ "categories": [
+  "saude",
+  "consumidores",
+  "economia"
+ ],
+ "tags": [
+  "jogo online",
+  "apostas",
+  "dependência do jogo",
+  "bónus",
+  "autoexclusão"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

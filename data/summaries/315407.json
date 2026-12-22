@@ -1,0 +1,43 @@
+{
+ "short_title": "Proteger trabalhadores em calor e condições meteorológicas extremas",
+ "summary": "O projeto altera o Código do Trabalho e o regime de segurança e saúde no trabalho. Com aviso meteorológico laranja ou vermelho, o trabalhador fica dispensado de trabalhar no exterior ou em espaços não vedados, podendo o empregador passar tarefas para o interior ou reduzir o horário. Cria pausas a cada duas horas: 20 minutos acima de 33ºC e 10 minutos acima de 28ºC no exterior ou 30ºC em ambiente fechado. Nada disto implica perda de retribuição ou de direitos, contando como trabalho efetivo. Atividades expostas a condições extremas passam a proibidas ou condicionadas e de risco elevado. A violação da dispensa e das pausas é contraordenação grave.",
+ "key_points": [
+  "Dispensa de trabalho no exterior durante avisos meteorológicos laranja ou vermelho, designadamente na construção, agricultura, silvicultura e obras rodoviárias.",
+  "Pausas de 20 ou 10 minutos a cada duas horas, consoante a temperatura.",
+  "Sem perda de retribuição ou direitos, sendo o tempo considerado trabalho efetivo.",
+  "Trabalhos no exterior com exposição extrema passam a ser considerados de risco elevado.",
+  "Os instrumentos de contratação coletiva mais favoráveis aos trabalhadores prevalecem."
+ ],
+ "plain_language": "Quando houver avisos laranja ou vermelho do tempo, por exemplo por calor extremo, quem trabalha na rua não teria de o fazer e continuaria a receber o salário. A empresa poderia dar-lhe tarefas no interior ou reduzir o horário. Com muito calor, todos os abrangidos teriam pausas extra a cada duas horas. Empresas que não cumpram seriam multadas.",
+ "context": "O Bloco de Esquerda afirma que as alterações climáticas estão a agravar ondas de calor e outros fenómenos extremos, que a lei nacional tem décadas e normas genéricas, e que muitos trabalhadores, como migrantes agrícolas no Alentejo, ficam expostos a riscos para a saúde e a vida.",
+ "analysis": "Pontos fortes: cria critérios objetivos (avisos meteorológicos e temperaturas), protege o salário e responde a um risco real de saúde. Fragilidades: os avisos laranja ou vermelho abrangem fenómenos muito diferentes, e a dispensa não prevê exceções expressas para serviços essenciais ou de emergência. Não se define quem mede a temperatura nem onde. O empregador suporta integralmente o custo, sem apoios, com efeito relevante em setores sazonais. O artigo 1.º refere alterar o regime da função pública, mas não há artigo que altere a respetiva lei. A entrada em vigor imediata deixa pouco tempo de adaptação.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O custo principal recai sobre os empregadores; o setor público, enquanto empregador, poderá ter encargos, mas o texto não apresenta montantes."
+ },
+ "affected": [
+  "trabalhadores ao ar livre",
+  "empresas de construção",
+  "agricultores e empresas agrícolas",
+  "empregadores públicos"
+ ],
+ "categories": [
+  "trabalho",
+  "saude",
+  "ambiente"
+ ],
+ "tags": [
+  "calor extremo",
+  "avisos meteorológicos",
+  "pausas no trabalho",
+  "segurança no trabalho",
+  "alterações climáticas"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

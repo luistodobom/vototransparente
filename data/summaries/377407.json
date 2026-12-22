@@ -1,0 +1,43 @@
+{
+ "short_title": "Reforço da proteção de trabalhadores em meteorologia extrema",
+ "summary": "Projeto de Lei que altera o Código do Trabalho e o regime de segurança e saúde no trabalho. Proíbe o empregador de obrigar a trabalhar no exterior em condições extremas ou com aviso laranja ou vermelho do IPMA que o desaconselhe, e dispensa do trabalho quem exerce funções ao ar livre, salvo se houver tarefas alternativas. As interrupções contam como tempo de trabalho. Exige planos, pausas, equipamentos de proteção e formação, com pausas de dez minutos a cada duas horas quando a temperatura corporal não se mantenha estável. Protege especialmente grávidas, puérperas, lactantes e menores e salvaguarda direitos já adquiridos.",
+ "key_points": [
+  "Dispensa do trabalho com aviso laranja ou vermelho para funções ao ar livre, salvo se existirem tarefas alternativas conexas.",
+  "Proibição de obrigar a trabalhar no exterior em condições meteorológicas extremas, com as interrupções a contar como tempo de trabalho.",
+  "Pausas de dez minutos a cada duas horas quando o trabalho não permita manter estável a temperatura corporal.",
+  "Planos obrigatórios com limites de exposição, pausas, equipamentos de proteção e formação, comunicados à inspeção do trabalho.",
+  "Dispensa sem perda de retribuição para grávidas, puérperas e lactantes expostas a estas condições.",
+  "A contratação coletiva pode fixar regras mais favoráveis."
+ ],
+ "plain_language": "Quando o tempo for perigoso, como em ondas de calor ou frio, temporais ou neve, quem trabalha na rua não poderia ser obrigado a fazê-lo. As empresas teriam de ter um plano, dar pausas, proteção e formação. Grávidas e jovens teriam proteção reforçada. Se houver outra tarefa segura, o trabalhador pode ser chamado a fazê-la.",
+ "context": "O PCP refere a frequência crescente de fenómenos extremos, os riscos de golpe de calor, hipotermia e acidentes, e as conclusões aprovadas pela Organização Internacional do Trabalho em abril de 2026. Defende a suspensão do trabalho sem perda de retribuição.",
+ "analysis": "É um quadro abrangente que combina prevenção, pausas e direito à dispensa, com contraordenações. No entanto, há redundâncias e falta de uniformidade: as condições que ativam a proteção variam entre artigos, o que pode gerar litígios. A lista de alterações menciona o artigo 214.º, mas o texto altera o 213.º. Não prevê exceções para serviços essenciais e o encargo parece recair sobre o empregador, sem apoio público, o que pode pesar em microempresas e setores como a construção e a agricultura. O impacto não é estimado.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "Os custos com retribuição durante as dispensas recaem sobretudo sobre os empregadores, incluindo públicos; o texto não os quantifica."
+ },
+ "affected": [
+  "trabalhadores ao ar livre",
+  "empregadores",
+  "trabalhadoras grávidas, puérperas e lactantes",
+  "trabalhadores menores"
+ ],
+ "categories": [
+  "trabalho",
+  "saude",
+  "seguranca"
+ ],
+ "tags": [
+  "meteorologia extrema",
+  "segurança no trabalho",
+  "pausas obrigatórias",
+  "avisos do ipma"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

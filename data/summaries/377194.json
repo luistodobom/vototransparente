@@ -1,0 +1,39 @@
+{
+ "short_title": "Recomendar o aumento do salário mínimo para 1 100 euros em 2027",
+ "summary": "Este projeto de resolução recomenda ao Governo que aumente a retribuição mínima mensal garantida (salário mínimo nacional) para 1 100 euros, com efeitos a 1 de janeiro de 2027. Em 2026, o valor passou de 870 para 920 euros. Na exposição de motivos, o PCP associa o aumento a outras medidas, como a revogação da caducidade da contratação coletiva, a reposição do princípio do tratamento mais favorável e a valorização geral dos salários em 15% e pelo menos 150 euros, mas a recomendação final refere-se apenas ao salário mínimo. Por ser um projeto de resolução, não é vinculativo.",
+ "key_points": [
+  "Recomenda o salário mínimo nacional de 1 100 euros a partir de 1 de janeiro de 2027.",
+  "Representa um acréscimo de 180 euros face aos 920 euros fixados em 2026.",
+  "É uma recomendação ao Governo, sem força obrigatória.",
+  "A justificação invoca o custo de vida, sobretudo com habitação, alimentos e combustíveis."
+ ],
+ "plain_language": "O PCP pede à Assembleia que aconselhe o Governo a subir o salário mínimo de 920 para 1 100 euros no início de 2027. Argumenta que os preços, em especial das casas, subiram mais do que os salários permitem acompanhar. Mesmo que seja aprovada, a resolução não obriga o Governo a fazer o aumento.",
+ "context": "Segundo o PCP, o salário mínimo evoluiu de forma insuficiente: se tivesse acompanhado a inflação e a produtividade, teria superado os 1 200 euros em 2024. O partido refere quase dois milhões de pessoas em risco de pobreza ou exclusão e a emigração jovem.",
+ "analysis": "A proposta é clara, com valor e data definidos, e responde à perda de poder de compra, podendo estimular o consumo e aumentar contribuições para a Segurança Social. Contudo, um aumento de cerca de 20% num só ano é muito superior à média de 4,2% a 4,5% que o próprio texto refere, e não há avaliação do impacto nas empresas, no emprego, nos preços ou na compressão dos salários intermédios, nem medidas de apoio à transição. Os efeitos positivos são afirmados sem estimativas quantificadas. Sendo apenas uma recomendação, não altera por si o salário mínimo.",
+ "fiscal_impact": {
+  "direction": "misto",
+  "explanation": "Se fosse implementada, a medida poderia aumentar as contribuições para a Segurança Social, como refere o texto, mas também os custos salariais de entidades públicas; não há montantes."
+ },
+ "affected": [
+  "trabalhadores com salário mínimo",
+  "entidades empregadoras",
+  "Segurança Social"
+ ],
+ "categories": [
+  "trabalho",
+  "economia"
+ ],
+ "tags": [
+  "salário mínimo",
+  "poder de compra",
+  "rendimentos",
+  "custo de vida"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

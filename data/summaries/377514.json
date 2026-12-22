@@ -1,0 +1,35 @@
+{
+ "short_title": "Suspensão do prazo do inquérito aos negócios dos incêndios rurais",
+ "summary": "Projeto de resolução apresentado pelo Presidente da Assembleia da República para suspender a contagem do prazo de funcionamento da Comissão Parlamentar de Inquérito aos Negócios dos Incêndios Rurais entre 16 de dezembro de 2026 e 4 de janeiro de 2027. A suspensão foi pedida pela própria comissão, ao abrigo do Regime Jurídico dos Inquéritos Parlamentares e do Regimento, para retomar as audições a 5 de janeiro de 2027. A iniciativa não altera o objeto do inquérito nem propõe outras medidas: limita-se a não contar aquele período para o prazo da comissão. Trata-se de uma deliberação sobre o funcionamento interno do Parlamento.",
+ "key_points": [
+  "Suspende a contagem do prazo da comissão de inquérito entre 16 de dezembro de 2026 e 4 de janeiro de 2027.",
+  "A suspensão foi solicitada pela própria comissão.",
+  "As audições deverão ser retomadas a 5 de janeiro de 2027."
+ ],
+ "plain_language": "O Parlamento tem uma comissão a investigar os negócios ligados aos incêndios rurais, com um prazo para concluir o trabalho. Esta proposta faz uma pausa na contagem desse prazo durante o período entre meados de dezembro e o início de janeiro, para que esses dias não sejam descontados. As audições regressam a 5 de janeiro.",
+ "context": "A justificação apresentada é o pedido da própria Comissão Parlamentar de Inquérito para suspender o prazo de funcionamento entre 16 de dezembro de 2026 e 4 de janeiro de 2027, a fim de retomar as audições no dia 5 de janeiro de 2027.",
+ "analysis": "Trata-se de um ato processual, com datas precisas e base legal indicada, que evita gastar o prazo do inquérito num período sem audições. Em contrapartida, adia o termo dos trabalhos e, portanto, a apresentação de conclusões. O texto não explica os motivos da interrupção nem indica quanto prazo resta à comissão. Também não permite avaliar se a pausa terá efeitos no calendário global do inquérito para além dos dias suspensos.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "A iniciativa apenas suspende a contagem de um prazo e o texto não refere qualquer despesa ou receita."
+ },
+ "affected": [
+  "membros da comissão de inquérito",
+  "entidades a ouvir pela comissão"
+ ],
+ "categories": [
+  "instituicoes"
+ ],
+ "tags": [
+  "comissão de inquérito",
+  "incêndios rurais",
+  "suspensão de prazo"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

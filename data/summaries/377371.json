@@ -1,0 +1,43 @@
+{
+ "short_title": "Novo fundo para o desporto financiado pelo imposto das apostas online",
+ "summary": "O projeto altera a repartição do Imposto Especial de Jogo Online (IEJO) nas apostas desportivas à cota. A parcela do regulador desce de 25% para 21,25%, mantêm-se os 37,5% para as entidades objeto de aposta e 7,5% passam para um novo Fundo de Desenvolvimento Desportivo, sendo o restante do Estado. O Fundo, integrado no Instituto Português do Desporto e Juventude, apoia sem reembolso federações com utilidade pública desportiva em projetos de acesso ao desporto, desporto adaptado e feminino, instalações de clubes, formação e territórios de baixa densidade. Prevê ainda um portal público de transparência sobre as receitas do jogo, um relatório anual ao Parlamento e a devolução de apoios usados indevidamente. Entra em vigor a 1 de janeiro de 2027.",
+ "key_points": [
+  "A parcela do IEJO das apostas desportivas que fica no regulador desce de 25% para 21,25%.",
+  "É criado o Fundo de Desenvolvimento Desportivo, alimentado por 7,5% desse imposto, entre outras receitas.",
+  "São privilegiadas modalidades com menor financiamento, projetos com impacto mensurável e iniciativas de igualdade e inclusão.",
+  "O uso indevido dos apoios obriga à devolução e pode excluir a entidade de novas candidaturas até três anos.",
+  "É criado um portal de transparência, a lançar no prazo de 12 meses, e um relatório anual à Assembleia da República."
+ ],
+ "plain_language": "Parte do imposto cobrado sobre as apostas desportivas na internet passaria a ir para um fundo que ajuda as federações desportivas, sobretudo as de modalidades com menos dinheiro. O regulador do jogo ficaria com uma fatia menor. Haveria também um sítio público onde qualquer pessoa poderia ver quanto dinheiro o jogo gera e para onde vai.",
+ "context": "O PS argumenta que o desporto, sobretudo nas modalidades menos mediáticas, continua subfinanciado, apesar de as apostas desportivas online terem ultrapassado os dois mil milhões de euros em 2024. Considera excessiva a verba do regulador, que terá superado 41 milhões de euros nesse ano.",
+ "analysis": "Pontos fortes: cria uma fonte estável para o desporto, com finalidades definidas, prestação de contas e transparência. Fragilidades: a redução no regulador (3,75 pontos) não cobre os 7,5% do Fundo, pelo que o remanescente do Estado e as políticas dele financiadas perdem receita, sem estimativa do montante. A exposição de motivos refere reduzir a parcela do regulador ora para 21,25%, ora para 20%. Os critérios concretos de distribuição ficam remetidos para portaria, o que deixa margem ao Governo. Não se demonstra que o regulador mantém a capacidade de supervisão, e associar o desporto às apostas pode criar dependência de uma receita ligada a riscos de jogo.",
+ "fiscal_impact": {
+  "direction": "misto",
+  "explanation": "Redistribui receita do IEJO: aumenta o financiamento do desporto e reduz a parcela do regulador e, implicitamente, o remanescente do Estado. O texto não quantifica o efeito líquido."
+ },
+ "affected": [
+  "federações desportivas",
+  "clubes e praticantes",
+  "regulador do jogo (SRIJ)",
+  "Instituto Português do Desporto e Juventude"
+ ],
+ "categories": [
+  "desporto",
+  "fiscalidade",
+  "economia"
+ ],
+ "tags": [
+  "apostas desportivas",
+  "iejo",
+  "fundo de desenvolvimento desportivo",
+  "federações",
+  "transparência"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

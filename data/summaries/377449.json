@@ -1,0 +1,44 @@
+{
+ "short_title": "Limite de depósito no jogo online e proibição de bónus e crédito",
+ "summary": "O BE propõe alterar o Regime Jurídico dos Jogos e Apostas Online. Cria um limite de depósito de 500 euros por mês por jogador, somando todos os operadores, controlado por um registo central do regulador, que pode subir até 1500 euros mediante condições. Proíbe bónus, apostas grátis, devolução de perdas, programas de fidelização e remunerações a angariadores ligadas a perdas, depósitos ou apostas. Impede depósitos com cartão de crédito ou outros meios que concedam crédito. Obriga os operadores a detetar sinais de jogo problemático, contactar o jogador, suspender contas e impor pausas. Aumenta de 0,5% para 5,5% a parcela destinada ao ICAD na distribuição do imposto sobre jogos de fortuna ou azar online, reduzindo a do Turismo de Portugal para 72%.",
+ "key_points": [
+  "Limite mensal de 500 euros de depósitos no conjunto dos operadores, aumentável até 1500 euros com prova de rendimentos e espera de sete dias.",
+  "Proibição de bónus, apostas grátis, programas de fidelização e comissões ligadas às perdas dos jogadores.",
+  "Proibição de depósitos com cartões de crédito, descobertos, pagamentos diferidos ou fundos deles provenientes.",
+  "Deteção de jogo problemático, contacto em 24 horas, suspensão mínima de 72 horas se os sinais persistirem e pausa obrigatória ao fim de 60 minutos.",
+  "Parcela do ICAD sobe de 0,5% para 5,5%, para tratamento, prevenção e investigação independente."
+ ],
+ "plain_language": "Quem joga online só poderia depositar até 500 euros por mês no total, ou até 1500 se provar que tem rendimentos para isso. Acabavam os bónus e apostas grátis e deixava de se poder jogar com dinheiro emprestado, como o do cartão de crédito. As empresas teriam de vigiar sinais de vício e intervir. Uma fatia maior do imposto sobre o jogo iria para tratar e prevenir a dependência.",
+ "context": "O BE indica que o jogo online gerou 651,9 milhões de euros de receita bruta no primeiro semestre de 2026, que havia 413,7 mil registos de autoexclusão e que a procura de tratamento no ICAD passou de 358 utentes em 2023 para 782 em 2025. Considera que o regime atual coloca a responsabilidade no jogador e não em quem lucra.",
+ "analysis": "A proposta é detalhada e ataca mecanismos concretos: o limite transversal impede contorná-lo abrindo contas noutros operadores, e prevê avaliação independente ao fim de dois anos. Há, porém, desafios: o registo central concentra dados sensíveis e exige capacidade técnica; a prova de rendimentos perante o regulador pode ser intrusiva e onerosa; e o bloqueio de fundos com origem em crédito pode ser difícil de verificar. Até o registo funcionar, o limite vale por operador. Existe o risco de migração para operadores ilegais, que o BE reconhece, mas a iniciativa não acrescenta medidas específicas de combate a esses operadores.",
+ "fiscal_impact": {
+  "direction": "misto",
+  "explanation": "Transfere receita do imposto do Turismo de Portugal para o ICAD e cria custos para o regulador; o limite de depósitos pode reduzir a receita fiscal, sem estimativa no texto."
+ },
+ "affected": [
+  "jogadores online",
+  "operadores de jogo online",
+  "ICAD",
+  "Turismo de Portugal",
+  "afiliados e criadores de conteúdos"
+ ],
+ "categories": [
+  "saude",
+  "consumidores",
+  "fiscalidade"
+ ],
+ "tags": [
+  "jogo online",
+  "limite de depósito",
+  "bónus",
+  "dependência do jogo",
+  "cartão de crédito"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

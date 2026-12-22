@@ -1,0 +1,42 @@
+{
+ "short_title": "Mostrar a composição do preço dos combustíveis nos postos",
+ "summary": "Altera o artigo 30.º do Decreto-Lei n.º 199/2026 para obrigar os postos a afixar, para cada combustível, um quadro «Composição do preço por litro». Este mostraria a cotação internacional e frete, logística e reservas, sobrecusto dos biocombustíveis, componente de retalho, imposto sobre os produtos petrolíferos e energéticos (com as parcelas do serviço rodoviário e do carbono identificadas), IVA, carga fiscal total, preço antes de impostos e preço eficiente de referência da ERSE, com o período a que respeita. As componentes de mercado reproduzem o relatório semanal mais recente da ERSE. A informação deve estar bem visível junto ou nos equipamentos de abastecimento. Entra em vigor no dia seguinte à publicação.",
+ "key_points": [
+  "Quadro obrigatório por combustível, junto ou nas bombas, com a decomposição do preço por litro.",
+  "Identificação separada dos impostos, incluindo serviço rodoviário, carbono e IVA, e do total da carga fiscal.",
+  "Apresentação do preço antes de impostos e do preço eficiente de referência da ERSE.",
+  "Componentes de mercado retiradas do mais recente relatório semanal da ERSE.",
+  "Entrada em vigor no dia seguinte à publicação."
+ ],
+ "plain_language": "O CHEGA quer que, antes de abastecer o carro, o condutor veja na bomba de que é feito o preço de cada litro: quanto é o combustível, o transporte, o posto e os impostos. Alguns valores seriam médias de referência publicadas pelo regulador, não necessariamente os custos reais daquele posto.",
+ "context": "O CHEGA argumenta que a lei atual dá destaque à menção «Redução ISP+IVA», calculada face a taxas de referência desatualizadas, sem mostrar a carga fiscal total. Refere que, numa semana de novembro de 2026, os impostos eram 50,7% do preço eficiente da gasolina 95 e 39,9% do gasóleo.",
+ "analysis": "Aumenta a transparência fiscal e usa informação já publicada pela ERSE, limitando o trabalho de cálculo. Contudo, as componentes de referência dizem respeito ao preço eficiente e a um período passado, pelo que a sua soma com os impostos pode não coincidir com o preço praticado no posto, gerando confusão; o projeto não prevê mostrar essa diferença. A afixação semanal em cada bomba implica custos e atualização frequente, sem período de adaptação nem sanções específicas no articulado apresentado. Também não refere o que acontece à menção «Redução ISP+IVA».",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Os custos de afixação recaem sobre os comercializadores e o texto não altera impostos nem indica despesa pública."
+ },
+ "affected": [
+  "consumidores de combustíveis",
+  "postos de abastecimento",
+  "ERSE"
+ ],
+ "categories": [
+  "consumidores",
+  "energia",
+  "fiscalidade"
+ ],
+ "tags": [
+  "combustíveis",
+  "preço por litro",
+  "isp",
+  "transparência",
+  "erse"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "short_title": "Advogados: parentalidade, doença grave e gravidez de risco",
+ "summary": "O projeto do PSD altera o Decreto-Lei n.º 131/2009 e o Código de Processo Civil. Na parentalidade, abrange a adoção e o último mês de gravidez no adiamento de atos, e permite suspender certos prazos penais até 60 dias (30 em processos urgentes), com exceção de processos com arguidos presos ou em caso de prejuízo grave. Cria proteção para doença grave associada a cirurgia, tratamento ou internamento e para gravidez de risco, com adiamento até 60 dias, e prevê a suspensão da instância civil pelo mesmo máximo. Acrescenta três dias por perda gestacional e aplica o regime à jurisdição administrativa e fiscal.",
+ "key_points": [
+  "Atos previstos para o último mês de gravidez ou primeiro mês após nascimento ou adoção são adiados pelo menos dois meses, e os do segundo mês pelo menos um.",
+  "Suspensão de prazos penais até 60 dias, decidida em 24 horas sem ouvir a parte contrária e sem recurso.",
+  "Adiamento até 60 dias em caso de doença grave com cirurgia, tratamento ou internamento, ou de gravidez de risco.",
+  "Suspensão da instância em processo civil até 60 dias, exceto em atos de processos urgentes.",
+  "Três dias consecutivos de adiamento em caso de perda gestacional."
+ ],
+ "plain_language": "O PSD quer dar aos advogados mais proteção quando vão ter ou adotam um filho, têm uma gravidez de risco, sofrem uma doença grave que exige tratamento ou internamento, ou passam por uma perda gestacional. Nesses casos, podem adiar diligências e, em várias situações, parar prazos durante um período limitado, desde que apresentem comprovativo.",
+ "context": "O PSD afirma que o regime de 2009, apesar das melhorias de 2018 e 2019, não protege suficientemente a parentalidade nem cobre a doença grave, e que a dispensa não pode limitar-se às diligências presenciais, devendo abranger prazos. Refere lacunas sinalizadas pela Ordem dos Advogados e a proteção da escolha do mandatário.",
+ "analysis": "Introduz a doença grave e a gravidez de risco, com prazos máximos e exigência de prova. A proteção da doença é, porém, restrita aos casos ligados a cirurgia, tratamento ou internamento hospitalares, e o projeto não cobre a assistência a filho. A perda gestacional fica em três dias, sem distinguir a advogada grávida do outro progenitor. A decisão sem contraditório nem recurso é sensível. A republicação em anexo identifica erradamente o diploma como «n.º 131/2019», e algumas remissões divergem do articulado principal.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Trata-se de alterações processuais sem prestações ou despesa pública direta; o texto não apresenta estimativas."
+ },
+ "affected": [
+  "advogados",
+  "solicitadores",
+  "partes em processos judiciais",
+  "tribunais"
+ ],
+ "categories": [
+  "justica",
+  "familia",
+  "trabalho"
+ ],
+ "tags": [
+  "advogados",
+  "parentalidade",
+  "doença grave",
+  "gravidez de risco",
+  "suspensão de prazos"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

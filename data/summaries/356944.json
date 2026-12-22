@@ -1,0 +1,44 @@
+{
+ "short_title": "Rever o regime do jogo online e combater o jogo ilegal",
+ "summary": "Projeto de Resolução do PSD que recomenda ao Governo a revisão do Regime Jurídico dos Jogos e Apostas Online. Propõe um selo digital para identificar operadores licenciados, autoexclusão centralizada, deveres para plataformas, meios de comunicação e agências de publicidade contra a promoção de jogo ilegal (incluindo por influenciadores e afiliados), avaliação do bloqueio de pagamentos a operadores não autorizados e atuação sobre aplicações móveis. Pede ainda a avaliação da tributação, um regime sancionatório claro, prazos de remoção de conteúdos, mais meios para o Serviço de Regulação e Inspeção de Jogos e campanhas de informação. Não é vinculativo.",
+ "key_points": [
+  "Criar um mecanismo oficial de verificação de licença, como um selo digital, ligado à autoexclusão.",
+  "Centralizar a autoexclusão no sítio do regulador, aplicável a todos os operadores licenciados.",
+  "Impor deveres a plataformas, media e agências para remover promoção de jogo ilegal.",
+  "Avaliar o bloqueio de pagamentos e atuar sobre aplicações móveis de operadores ilegais.",
+  "Avaliar a tributação e as regras de bónus, marketing e publicidade.",
+  "Reforçar os meios do regulador e definir sanções e prazos claros."
+ ],
+ "plain_language": "O PSD quer que o Governo atualize as regras dos jogos e apostas na internet, com mais de dez anos. A ideia é que seja fácil saber que sites são legais, que os sites ilegais tenham menos visibilidade e acesso, e que quem tem problemas com o jogo possa bloquear-se de uma só vez em todos os operadores licenciados.",
+ "context": "O PSD considera que, dez anos após o Decreto-Lei n.º 66/2015, a tecnologia e a promoção digital mudaram. O jogo ilegal chega através de redes sociais, influenciadores, aplicações e meios de pagamento comuns, deixando os jogadores, sobretudo jovens e vulneráveis, sem proteção e com risco de dependência.",
+ "analysis": "A abordagem é abrangente, atuando na visibilidade, nos pagamentos e nas aplicações, e reforça a autoexclusão. Contudo, muitos pontos são avaliações ou orientações genéricas, sem dados sobre a dimensão do mercado ilegal nem prazos para a revisão. O bloqueio de pagamentos e conteúdos exige garantias jurídicas e articulação com o direito europeu e pode ser contornado. Tornar o mercado legal mais atrativo, através da tributação ou de bónus, pode entrar em tensão com a prevenção da dependência.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O reforço de meios e as campanhas implicam despesa e a eventual revisão fiscal pode alterar a receita, mas o texto não apresenta montantes."
+ },
+ "affected": [
+  "jogadores online",
+  "operadores de jogo licenciados",
+  "plataformas digitais e influenciadores",
+  "prestadores de serviços de pagamento",
+  "Serviço de Regulação e Inspeção de Jogos"
+ ],
+ "categories": [
+  "consumidores",
+  "economia",
+  "saude"
+ ],
+ "tags": [
+  "jogo online",
+  "jogo ilegal",
+  "autoexclusão",
+  "apostas"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

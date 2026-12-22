@@ -1,0 +1,42 @@
+{
+ "short_title": "Reformular a PARCA e reforçar o equilíbrio na cadeia alimentar",
+ "summary": "Projeto de Resolução, não vinculativo, que recomenda ao Governo a reformulação da PARCA, a Plataforma de Acompanhamento das Relações na Cadeia Agroalimentar, para reforçar o seu papel de monitorização entre produção, transformação e distribuição. Propõe assegurar reuniões regulares e obrigatórias com periodicidade definida, avaliar o reforço das competências da plataforma para melhorar a transparência e o equilíbrio na formação de preços, reforçar o acompanhamento e a divulgação das conclusões das reuniões e promover maior articulação entre produção, indústria e distribuição.",
+ "key_points": [
+  "Reformular a PARCA, reforçando a monitorização da fileira agroalimentar.",
+  "Tornar obrigatórias reuniões regulares, com periodicidade definida.",
+  "Avaliar o reforço de competências quanto à formação de preços.",
+  "Melhorar a divulgação das conclusões das reuniões.",
+  "Promover a articulação entre produção, indústria e distribuição."
+ ],
+ "plain_language": "Existe um grupo que junta o Governo e o setor alimentar para acompanhar as relações entre agricultores, indústria e supermercados. O CHEGA diz que se reúne pouco e pede que passe a reunir com regularidade, divulgue o que discute e, eventualmente, tenha mais poderes para ajudar a tornar os preços mais transparentes e justos.",
+ "context": "O CHEGA refere que a PARCA reuniu apenas uma vez no último Governo, quinze meses após a anterior, enquanto a primeira estimativa para 2025 aponta uma descida real de 10,7% no rendimento agrícola e o retalho alimentar se concentra cada vez mais.",
+ "analysis": "Identifica um problema verificável, a irregularidade das reuniões, e propõe melhorias de baixo custo, como periodicidade definida e divulgação de conclusões. No entanto, é vaga: não fixa a periodicidade, nem diz que competências reforçar ou como melhorar a formação de preços. O título promete economia para o consumidor, mas as medidas não mostram como os preços baixariam. A própria exposição reconhece que a PARCA não intervém diretamente nos preços. Não analisa a articulação com entidades reguladoras nem apresenta indicadores de resultados. É apenas uma recomendação.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "As medidas são essencialmente organizativas e o texto não prevê despesa ou receita específica."
+ },
+ "affected": [
+  "agricultores",
+  "indústria agroalimentar",
+  "distribuição alimentar",
+  "consumidores"
+ ],
+ "categories": [
+  "agricultura",
+  "economia",
+  "consumidores"
+ ],
+ "tags": [
+  "parca",
+  "cadeia agroalimentar",
+  "formação de preços",
+  "transparência"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

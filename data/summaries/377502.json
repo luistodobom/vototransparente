@@ -1,0 +1,41 @@
+{
+ "short_title": "Contribuição permanente sobre lucros excedentários do setor petrolífero",
+ "summary": "Projeto de Lei que cria uma contribuição permanente, devida apenas nos anos em que uma empresa petrolífera tenha lucros excedentários: lucro tributável acima da média dos quatro anos anteriores acrescida de 20%. Abrange empresas com pelo menos 37,5% do volume de negócios na extração, refinação ou comércio por grosso. A taxa é de 1,2% sobre o volume de negócios dessas atividades em Portugal, excluindo o ISP e receitas reguladas, com o limite de 33% dos lucros excedentários. Proíbe a repercussão nos preços, fiscalizada pela ERSE. A receita apoia despesas com combustíveis de famílias vulneráveis e o transporte público. Aplica-se a períodos iniciados a partir do ano seguinte à entrada em vigor.",
+ "key_points": [
+  "É ativada automaticamente quando há lucros 20% acima da média dos quatro anos anteriores.",
+  "Taxa de 1,2% sobre o volume de negócios, limitada a 33% dos lucros excedentários.",
+  "Outras contribuições extraordinárias sobre o setor petrolífero relativas ao mesmo período são deduzidas.",
+  "Repercutir o custo nos preços é punido com coima entre 100% e 200% do valor repercutido.",
+  "Receita consignada a famílias vulneráveis e ao transporte público coletivo."
+ ],
+ "plain_language": "Quando as petrolíferas tiverem lucros muito acima do habitual, pagariam automaticamente uma contribuição, sem ser preciso aprovar nova lei em cada crise. O valor depende das vendas, mas nunca passa um terço do lucro extra. O dinheiro ajudaria famílias com dificuldades a pagar combustível e gás e financiaria transportes públicos. As empresas não podem passar o custo aos preços.",
+ "context": "O LIVRE afirma que as contribuições criadas à pressa, como a de 2022, renderam pouco, chegam tarde, geram litígios e são imprevisíveis. Quer uma regra permanente, inspirada no modelo espanhol sobre o volume de negócios e no europeu sobre lucros.",
+ "analysis": "Ao valer só para períodos futuros, reduz o risco de retroatividade e dá previsibilidade; o teto de 33% e a ligação a lucros excedentários procuram proporcionalidade, e a proibição de repercussão tem sanções próprias. Em contrapartida, não se aplica aos lucros de 2026 que motivam a iniciativa. Usar o volume de negócios pode distorcer a relação com o lucro e, com a taxa de 1,2%, render menos do que o limite sugere. A ativação continua a depender do lucro tributável, que o próprio texto considera fácil de reduzir. Controlar a repercussão é difícil.",
+ "fiscal_impact": {
+  "direction": "aumenta_receita",
+  "explanation": "Cria uma contribuição que só gera receita em anos de lucros excedentários, consignada a apoios energéticos e ao transporte público; o texto não estima o montante."
+ },
+ "affected": [
+  "empresas de extração, refinação e comércio por grosso de petróleo",
+  "famílias economicamente vulneráveis",
+  "utilizadores de transporte público"
+ ],
+ "categories": [
+  "fiscalidade",
+  "energia",
+  "economia"
+ ],
+ "tags": [
+  "lucros excedentários",
+  "setor petrolífero",
+  "contribuição permanente",
+  "combustíveis"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

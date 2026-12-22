@@ -1,0 +1,45 @@
+{
+ "short_title": "Reforçar o combate ao jogo e apostas online ilegais",
+ "summary": "O projeto altera o Regime Jurídico dos Jogos e Apostas Online para atuar sobre a promoção, o acesso e os pagamentos do jogo ilegal. Quem promova jogo online mediante remuneração ou outra vantagem passa a ter de confirmar no registo do regulador (SRIJ) que o operador está habilitado e a conservar os registos durante 5 anos. O SRIJ pode ordenar a remoção de conteúdos promocionais em 24 horas, notificar intermediários digitais, bloquear domínios-espelho sem repetir todo o procedimento e mandar prestadores de pagamento e de criptoativos suspender operações destinadas a operadores não habilitados. Cria ainda uma lista pública de entidades e sítios ilegais e um canal eletrónico de denúncia. O incumprimento constitui contraordenação grave.",
+ "key_points": [
+  "Quem promova jogos online a troco de remuneração tem de verificar previamente que o operador está legalmente habilitado e arquivar as provas por 5 anos.",
+  "Conteúdos que promovam operadores ilegais têm de ser removidos em 24 horas após notificação, podendo o SRIJ depois recorrer aos intermediários digitais.",
+  "Domínios, aplicações ou outros recursos alternativos de operadores já notificados podem ser bloqueados sem repetir a notificação ao operador.",
+  "Bancos, instituições de pagamento e prestadores de criptoativos devem suspender operações destinadas a operadores ilegais identificados pelo regulador.",
+  "É criada uma lista pública de entidades e sítios ilegais e um canal eletrónico para denúncias.",
+  "A lei produz efeitos 120 dias após a publicação."
+ ],
+ "plain_language": "A ideia é tornar mais difícil a vida dos casinos e casas de apostas online sem licença. Influenciadores, agências e outros que sejam pagos para os divulgar têm de confirmar antes se são legais e apagar os conteúdos ilegais em 24 horas. O regulador pode bloquear mais depressa os sítios \"clonados\" e mandar travar pagamentos para esses operadores. Haverá uma lista pública dos ilegais e forma de os denunciar.",
+ "context": "O LIVRE afirma que os instrumentos atuais deixaram de ser suficientes: até junho de 2026 o SRIJ enviou 1 834 notificações e determinou o bloqueio de 3 043 sítios, mas os operadores reaparecem em domínios-espelho e são promovidos nas redes sociais, deixando jogadores, incluindo menores, sem proteção.",
+ "analysis": "Ponto forte: atua em vários elos da cadeia (promoção, domínios alternativos e pagamentos) e não apenas no sítio final, com um dever de verificação simples de cumprir. Fragilidades: a eficácia depende dos meios do SRIJ e pode ser contornada por operadores que mudem de contas ou carteiras, ou por promotores fora de Portugal. O bloqueio sem repetir o procedimento e a suspensão de pagamentos não preveem expressamente formas de contestar erros. O texto tem falhas de redação e remissão (por exemplo, o artigo 6.º remete para um \"n.º 45\" do artigo 47.º e algumas contraordenações remetem para números pouco coerentes) que convém corrigir. Não são fixados os valores das coimas nas alterações apresentadas.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "A lista, o canal de denúncia e a fiscalização acrescida podem implicar custos para o regulador, e as coimas podem gerar receita; o texto não quantifica nenhum dos efeitos."
+ },
+ "affected": [
+  "jogadores de jogos e apostas online",
+  "criadores de conteúdos e agências de publicidade",
+  "plataformas digitais e intermediários",
+  "prestadores de pagamento e de criptoativos",
+  "operadores de jogo não licenciados"
+ ],
+ "categories": [
+  "justica",
+  "consumidores",
+  "ciencia"
+ ],
+ "tags": [
+  "jogo online ilegal",
+  "apostas",
+  "influenciadores",
+  "bloqueio de sítios",
+  "srij"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

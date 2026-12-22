@@ -1,0 +1,40 @@
+{
+ "short_title": "Salário mínimo de 1100 euros em 2027 e apoio temporário às empresas",
+ "summary": "O CHEGA propõe fixar o salário mínimo em 1100 euros a partir de 1 de janeiro de 2027, no território continental, mais 180 euros do que os 920 euros de 2026. Em 2028 e 2029, o valor seria atualizado pela inflação média dos últimos 12 meses medida em novembro do ano anterior, com um aumento anual nunca inferior a 50 euros, sem impedir valores superiores fixados após ouvir a concertação social. Cria um programa extraordinário para compensar parcialmente os encargos adicionais das empresas, incluindo subsídios e contribuições para a Segurança Social, de 2027 a 2029. São elegíveis empresas com custos fixos operacionais superiores a 30% dos custos operacionais, com prioridade às micro, pequenas e médias.",
+ "key_points": [
+  "Salário mínimo de 1100 euros a partir de 1 de janeiro de 2027.",
+  "Atualização em 2028 e 2029 pela inflação, com um aumento mínimo de 50 euros por ano.",
+  "Compensação parcial às empresas pelo acréscimo de salários e contribuições, de 2027 a 2029.",
+  "Apoio limitado a empresas com custos fixos acima de 30% e com situação fiscal e contributiva regularizada.",
+  "O Governo tem 60 dias para regulamentar o programa, e o pagamento do salário não depende do apoio."
+ ],
+ "plain_language": "O salário mínimo passaria para 1100 euros em 2027 e subiria pelo menos 50 euros em cada um dos dois anos seguintes. Como isso custa mais às empresas, o Estado pagaria durante três anos uma parte desse custo extra a algumas delas, sobretudo pequenas e médias. Os trabalhadores teriam direito ao novo salário mesmo que a empresa não recebesse o apoio.",
+ "context": "O CHEGA defende que o rendimento do trabalho deve permitir uma vida digna e que os aumentos não sejam absorvidos pela subida dos preços. Quer acelerar a valorização dos salários mais baixos, dar previsibilidade às empresas e apoiar temporariamente a adaptação destas, sobretudo das de menor dimensão, para preservar o emprego.",
+ "analysis": "A trajetória definida dá previsibilidade e o piso de 50 euros protege os salários mesmo com inflação baixa. Contudo, o salto inicial de 180 euros é elevado e o texto não apresenta estudo sobre efeitos no emprego, preços ou compressão salarial. O apoio não tem montante, percentagem de compensação nem dotação orçamental, ficando para regulamentação. O critério dos custos fixos acima de 30% pode excluir empresas intensivas em trabalho e não está definido o que são custos fixos. A despesa a partir de 2027 pode levantar questões de enquadramento orçamental, e a fixação por lei reduz o espaço da concertação social.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "O programa de compensação às empresas gera despesa pública entre 2027 e 2029, sem montante indicado; o aumento salarial pode também alterar receitas fiscais e contributivas."
+ },
+ "affected": [
+  "trabalhadores com salário mínimo",
+  "micro, pequenas e médias empresas",
+  "entidades empregadoras"
+ ],
+ "categories": [
+  "trabalho",
+  "economia"
+ ],
+ "tags": [
+  "salário mínimo",
+  "inflação",
+  "apoio às empresas",
+  "custos fixos"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

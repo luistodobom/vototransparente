@@ -1,0 +1,38 @@
+{
+ "short_title": "Alargar as salas de consumo assistido a todo o território",
+ "summary": "Projeto de Resolução, não vinculativo, que recomenda ao Governo o alargamento dos programas de consumo assistido de drogas a todo o território. Propõe que o ICAD apresente um plano, depois de ouvir autarquias, organizações relevantes da sociedade civil e investigadores das áreas dos consumos e da redução de riscos, que identifique os territórios prioritários e soluções de financiamento. Recomenda também que o Governo incentive e apoie, técnica e financeiramente, a criação de novos programas por municípios e entidades previstas no Decreto-Lei n.º 183/2001, nos territórios onde a necessidade seja identificada.",
+ "key_points": [
+  "Apresentar, através do ICAD, um plano de alargamento com territórios prioritários e formas de financiamento.",
+  "Ouvir previamente autarquias, organizações da sociedade civil e investigadores.",
+  "Apoiar técnica e financeiramente novos programas de municípios e entidades elegíveis."
+ ],
+ "plain_language": "Há salas onde pessoas que usam drogas podem consumir com vigilância e ser encaminhadas para apoio e tratamento. Em Portugal só existem em Lisboa e no Porto. O LIVRE recomenda que o Governo planeie e apoie a abertura de mais, onde forem necessárias, para que o acesso não dependa do concelho onde se vive.",
+ "context": "O LIVRE afirma que a lei prevê estes programas desde 2001, mas quase não é aplicada fora de Lisboa e Porto, onde a procura excede a capacidade. Refere estudos segundo os quais estas salas reduzem os danos das overdoses e facilitam o acesso ao tratamento, sem aumento da criminalidade.",
+ "analysis": "A proposta apoia-se em legislação existente e em evidência científica e prevê auscultação prévia, deixando a localização para um diagnóstico. Não fixa prazos, número de salas nem custos, e continua a depender da iniciativa local, pelo que pode não resolver a desigualdade territorial. A instalação destes espaços pode gerar oposição de moradores, tema não tratado. A evidência citada vem em parte de outros contextos urbanos, podendo não se aplicar a zonas de baixa densidade. Não obriga o Governo.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "Recomenda apoio financeiro a novos programas; não são indicados montantes."
+ },
+ "affected": [
+  "pessoas que usam drogas",
+  "municípios",
+  "organizações de redução de riscos"
+ ],
+ "categories": [
+  "saude",
+  "familia"
+ ],
+ "tags": [
+  "consumo assistido",
+  "redução de riscos",
+  "toxicodependência",
+  "icad"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

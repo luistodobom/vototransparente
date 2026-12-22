@@ -1,0 +1,40 @@
+{
+ "short_title": "Faltas justificadas e proteção social em situação de calamidade",
+ "summary": "O projeto altera os artigos 249.º e 255.º do Código do Trabalho para considerar justificadas as faltas dadas enquanto o posto de trabalho, presencial ou remoto, estiver numa área abrangida por declaração de calamidade. Estas faltas implicam perda de retribuição quando o trabalhador beneficie de um regime de segurança social. Em troca, o Governo tem 60 dias para aprovar um regime de proteção social análogo ao da doença, no subsistema previdencial. A lei entra em vigor com o Orçamento do Estado subsequente.",
+ "key_points": [
+  "Passam a ser justificadas as faltas em áreas abrangidas por declaração de calamidade.",
+  "O empregador deixa de pagar essas faltas quando o trabalhador beneficia de um regime de segurança social.",
+  "O Governo deve criar, em 60 dias, uma proteção social semelhante à da doença.",
+  "A lei só entra em vigor com o Orçamento do Estado subsequente."
+ ],
+ "plain_language": "Quando o Governo declara calamidade numa zona, por exemplo depois de uma tempestade, quem lá trabalha e falte teria a falta justificada e não poderia ser penalizado por isso. O salário deixaria de ser pago pela empresa, mas o trabalhador receberia um apoio da Segurança Social parecido com o da baixa por doença, a definir pelo Governo.",
+ "context": "O LIVRE invoca a depressão Kristin, que levou à declaração de calamidade em dezenas de municípios, e relatos de salários em atraso e trabalhadores obrigados a gozar férias. Considera que a lei atual, genérica, gera incerteza e desigualdade de tratamento.",
+ "analysis": "Pontos fortes: dá um critério objetivo e claro, ligado a uma declaração oficial, e tenta repartir o custo através da Segurança Social. Fragilidades: o texto do artigo não exige impossibilidade de trabalhar, ao contrário do que diz a exposição de motivos, podendo abranger quem consegue fazê-lo. A proteção análoga à doença pode não repor o salário na totalidade, e o montante fica por definir. Não há procedimentos de comprovação, apesar de anunciados. Deixa de fora situações sem calamidade declarada. A redação e a renumeração das alíneas têm incongruências que convém corrigir.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A nova proteção social no subsistema previdencial geraria despesa para a Segurança Social, dependente das calamidades declaradas; o texto não estima o montante."
+ },
+ "affected": [
+  "trabalhadores em zonas de calamidade",
+  "empregadores",
+  "Segurança Social"
+ ],
+ "categories": [
+  "trabalho",
+  "seguranca"
+ ],
+ "tags": [
+  "calamidade",
+  "faltas justificadas",
+  "código do trabalho",
+  "proteção social",
+  "fenómenos extremos"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

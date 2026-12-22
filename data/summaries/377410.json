@@ -1,0 +1,42 @@
+{
+ "short_title": "Estudar a proteção dos trabalhadores em fenómenos meteorológicos extremos",
+ "summary": "Este projeto de resolução recomenda ao Governo que constitua um grupo de trabalho para estudar e propor medidas de mitigação de riscos e de proteção de trabalhadores e empresas expostos a temperaturas extremas, calamidades e outros eventos que ponham em risco a prestação de trabalho em segurança. O grupo deve integrar, pelo menos, a Proteção Civil, a DGS, a ACT, a DGERT, o IEFP e a Segurança Social, sendo ouvidos os parceiros sociais. Recomenda ainda um estudo dos efeitos de longo prazo da exposição a condições extremas na saúde dos trabalhadores. As conclusões devem ir à concertação social e ao Parlamento em seis meses. A resolução não é vinculativa.",
+ "key_points": [
+  "Criar um grupo de trabalho com entidades da proteção civil, saúde, trabalho, emprego e segurança social.",
+  "Ouvir os parceiros sociais com assento na Concertação Social.",
+  "Estudar os efeitos de longo prazo das condições extremas na saúde, em articulação com a futura Estratégia Nacional de Segurança e Saúde no Trabalho.",
+  "Apresentar as conclusões na concertação social e remetê-las ao Parlamento no prazo de seis meses."
+ ],
+ "plain_language": "Quando há ondas de calor, cheias, tempestades ou incêndios, nem sempre é claro se o trabalhador tem de ir trabalhar, se perde salário ou o que a empresa deve fazer. O PS pede que o Governo junte várias entidades para estudar o problema e propor regras, ouvindo patrões e sindicatos, e que entregue conclusões ao Parlamento em seis meses.",
+ "context": "O PS refere que ondas de calor, incêndios, tempestades e cheias são cada vez mais frequentes e que a lei laboral não trata de forma expressa e coerente estas situações, nem define quando, por quem e com que consequências se aplicam as proteções existentes.",
+ "analysis": "Pontos fortes: identifica uma lacuna concreta de segurança jurídica, abrange saúde, trabalho e proteção civil, envolve os parceiros sociais e define um prazo. Fragilidades: não protege ninguém de imediato, limitando-se a pedir estudos sem vincular o Governo nem garantir que haja legislação. Não antecipa orientações sobre questões centrais, como a manutenção da retribuição ou quem suporta o custo da paragem. O prazo de seis meses aplica-se às conclusões do grupo de trabalho, mas o estudo de efeitos de longo prazo fica sem calendário. Não refere custos nem recursos para o trabalho.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Pede um grupo de trabalho e estudos, sem criar apoios nem indicar montantes; eventuais custos seriam administrativos."
+ },
+ "affected": [
+  "trabalhadores expostos a condições extremas",
+  "empresas",
+  "parceiros sociais",
+  "entidades públicas do trabalho, saúde e proteção civil"
+ ],
+ "categories": [
+  "trabalho",
+  "seguranca",
+  "ambiente"
+ ],
+ "tags": [
+  "fenómenos extremos",
+  "ondas de calor",
+  "segurança no trabalho",
+  "calamidade",
+  "alterações climáticas"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

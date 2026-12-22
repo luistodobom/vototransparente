@@ -1,0 +1,43 @@
+{
+ "short_title": "Permitir a esterilização e devolução de cães errantes (CED)",
+ "summary": "Projeto de Lei do LIVRE que altera a Lei n.º 27/2016 para permitir que os municípios, a título excecional e com decisão fundamentada, incluam cães errantes em programas de Captura, Esterilização e Devolução ao local (CED), hoje aplicados a gatos. Só é possível se a capacidade dos Centros de Recolha Oficial, parceiros e famílias de acolhimento estiver esgotada e houver parecer favorável do médico veterinário municipal. Os municípios passam a acompanhar os animais devolvidos e mantêm o dever de os recolher quando houver vaga. A lei entra em vigor 90 dias após a publicação.",
+ "key_points": [
+  "Os municípios podem autorizar o CED para cães errantes a título excecional e fundamentado.",
+  "Exige capacidade de acolhimento comprovadamente esgotada.",
+  "Requer parecer do veterinário municipal após avaliação clínica, sanitária e comportamental de cada cão.",
+  "Obriga a um plano de acompanhamento com número de animais, mapa dos locais, bem-estar e cuidados veterinários.",
+  "A devolução não dispensa a recolha do cão logo que exista vaga."
+ ],
+ "plain_language": "Quando não há lugar nos canis, as câmaras poderiam esterilizar cães de rua e devolvê-los ao local onde viviam, para não se reproduzirem. Só seria permitido caso a caso, depois de um veterinário avaliar o animal. Os cães continuariam a ser acompanhados e deveriam ser recolhidos assim que houvesse espaço.",
+ "context": "O LIVRE diz que a proibição do abate, sem regime transitório, e a falta de vagas deixaram as câmaras sem meios para travar a reprodução de matilhas. Cita um censo de 2023 com mais de 930 mil animais errantes no continente e, em 2025, mais de 40 mil entradas em centros de recolha.",
+ "analysis": "A medida oferece uma ferramenta de último recurso com salvaguardas individuais e dever de recolha posterior. Há, contudo, fragilidades: a exposição de motivos refere a exclusão de cães perigosos ou potencialmente perigosos, mas o articulado não o diz expressamente. Cães devolvidos, mesmo esterilizados, continuam a representar riscos para pessoas, fauna e circulação rodoviária, e não se define responsabilidade por danos. O acompanhamento exige meios municipais não orçamentados e, apesar de descrita como transitória, a solução não tem prazo de vigência.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "A esterilização e o acompanhamento implicam custos para os municípios, mas podem reduzir encargos futuros com populações errantes; o texto não quantifica."
+ },
+ "affected": [
+  "municípios",
+  "cães errantes",
+  "médicos veterinários municipais",
+  "associações de proteção animal",
+  "populações locais"
+ ],
+ "categories": [
+  "animais",
+  "territorio",
+  "seguranca"
+ ],
+ "tags": [
+  "cães errantes",
+  "esterilização",
+  "ced",
+  "centros de recolha oficial"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

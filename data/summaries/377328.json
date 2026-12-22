@@ -1,0 +1,42 @@
+{
+ "short_title": "Rever multas por atos dilatórios no processo penal",
+ "summary": "Este projeto de resolução do JPP, não vinculativo, recomenda ao Governo que apresente em 90 dias uma proposta de lei para rever os artigos 85.º-A, 426.º-B e 521.º-A do Código de Processo Penal, aditados pela Lei n.º 34/2026. Pede que a multa por ato dilatório exija factos concretos que revelem um ato manifestamente infundado e intenção de atrasar, com audição prévia; que acabe a remessa automática de certidão à Ordem dos Advogados após a segunda condenação; que se reavalie o pagamento de multas como condição de decisão; que se garanta o contraditório; e que os recursos de multas sejam comunicados ao Conselho Superior da Magistratura.",
+ "key_points": [
+  "Proposta de lei de revisão em 90 dias, ouvidas a Ordem dos Advogados e os Conselhos Superiores da Magistratura e do Ministério Público.",
+  "Multa apenas com factos concretos, finalidade deliberada de atrasar, audição prévia e montante fundamentado.",
+  "Eliminar a remessa automática de certidão à Ordem dos Advogados baseada só numa segunda condenação.",
+  "Reavaliar a exigência de pagamento de multas para decisão do incidente em traslado.",
+  "Clarificar que os poderes de gestão processual não podem impedir o contraditório, a prova ou os recursos."
+ ],
+ "plain_language": "Uma lei recente permite multar quem, num processo-crime, apresente pedidos sem fundamento só para atrasar. O JPP quer que essas regras sejam revistas para não castigarem a defesa legítima: a multa teria de ser bem justificada, a pessoa ouvida antes, e a Ordem dos Advogados deixaria de receber aviso automático. É uma recomendação ao Governo.",
+ "context": "O JPP refere uma petição pública e um comunicado da Ordem dos Advogados sobre relatos de multas aplicadas a requerimentos que os advogados consideram defesa regular. Sustenta que o combate ao abuso processual deve respeitar o processo equitativo e as garantias de defesa previstas na Constituição.",
+ "analysis": "As recomendações são específicas e reforçam garantias como audição prévia e fundamentação, mantendo o combate a atos dilatórios. Contudo, a lei está em vigor há pouco tempo e os casos invocados não foram ainda analisados, como o próprio texto reconhece. Exigir prova de intenção deliberada pode tornar a multa difícil de aplicar e é mais exigente do que o regime atual, que inclui o efeito de retardar. A comunicação ao Conselho Superior da Magistratura pode ser vista como pressão sobre os juízes.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "A recomendação poderia reduzir a receita de multas e criar alguma carga administrativa, mas o texto não quantifica efeitos."
+ },
+ "affected": [
+  "arguidos e outros sujeitos processuais",
+  "advogados",
+  "magistrados judiciais",
+  "Ordem dos Advogados"
+ ],
+ "categories": [
+  "justica",
+  "direitos"
+ ],
+ "tags": [
+  "atos dilatórios",
+  "processo penal",
+  "garantias de defesa",
+  "multas processuais",
+  "lei 34/2026"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

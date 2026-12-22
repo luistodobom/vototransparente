@@ -1,0 +1,41 @@
+{
+ "short_title": "Açores: alterar o cálculo da receita de IVA por capitação",
+ "summary": "A proposta da Assembleia Legislativa dos Açores altera o n.º 1 do artigo 28.º da Lei das Finanças das Regiões Autónomas. Passa a estabelecer que é receita de cada circunscrição o IVA cobrado pelas operações nela realizadas, determinado segundo o regime da capitação, pretendendo corrigir o modelo atual, em que a capitação é ajustada pelo diferencial entre as taxas regionais e nacionais. Segundo estimativas regionais citadas, esse ajustamento tem reduzido em cerca de 30% a receita de IVA atribuída aos Açores. A lei entraria em vigor com a aprovação do Orçamento do Estado subsequente.",
+ "key_points": [
+  "Altera o n.º 1 do artigo 28.º da Lei Orgânica n.º 2/2013.",
+  "Mantém a capitação do IVA, retirando da redação do n.º 1 o ajustamento pelo diferencial de taxas.",
+  "Visa aumentar a receita de IVA atribuída às regiões autónomas, em particular aos Açores.",
+  "Entra em vigor com a aprovação do Orçamento do Estado subsequente."
+ ],
+ "plain_language": "Os Açores recebem uma parte do IVA calculada em função da população, com um corte por terem taxas de IVA mais baixas do que o continente. O parlamento açoriano quer acabar com esse ajustamento, por entender que a Região perde muito dinheiro. A mudança aumentaria as transferências para os Açores, com custo para o Estado.",
+ "context": "O proponente diz que o ajustamento foi introduzido durante a assistência financeira externa, contexto já ultrapassado, que reduz a receita de IVA dos Açores em cerca de 30% segundo estimativas regionais, limita a autonomia fiscal e não garante a sustentabilidade das contas regionais a médio e longo prazo.",
+ "analysis": "A alteração é simples e dirigida a um mecanismo específico. Contudo, a justificação assenta numa estimativa regional sem cálculos apresentados e não quantifica o custo para o Orçamento do Estado. Embora fundamentada na situação dos Açores, a norma fala em «cada circunscrição», pelo que pode afetar também a Madeira e o continente. Sem o ajustamento, uma região com taxas mais baixas receberia por habitante como se não as tivesse reduzido. Convém confirmar a articulação com o restante artigo 28.º.",
+ "fiscal_impact": {
+  "direction": "misto",
+  "explanation": "Aumentaria a receita de IVA atribuída aos Açores (e possivelmente à Madeira), com correspondente redução da receita do Estado; o montante não é quantificado."
+ },
+ "affected": [
+  "Região Autónoma dos Açores",
+  "Região Autónoma da Madeira",
+  "Orçamento do Estado"
+ ],
+ "categories": [
+  "territorio",
+  "fiscalidade",
+  "economia"
+ ],
+ "tags": [
+  "finanças regionais",
+  "iva",
+  "capitação",
+  "açores",
+  "autonomia"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "short_title": "Inteligência artificial: aplicar o regulamento europeu e proteger direitos",
+ "summary": "Projeto de Resolução, não vinculativo, que recomenda ao Governo que apresente em 90 dias a lei de execução do Regulamento europeu da Inteligência Artificial, com designação das autoridades competentes, meios e regime de coimas, incluindo para entidades públicas. Propõe que a CNPD fiscalize os sistemas de risco elevado mais sensíveis, que se proíba a identificação biométrica à distância pelas forças de segurança em espaços públicos e que se crie um registo público dos algoritmos usados pelo Estado. Pede ainda a transposição da diretiva sobre trabalho em plataformas, estendendo as garantias de gestão algorítmica a todos os trabalhadores, e a defesa do nível de proteção do Regulamento Geral sobre a Proteção de Dados.",
+ "key_points": [
+  "Apresentar em 90 dias a proposta de lei de execução do Regulamento (UE) 2024/1689, com autoridades, meios e coimas, também para o setor público.",
+  "Atribuir à CNPD a fiscalização dos sistemas usados em áreas como polícia, fronteiras, justiça e processos democráticos.",
+  "Proibir a identificação biométrica à distância, em tempo real ou posterior, pelas forças de segurança em espaços acessíveis ao público.",
+  "Criar um registo público dos sistemas algorítmicos da Administração Pública e garantir explicação e revisão humana das decisões.",
+  "Transpor a Diretiva (UE) 2024/2831, mantendo a presunção de contrato de trabalho e alargando as garantias algorítmicas a todos os trabalhadores.",
+  "Defender nas negociações europeias a manutenção da proteção dada pelo RGPD, em especial o artigo 22.º."
+ ],
+ "plain_language": "Programas de inteligência artificial já influenciam quem consegue emprego, crédito ou é fiscalizado. O Bloco quer que o Governo defina quem controla estes sistemas e que multas se aplicam. Quer também que os cidadãos saibam que algoritmos o Estado usa, que possam pedir explicações e revisão por uma pessoa, e que os trabalhadores estejam protegidos, usem ou não aplicações. É uma recomendação, não uma lei.",
+ "context": "O proponente afirma que Portugal falhou o prazo de 2 de agosto de 2025 para designar autoridades e definir sanções, deixando as proibições europeias sem coimas que as tornem efetivas. Aponta ainda a falta de um inventário público dos algoritmos do Estado e o prazo de transposição da diretiva das plataformas, a 2 de dezembro de 2026.",
+ "analysis": "A iniciativa é detalhada, identifica lacunas concretas (autoridades, coimas, lista de entidades de direitos fundamentais) e propõe soluções verificáveis. A proibição total da biometria à distância vai além do regulamento europeu, que admite exceções, o que protege a privacidade mas pode ser contestado por razões de segurança. A extensão das regras algorítmicas a todos os trabalhadores pode acarretar custos de adaptação para empresas, não estimados. Não quantifica os meios para a CNPD nem o custo do registo, e o prazo de 90 dias é exigente para juntar matérias complexas. Como resolução, não obriga o Governo.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "Reforçar os meios das autoridades de fiscalização e criar um registo público implicaria despesa, não quantificada; as coimas poderiam gerar alguma receita."
+ },
+ "affected": [
+  "trabalhadores",
+  "cidadãos sujeitos a decisões automatizadas",
+  "Administração Pública",
+  "empresas que usam inteligência artificial",
+  "Comissão Nacional de Proteção de Dados"
+ ],
+ "categories": [
+  "ciencia",
+  "direitos",
+  "trabalho"
+ ],
+ "tags": [
+  "inteligência artificial",
+  "algoritmos",
+  "proteção de dados",
+  "biometria",
+  "plataformas digitais"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

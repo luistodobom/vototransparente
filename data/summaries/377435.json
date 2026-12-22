@@ -1,0 +1,43 @@
+{
+ "short_title": "Informação climática obrigatória nos postos de combustíveis",
+ "summary": "O projeto altera o Decreto-Lei n.º 199/2026 para obrigar os postos a afixar, por cada combustível, uma «informação climática»: os quilogramas de CO2 emitidos por litro, o custo dessas emissões ao preço do Comércio Europeu de Licenças de Emissão e o adicionamento sobre emissões de CO2 cobrado por litro. O dever existe mesmo sem redução do ISP e, quando esta é afixada, surge junto dela com igual destaque, num modelo único que os operadores não podem alterar. A Agência Portuguesa do Ambiente calcula os valores trimestralmente e a ENSE disponibiliza o documento e fiscaliza. Aplica-se o regime de coimas já previsto. Produz efeitos a 1 de abril de 2027.",
+ "key_points": [
+  "Afixar, por litro, as emissões de CO2, o respetivo custo a preços europeus e o adicionamento sobre o carbono cobrado.",
+  "A informação climática deve ter destaque não inferior ao da informação sobre a redução do ISP.",
+  "Os valores são atualizados trimestralmente pela APA e afixados pelos postos no prazo de cinco dias úteis após disponibilização.",
+  "O incumprimento ou informação falsa ou desatualizada fica sujeito às coimas já previstas, de 1 000 a 3 000 euros.",
+  "A obrigação produz efeitos a partir de 1 de abril de 2027."
+ ],
+ "plain_language": "Hoje, as bombas mostram quanto o Estado baixou o imposto sobre os combustíveis. O PAN quer que mostrem também quanto CO2 cada litro liberta, quanto custaria essa poluição e quanto se paga de taxa de carbono. Os números seriam calculados por entidades públicas e os postos só teriam de os colocar à vista.",
+ "context": "O PAN defende que afixar apenas o desconto no ISP dá uma visão parcial, omitindo o custo ambiental. Refere que um litro de gasóleo emite cerca de 2,6 kg de CO2 e a gasolina 2,4 kg, com um custo entre cerca de 16 e 23 cêntimos.",
+ "analysis": "Pontos fortes: informação factual, padronizada e centralizada em entidades públicas, o que limita os encargos dos operadores e o risco de diluição da mensagem, com período de adaptação. Fragilidades: não demonstra que a informação mude comportamentos, sobretudo onde não há alternativas ao automóvel. O custo ao preço das licenças europeias não equivale ao custo ambiental total e pode confundir-se com um imposto realmente cobrado. O texto não explica como os valores tratam os diferentes graus de incorporação de biocombustíveis, apesar de os referir na exposição de motivos. Acrescenta informação nas bombas, o que pode reduzir a sua legibilidade.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Segundo o proponente, não aumenta despesa nem reduz receita no ano em curso, sendo executada com os meios já afetos às entidades."
+ },
+ "affected": [
+  "consumidores de combustíveis",
+  "postos de abastecimento",
+  "Agência Portuguesa do Ambiente",
+  "ENSE"
+ ],
+ "categories": [
+  "ambiente",
+  "consumidores",
+  "energia"
+ ],
+ "tags": [
+  "combustíveis",
+  "emissões de co2",
+  "informação ao consumidor",
+  "taxa de carbono",
+  "cele"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

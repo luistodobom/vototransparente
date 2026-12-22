@@ -88109,17 +88109,17 @@
      "id": "8418",
      "name": "Madalena Cordeiro",
      "party": "CH",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "7347",
      "name": "Manuel Magno",
      "party": "CH",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "9577",
@@ -88149,17 +88149,17 @@
      "id": "9543",
      "name": "Ricardo Lopes Reis",
      "party": "CH",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "7390",
      "name": "Rita Matias",
      "party": "CH",
-     "reason": null,
-     "status": "Falta ao Quórum de Votação",
-     "status_text": "Falta ao Quórum de Votação"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "7363",
@@ -88215,9 +88215,9 @@
      "id": "8788",
      "name": "Carolina Marques",
      "party": "PSD",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "8165",
@@ -88255,9 +88255,9 @@
      "id": "7358",
      "name": "João Paulo Graça",
      "party": "CH",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "4405",
@@ -88279,9 +88279,9 @@
      "id": "7347",
      "name": "Manuel Magno",
      "party": "CH",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "8650",
@@ -88327,9 +88327,9 @@
      "id": "7731",
      "name": "Ricardo Lima",
      "party": "PS",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "5749",
@@ -88417,9 +88417,9 @@
      "id": "7796",
      "name": "Francisco Sousa Vieira",
      "party": "PSD",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "5984",
@@ -88513,9 +88513,9 @@
      "id": "9409",
      "name": "Patrícia Nascimento",
      "party": "CH",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "9097",
@@ -88529,9 +88529,9 @@
      "id": "8723",
      "name": "Paulo Núncio",
      "party": "CDS-PP",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Parlamentar",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "8879",
@@ -88545,9 +88545,9 @@
      "id": "1893",
      "name": "Pedro Coimbra",
      "party": "PS",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Assistência à família",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "7346",
@@ -88569,9 +88569,9 @@
      "id": "7731",
      "name": "Ricardo Lima",
      "party": "PS",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Doença",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     },
     {
      "id": "9543",
@@ -88585,9 +88585,9 @@
      "id": "7363",
      "name": "Rodrigo Alves Taxa",
      "party": "CH",
-     "reason": null,
-     "status": "Falta",
-     "status_text": "Falta"
+     "reason": "Trabalho Político",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
     }
    ],
    "bid": "387560",
@@ -88595,6 +88595,152 @@
    "n_deputies": 230,
    "n_present": 200,
    "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387560",
+   "type": "Ordinária"
+  },
+  "2026-12-17": {
+   "absent": [
+    {
+     "id": "6050",
+     "name": "André Pinotes Batista",
+     "party": "PS",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "6187",
+     "name": "Carlos Pereira",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8788",
+     "name": "Carolina Marques",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8832",
+     "name": "Daniel Teixeira",
+     "party": "CH",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "5852",
+     "name": "Davide Amado",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8491",
+     "name": "Filipa Pinto",
+     "party": "L",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "7274",
+     "name": "Hugo Carneiro",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8359",
+     "name": "José Dias Fernandes",
+     "party": "CH",
+     "reason": null,
+     "status": "Falta",
+     "status_text": "Falta"
+    },
+    {
+     "id": "4551",
+     "name": "Júlia Rodrigues",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8396",
+     "name": "Luís Dias",
+     "party": "PS",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "7347",
+     "name": "Manuel Magno",
+     "party": "CH",
+     "reason": "Trabalho Parlamentar",
+     "status": "FJ",
+     "status_text": "Falta Justificada (FJ)"
+    },
+    {
+     "id": "4365",
+     "name": "Manuela Tender",
+     "party": "CH",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "7965",
+     "name": "Marcus Santos",
+     "party": "CH",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "8879",
+     "name": "Pedro Coelho",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "7346",
+     "name": "Pedro Correia",
+     "party": "CH",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "1992",
+     "name": "Pedro Roque",
+     "party": "PSD",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    },
+    {
+     "id": "9543",
+     "name": "Ricardo Lopes Reis",
+     "party": "CH",
+     "reason": null,
+     "status": "AMP",
+     "status_text": "Ausência em Missão Parlamentar (AMP)"
+    }
+   ],
+   "bid": "387561",
+   "meeting": "30",
+   "n_deputies": 230,
+   "n_present": 213,
+   "source": "https://www.parlamento.pt/DeputadoGP/Paginas/DetalheReuniaoPlenaria.aspx?BID=387561",
    "type": "Ordinária"
   }
  }

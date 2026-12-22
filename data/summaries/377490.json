@@ -1,0 +1,40 @@
+{
+ "short_title": "Equipas comunitárias de apoio ao cuidador informal em cada concelho",
+ "summary": "Projeto de resolução, não vinculativo, que recomenda ao Governo a criação de equipas comunitárias de apoio ao cuidador informal, formadas por representantes dos organismos públicos da Segurança Social e da Saúde, ou de outros organismos públicos com atividades relevantes na área. As equipas começariam a funcionar no início de 2027, com âmbito concelhio, podendo ser delimitadas por freguesia quando se justifique. Recomenda ainda que cada cuidador informal tenha um plano individual de intervenção, com avaliação das suas necessidades específicas e aplicação das medidas de apoio adequadas, incluindo acompanhamento, formação e o descanso do cuidador previsto na legislação.",
+ "key_points": [
+  "Criar equipas comunitárias de apoio ao cuidador com representantes da Segurança Social, da Saúde e de outros organismos públicos.",
+  "Iniciar a atividade no início de 2027, numa base concelhia ou de freguesia.",
+  "Garantir a cada cuidador um plano individual de intervenção.",
+  "Assegurar acompanhamento, formação e descanso conforme previsto na lei."
+ ],
+ "plain_language": "O PCP propõe que cada concelho tenha uma equipa pública para apoiar as pessoas que cuidam de familiares ou outras pessoas dependentes. Cada cuidador teria um plano próprio, feito de acordo com as suas necessidades, com acompanhamento, formação e tempo para descansar. Essas equipas juntariam sobretudo pessoas da Segurança Social e da Saúde e começariam a trabalhar no início de 2027.",
+ "context": "O PCP argumenta que os cuidadores enfrentam sobrecarga física e psicológica, exaustão e custos elevados. Considera que, apesar do Estatuto aprovado em 2019, as medidas de apoio não chegam na prática porque não há quem as assegure de forma individualizada, sendo necessária uma resposta pública.",
+ "analysis": "A proposta centra-se na execução de direitos já previstos, com acompanhamento próximo e individualizado. Não indica os recursos humanos, o financiamento, a coordenação nem a composição concreta das equipas, e o início no começo de 2027 é muito exigente face à data da iniciativa, em dezembro de 2026. Não articula as equipas com estruturas já existentes. A exposição menciona desburocratização e apoio psicológico, mas a parte resolutiva não inclui medidas específicas sobre a primeira nem refere expressamente o segundo.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A criação de equipas concelhias e a execução de planos individuais implicariam mais meios públicos; o texto não apresenta valores."
+ },
+ "affected": [
+  "cuidadores informais",
+  "pessoas cuidadas",
+  "serviços de Segurança Social e de Saúde"
+ ],
+ "categories": [
+  "familia",
+  "saude",
+  "trabalho"
+ ],
+ "tags": [
+  "cuidador informal",
+  "equipas comunitárias",
+  "plano individual",
+  "descanso do cuidador"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

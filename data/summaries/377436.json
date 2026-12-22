@@ -1,0 +1,45 @@
+{
+ "short_title": "Advogados: suspensão de prazos na parentalidade, doença e luto",
+ "summary": "O projeto do PAN alarga o regime do Decreto-Lei n.º 131/2009 para que advogados e solicitadores possam adiar atos processuais e suspender prazos em caso de nascimento ou adoção, doença grave ou acidente, complicações da gravidez, assistência a filho, luto e perda gestacional. A parentalidade cobre o último mês de gravidez e os 120 dias seguintes; na doença, o limite é de 60 dias, prorrogável uma vez por 30. Adita ao Código de Processo Civil a suspensão da instância sem necessidade de acordo da parte contrária. Exclui, com exceções, processos com arguidos presos ou em permanência na habitação e com vítimas especialmente vulneráveis. Fixa um máximo de 180 dias por processo em cada 12 meses.",
+ "key_points": [
+  "Na parentalidade, os atos são adiados e, a requerimento, podem suspender-se prazos penais essenciais até 120 dias, com decisão do juiz em 24 horas.",
+  "Na doença grave, acidente ou gravidez de risco, o adiamento vai até 60 dias, prorrogável uma vez por mais 30.",
+  "Prevê 14 a 30 dias na perda gestacional para a advogada, três dias para o outro progenitor, e até 30 dias anuais para assistência a filho.",
+  "A suspensão da instância civil deixa de depender do acordo da parte contrária, mas não se aplica a processos urgentes.",
+  "O total de adiamentos e suspensões não pode exceder 180 dias por processo em cada 12 meses, salvo doença grave prolongada autorizada pelo juiz.",
+  "Os documentos com dados de saúde não são notificados à parte contrária."
+ ],
+ "plain_language": "Hoje, um advogado que tenha um filho, adoeça gravemente ou perca um familiar pode conseguir adiar diligências, mas os prazos para entregar peças continuam a contar, e a doença não está coberta. O projeto permite parar esses prazos durante períodos definidos, com prova médica ou documental. Há limites e exceções para proteger presos preventivos e vítimas vulneráveis, por exemplo de violência doméstica.",
+ "context": "O PAN afirma que advogados e solicitadores, muitos em prática individual, não têm proteção equivalente à dos trabalhadores por conta de outrem: os prazos correm durante partos, cirurgias ou internamentos, e o justo impedimento é aplicado de forma restritiva. Refere o apelo da Ordem dos Advogados e uma dimensão de igualdade de género.",
+ "analysis": "O regime é detalhado, com prazos máximos, prova documental, sigilo dos dados de saúde e salvaguardas para vítimas e arguidos presos. Em contrapartida, pode atrasar processos, e a decisão sem audição da parte contrária, irrecorrível no processo civil, limita o contraditório. O conceito de doença grave é aberto, deixando margem a interpretações divergentes. A redação refere o Decreto-Lei como «projeto de lei» e fala em direitos «dos advogados» mesmo onde se pretende abranger solicitadores. Não há avaliação do impacto na duração dos processos.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Altera regras processuais sem criar prestações ou despesa pública direta; o texto não apresenta estimativas."
+ },
+ "affected": [
+  "advogados",
+  "solicitadores",
+  "partes em processos judiciais",
+  "tribunais e magistrados",
+  "vítimas especialmente vulneráveis"
+ ],
+ "categories": [
+  "justica",
+  "trabalho",
+  "familia"
+ ],
+ "tags": [
+  "advogados",
+  "prazos processuais",
+  "parentalidade",
+  "justo impedimento",
+  "luto"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

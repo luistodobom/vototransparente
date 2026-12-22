@@ -1,0 +1,44 @@
+{
+ "short_title": "Advogados: adiamento de atos e prazos na parentalidade, doença e luto",
+ "summary": "O projeto do CHEGA permite aos advogados, mediante simples comunicação ao tribunal, adiar atos e prazos processuais por maternidade, paternidade ou adoção (120 dias, ou 30 em processos urgentes) e casamento (15 dias), com exceção dos processos com arguidos presos ou em permanência na habitação. Permite realizar diligências à distância, incluindo nas últimas cinco semanas de gravidez, e requerer em processo penal a suspensão de certos prazos até 60 dias. Cobre ainda luto, incluindo gestacional, segundo o Código do Trabalho, e incapacidade, tratamento médico e assistência a filhos. Adita ao Código de Processo Civil a suspensão da instância por impedimento do mandatário.",
+ "key_points": [
+  "Adiamento de atos e prazos por 120 dias após nascimento ou adoção (30 em processos urgentes) e por 15 dias após o casamento.",
+  "Possibilidade de intervir à distância nesses períodos e nas últimas cinco semanas de gravidez.",
+  "Suspensão de prazos penais até 60 dias, decidida pelo juiz em 24 horas sem ouvir as restantes partes, com possibilidade de recurso.",
+  "Luto, incluindo gestacional, com os prazos previstos no Código do Trabalho.",
+  "Adiamento de atos não urgentes em caso de incapacidade temporária absoluta, tratamento inadiável ou assistência a filho.",
+  "Novo artigo 271.º-A do Código de Processo Civil para suspender a instância, a requerimento do mandatário."
+ ],
+ "plain_language": "O projeto quer que os advogados possam parar o trabalho num processo quando têm ou adotam um filho, casam, estão gravemente doentes, precisam de cuidar de um filho ou perdem um familiar. Em muitos casos basta avisar o tribunal e juntar um comprovativo. Os prazos também podem ficar suspensos, e as audiências podem ser feitas à distância no final da gravidez.",
+ "context": "O CHEGA argumenta que os advogados têm proteção muito inferior à dos restantes trabalhadores: os prazos continuam a correr durante a maternidade ou doença e os apoios da caixa de previdência são limitados e condicionados. Invoca a proteção constitucional da família e compara com regimes de outros países europeus.",
+ "analysis": "Responde a lacunas concretas, sobretudo nos prazos e na doença, e prevê prova documental e exceções para arguidos detidos. Porém, a redação tem falhas: três números identificados como «5», artigos com numeração saltada e referências pouco articuladas entre o processo penal e o artigo do CPC. A doença e a assistência não têm duração máxima explícita no adiamento de atos, o que pode gerar atrasos prolongados. Não há limite global nem salvaguarda para vítimas vulneráveis. A inclusão do casamento é pouco justificada na exposição de motivos.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Altera regras processuais, sem criar prestações nem despesa pública direta; o texto não apresenta estimativas."
+ },
+ "affected": [
+  "advogados",
+  "partes em processos judiciais",
+  "tribunais e magistrados",
+  "arguidos e vítimas"
+ ],
+ "categories": [
+  "justica",
+  "familia",
+  "trabalho"
+ ],
+ "tags": [
+  "advogados",
+  "adiamento de atos",
+  "prazos processuais",
+  "parentalidade",
+  "luto"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

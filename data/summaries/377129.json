@@ -1,0 +1,42 @@
+{
+ "short_title": "Rever a lei do Tribunal Arbitral do Desporto",
+ "summary": "O Governo pede autorização à Assembleia da República, por 180 dias, para alterar a Lei do Tribunal Arbitral do Desporto (TAD). Os recursos na arbitragem necessária passam a ser distribuídos pelos Tribunais Centrais Administrativos conforme o domicílio ou sede da parte demandada, e as impugnações na arbitragem voluntária seguem para o Tribunal da Relação. A urgência nos recursos deixa de ser a regra. O presidente do TAD passa a designar árbitros em falta. A lista fica limitada a 60 árbitros, com nomeação por procedimento público, renovação obrigatória parcial, limite de mandatos e novas incompatibilidades. Reforçam-se a mediação, a publicação das decisões, a proteção de menores e a competência do TAD para providências cautelares. A proposta inclui o projeto de decreto-lei.",
+ "key_points": [
+  "Recursos repartidos pelos Tribunais Centrais Administrativos segundo o domicílio ou sede do demandado, com efeito devolutivo e urgência só a requerimento.",
+  "Presidente do TAD passa a designar os árbitros em falta e a decidir substituições.",
+  "Máximo de 60 árbitros, renovação de pelo menos um terço da lista a cada quatro anos e até duas renovações consecutivas de mandato.",
+  "Incompatibilidade com cargos em clubes, federações, ligas e sociedades desportivas e impedimentos por ligações às partes ou aos seus advogados.",
+  "Publicação das decisões, mediação promovida e eliminação do serviço de consulta do TAD."
+ ],
+ "plain_language": "O Tribunal Arbitral do Desporto resolve conflitos no desporto fora dos tribunais comuns. O Governo quer mudar as suas regras: repartir os recursos por dois tribunais para os tornar mais rápidos, dar mais poderes ao presidente do TAD, renovar regularmente os árbitros e evitar conflitos de interesses, como árbitros que dirijam clubes. As decisões passariam a ser publicadas. Antes de avançar, o Governo precisa de autorização do Parlamento.",
+ "context": "O Governo enquadra a proposta nas medidas para tornar a justiça administrativa e fiscal mais célere. Pretende substituir a competência exclusiva do Tribunal Central Administrativo Sul por uma distribuição entre os dois Tribunais Centrais Administrativos, reduzir pendências, reforçar o TAD e aumentar a transparência e a autonomia da arbitragem desportiva.",
+ "analysis": "As regras de renovação, incompatibilidades, seleção pública e publicação das decisões podem reforçar a independência e a transparência, e a repartição de recursos aliviar o Tribunal do Sul. Há, contudo, fragilidades: não são apresentados dados sobre pendências nem impacto esperado; a dispersão de recursos pode gerar jurisprudência divergente; e a concentração de designações no presidente do TAD, sem recurso na arbitragem voluntária, reduz o controlo externo. A autorização prevê recurso para o Tribunal Central Administrativo quanto à designação de árbitros, mas o anteprojeto atribui-o ao seu presidente. O prazo de dois anos aplica-se no anteprojeto às ligações às partes, mas não expressamente aos advogados.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O texto não apresenta estimativa de custos; a redistribuição de processos entre tribunais e as custas, a fixar por portaria, têm efeitos não quantificados."
+ },
+ "affected": [
+  "clubes e sociedades desportivas",
+  "praticantes desportivos",
+  "federações e ligas",
+  "árbitros do TAD",
+  "Tribunais Centrais Administrativos"
+ ],
+ "categories": [
+  "justica",
+  "desporto"
+ ],
+ "tags": [
+  "tribunal arbitral do desporto",
+  "arbitragem",
+  "recursos",
+  "autorização legislativa"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

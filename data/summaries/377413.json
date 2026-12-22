@@ -1,0 +1,42 @@
+{
+ "short_title": "Avaliar e reforçar a redução de riscos no consumo de drogas",
+ "summary": "Este projeto de resolução, não vinculativo, recomenda ao Governo que faça e publique um levantamento nacional da cobertura das respostas de redução de riscos e minimização de danos, identificando zonas sem resposta, horários, equipas e falta de profissionais, com a participação de executantes e utilizadores. Com base nele, propõe reforçar equipas de rua e respostas de baixo limiar e assegurar financiamento plurianual e pago atempadamente. Pede ainda o alargamento da distribuição comunitária de naloxona, a concretização do serviço de análise de substâncias e uma ligação efetiva ao rastreio e tratamento de VIH, hepatites e tuberculose, à saúde mental e à habitação.",
+ "key_points": [
+  "Fazer e publicar um levantamento nacional da cobertura territorial das respostas existentes.",
+  "Reforçar equipas de proximidade e de rua e respostas fixas e móveis, em articulação com as autarquias.",
+  "Garantir financiamento plurianual e transferências atempadas às entidades que prestam estas respostas.",
+  "Alargar a distribuição comunitária de naloxona, que reverte overdoses, para além dos projetos-piloto.",
+  "Implementar a análise da composição de substâncias (drug checking) e ligar os utentes aos cuidados de saúde e apoio social."
+ ],
+ "plain_language": "Há serviços que ajudam quem consome drogas sem exigir que deixe de consumir, por exemplo trocando seringas ou indo à rua ter com as pessoas. O LIVRE quer que o Governo descubra onde estes serviços existem e onde faltam, os reforce com dinheiro estável e facilite o acesso a um medicamento que trava overdoses e à análise das drogas.",
+ "context": "O LIVRE diz que, 25 anos após a lei de 2001, é preciso saber se as respostas chegam a quem precisa. Aponta que o planeamento não fixa metas territoriais, que se distribuíam 149 seringas por pessoa que injeta, menos que noutros países, e que organizações alertaram para dificuldades no terreno.",
+ "analysis": "Pontos fortes: começa por diagnosticar antes de reforçar, envolve utilizadores e executantes, apoia-se em evidência sobre prevenção de infeções e alinha-se com planos nacionais já aprovados. Fragilidades: não define prazos, metas de cobertura, custos ou fontes de financiamento, nem quem faz o levantamento. Condicionar o reforço ao levantamento pode atrasar respostas em zonas já sinalizadas. Várias medidas já constam de planos anteriores, o que sugere que o obstáculo está na execução, que a recomendação, não vinculativa, não garante por si. O drug checking pode gerar controvérsia sobre a mensagem transmitida quanto ao consumo.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "O reforço de equipas, o financiamento plurianual e o alargamento de serviços implicariam mais despesa se concretizados; o texto não indica montantes."
+ },
+ "affected": [
+  "pessoas que usam drogas",
+  "equipas e organizações de redução de riscos",
+  "profissionais de saúde",
+  "autarquias"
+ ],
+ "categories": [
+  "saude",
+  "familia"
+ ],
+ "tags": [
+  "redução de danos",
+  "dependências",
+  "naloxona",
+  "drug checking",
+  "equipas de rua"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

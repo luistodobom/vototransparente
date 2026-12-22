@@ -1,0 +1,42 @@
+{
+ "short_title": "Apoio à regularização ambiental de pequenas explorações pecuárias",
+ "summary": "Recomenda ao Governo, sem caráter vinculativo, um programa de apoio à regularização e adequação ambiental das pequenas e médias explorações pecuárias, com calendário, serviços responsáveis e instrumentos de financiamento. Propõe apoio técnico de proximidade, gratuito para os produtores com menor capacidade económica, e apoios financeiros às obras necessárias, como armazenamento e tratamento de efluentes, separação de águas pluviais, proteção de solos e água e melhoria das condições sanitárias e de bem-estar animal. Sugere soluções coletivas para os efluentes, quando viáveis, mais capacidade dos serviços que analisam os pedidos e um guia prático com sessões de esclarecimento, disponível a tempo de apresentar os pedidos.",
+ "key_points": [
+  "Criar um programa de apoio à regularização das pequenas e médias explorações pecuárias.",
+  "Dar apoio técnico de proximidade, gratuito para os produtores de menor capacidade económica.",
+  "Disponibilizar apoios financeiros às adaptações ambientais, sanitárias e de bem-estar animal.",
+  "Promover soluções coletivas de recolha, tratamento e valorização de efluentes pecuários.",
+  "Reforçar os serviços que apreciam os pedidos e acompanhar os prazos.",
+  "Publicar um guia prático e realizar sessões locais de esclarecimento."
+ ],
+ "plain_language": "Há explorações de animais que precisam de ficar legalizadas. O JPP pede que o Estado ajude os pequenos e médios criadores a fazê-lo, com apoio técnico, informação clara e dinheiro para obras, por exemplo para tratar os dejetos sem poluir o solo e a água. É uma recomendação ao Governo, não uma obrigação.",
+ "context": "O JPP refere que a Proposta de Lei n.º 80/XVII/1.ª prevê um regime excecional de regularização, com pedidos eletrónicos e prazo de 270 dias, e que preparar os processos e fazer adaptações pode representar um encargo significativo para pequenos e médios produtores.",
+ "analysis": "A proposta complementa o regime de regularização com apoio prático, liga a legalização a melhorias ambientais concretas e prevê soluções coletivas onde o investimento individual é difícil. Porém, não define o que são pequenas e médias explorações nem o que é menor capacidade económica, não fixa montantes nem prazos e remete o financiamento para instrumentos existentes, sujeitos a regras de elegibilidade e auxílios de Estado. Depende da aprovação do regime de regularização e, com o prazo de 270 dias, um programa lento pode chegar tarde. Não propõe critérios de fiscalização posterior das adaptações apoiadas.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "O apoio técnico gratuito, os apoios financeiros e o reforço dos serviços implicariam despesa; o texto não indica montantes."
+ },
+ "affected": [
+  "produtores pecuários",
+  "organizações de produtores",
+  "serviços públicos licenciadores",
+  "populações rurais"
+ ],
+ "categories": [
+  "agricultura",
+  "ambiente"
+ ],
+ "tags": [
+  "pecuária",
+  "efluentes",
+  "regularização",
+  "explorações pecuárias"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

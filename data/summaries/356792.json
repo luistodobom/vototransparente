@@ -1,0 +1,43 @@
+{
+ "short_title": "Regime excecional para regularizar explorações pecuárias",
+ "summary": "Proposta de Lei que pede autorização, por 90 dias, para criar um regime excecional e não renovável de regularização de explorações pecuárias e de gestão de efluentes. A autorização permite suspender processos de contraordenação e medidas de reposição da legalidade urbanística durante o procedimento e arquivá-los se for obtido o título definitivo. O decreto-lei anexo abrange explorações sem licença, com licença inválida ou incompatível com planos territoriais ou restrições, dá 270 dias para o pedido e torna o recibo um título provisório. A decisão é tomada em conferência entre entidades e pode levar à alteração dos planos territoriais.",
+ "key_points": [
+  "Pedidos apresentados em 270 dias, por via eletrónica, apenas por explorações já em atividade.",
+  "O recibo do pedido, após pagamento da taxa, permite exercer provisoriamente a atividade, condicionado à Marca de Exploração.",
+  "Suspensão de contraordenações e de medidas urbanísticas, arquivadas se for concedido o título definitivo.",
+  "Interesse público municipal declarado pela assembleia municipal, dispensável se cumpridas condições ambientais, sanitárias e urbanísticas.",
+  "Em caso de decisão desfavorável, a atividade tem de cessar em prazo não superior a um ano."
+ ],
+ "plain_language": "Há explorações de gado a funcionar há anos sem licença válida, muitas vezes porque as regras de ocupação do território não o permitem. O Governo quer dar uma nova oportunidade para se legalizarem. Enquanto o pedido é analisado, podem continuar a funcionar e as multas ficam suspensas. Se for recusado, têm de encerrar.",
+ "context": "O Governo diz que o regime excecional de 2014 foi globalmente positivo, mas revelou constrangimentos de procedimento e de articulação entre leis. Invoca necessidade e urgência para permitir que explorações com décadas de atividade cumpram a lei, se modernizem e mantenham competitivas.",
+ "analysis": "Pode integrar na legalidade explorações ativas, com avaliação conjunta de impactes ambientais, económicos e sociais. Mas permite operar provisoriamente apenas com o recibo do pedido, antes de qualquer avaliação, e pode adaptar planos territoriais a situações ilegais, premiando o incumprimento face a quem cumpriu. A discussão pública dura apenas 15 dias. A autorização descreve sobretudo a suspensão de processos, embora o decreto-lei anexo vá mais longe e altere outros diplomas. A análise assenta num texto truncado.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "Há taxas pelos pedidos e possíveis coimas que deixam de ser cobradas, além de trabalho administrativo para entidades e municípios; não há montantes."
+ },
+ "affected": [
+  "produtores pecuários",
+  "municípios",
+  "entidades licenciadoras e ambientais",
+  "populações vizinhas das explorações"
+ ],
+ "categories": [
+  "agricultura",
+  "territorio",
+  "ambiente"
+ ],
+ "tags": [
+  "pecuária",
+  "regularização",
+  "licenciamento",
+  "ordenamento do território",
+  "efluentes pecuários"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

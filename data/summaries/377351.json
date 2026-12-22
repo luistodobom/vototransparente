@@ -1,0 +1,43 @@
+{
+ "short_title": "Advogados: suspensão de processos por doença grave e parentalidade",
+ "summary": "O projeto do PS altera os Códigos de Processo Civil e Penal e o Decreto-Lei n.º 131/2009. Em processo civil, permite às partes acordar a suspensão da instância até 120 dias por doença grave do advogado ou parentalidade. Em processo penal, o mandatário pode requerê-la pelo mesmo máximo se não houver oposição do arguido, do Ministério Público, do assistente ou das partes civis. Os processos urgentes ficam excluídos. No decreto-lei, prevê o adiamento de atos e prazos por 120 dias após nascimento ou adoção (30 em urgentes), o luto pelos prazos do Código do Trabalho e o adiamento de atos não urgentes por incapacidade, tratamento ou assistência a filho.",
+ "key_points": [
+  "Suspensão da instância civil até 120 dias, por acordo das partes, em caso de doença grave ou parentalidade do advogado.",
+  "Suspensão do processo penal até 120 dias, desde que nenhum sujeito processual se oponha.",
+  "A suspensão por parentalidade só pode ser pedida até 180 dias após o nascimento ou a adoção.",
+  "Adiamento de atos e prazos por 120 dias após nascimento ou adoção, reduzidos a 30 em processos urgentes.",
+  "Adiamento de atos não urgentes por incapacidade temporária, tratamento inadiável ou assistência a filho menor de 12 anos."
+ ],
+ "plain_language": "O PS quer que os advogados possam parar o trabalho quando têm ou adotam um filho ou ficam gravemente doentes. Em alguns casos basta avisar o tribunal. Para suspender o processo inteiro, porém, é preciso que as outras partes concordem ou não se oponham. Os processos urgentes, como os que têm arguidos presos, ficam de fora.",
+ "context": "O PS afirma que muitos advogados exercem isoladamente, não controlam as datas dos atos e não têm a licença de parentalidade ou de doença acessível à generalidade dos cidadãos. Defende que a dispensa deve abranger os prazos em curso, sem afetar excessivamente a celeridade da justiça, e atualizar o regime face à lei laboral.",
+ "analysis": "Procura equilibrar a proteção do advogado com os interesses das partes e abrange doença, adoção e prazos. Contudo, fazer depender a suspensão do acordo ou da não oposição permite que uma só parte a impeça. Há aparente sobreposição ou contradição entre o adiamento unilateral de prazos previsto no decreto-lei e a suspensão consensual nos códigos. Os conceitos de doença grave e incapacidade não estão delimitados, o adiamento por incapacidade não tem duração máxima e o texto não trata a gravidez de risco.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Altera regras processuais, sem criar prestações nem despesa pública direta; o texto não apresenta estimativas."
+ },
+ "affected": [
+  "advogados",
+  "partes em processos judiciais",
+  "arguidos e assistentes",
+  "tribunais"
+ ],
+ "categories": [
+  "justica",
+  "familia",
+  "trabalho"
+ ],
+ "tags": [
+  "advogados",
+  "suspensão da instância",
+  "doença grave",
+  "parentalidade",
+  "processo penal"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

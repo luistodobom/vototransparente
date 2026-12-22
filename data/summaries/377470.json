@@ -1,0 +1,43 @@
+{
+ "short_title": "Melhorar o reconhecimento e apoio aos cuidadores informais",
+ "summary": "Projeto de Resolução do PS que recomenda ao Governo a revisão dos critérios de reconhecimento do cuidador informal, centrando-os nas necessidades efetivas de cuidados da pessoa cuidada e separando o reconhecimento do Estatuto das condições para receber prestações em dinheiro. Propõe ainda reforçar a identificação de cuidadores não reconhecidos, através da articulação entre centros de saúde, Segurança Social e autarquias, apostar na capacitação (incluindo soluções tecnológicas), assegurar informação sobre direitos através dos profissionais de referência, criar um percurso de acompanhamento dos ex-cuidadores e envolver as associações na revisão e monitorização do Estatuto. Não é vinculativo.",
+ "key_points": [
+  "Rever os critérios de reconhecimento com base nas necessidades efetivas da pessoa cuidada, respeitando a sua vontade.",
+  "Distinguir o reconhecimento do Estatuto das condições de atribuição de prestações pecuniárias.",
+  "Reforçar a sinalização precoce de cuidadores através de cuidados de saúde primários, Segurança Social e autarquias.",
+  "Capacitar os cuidadores com recursos existentes e soluções tecnológicas.",
+  "Definir um acompanhamento integrado dos ex-cuidadores com SNS, Segurança Social e IEFP.",
+  "Garantir a participação das associações de cuidadores na revisão do Estatuto."
+ ],
+ "plain_language": "O PS pede ao Governo que facilite o reconhecimento de quem cuida de um familiar ou pessoa próxima dependente. Quer que os serviços públicos encontrem quem ainda não pediu o estatuto, informem sobre direitos, deem formação e continuem a apoiar os cuidadores depois de a pessoa cuidada morrer ou de os cuidados terminarem, ajudando-os a regressar ao trabalho.",
+ "context": "O PS afirma que, apesar do Estatuto aprovado em 2019 e das alterações posteriores, persistem dificuldades no reconhecimento e no acesso efetivo aos direitos. Refere a Petição n.º 14/XVII/1.ª e sublinha a vulnerabilidade dos ex-cuidadores, marcada pelo luto, perda de rendimentos e dificuldades de reintegração.",
+ "analysis": "A proposta olha para todo o percurso do cuidador e dá atenção à fase após o fim dos cuidados, muitas vezes esquecida. Separar o reconhecimento do apoio em dinheiro pode alargar o acesso a outras medidas. Contudo, as recomendações são genéricas: não indicam que critérios mudar, não fixam prazos, metas ou recursos, e não alteram os valores nem as condições de acesso ao subsídio. Assentar sobretudo em meios existentes pode limitar o efeito se os serviços estiverem sobrecarregados.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O texto privilegia a mobilização de recursos existentes e não apresenta montantes; um reconhecimento mais alargado poderia aumentar a despesa, dependendo da revisão feita."
+ },
+ "affected": [
+  "cuidadores informais",
+  "pessoas em situação de dependência",
+  "ex-cuidadores",
+  "serviços da Segurança Social"
+ ],
+ "categories": [
+  "familia",
+  "trabalho",
+  "saude"
+ ],
+ "tags": [
+  "cuidadores informais",
+  "estatuto do cuidador",
+  "ex-cuidadores",
+  "segurança social"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

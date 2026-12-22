@@ -1,0 +1,39 @@
+{
+ "short_title": "Contribuição de 20% sobre lucros acima de 35 milhões de euros",
+ "summary": "Projeto de Lei que cria a Contribuição Extraordinária sobre os Lucros, aplicável a sujeitos passivos de IRC, residentes ou com estabelecimento estável em Portugal, de qualquer setor, com lucros líquidos superiores a 35 milhões de euros em 2026 e 2027. A taxa é de 20% sobre a parte dos lucros tributáveis que exceda esse valor, nos períodos iniciados nesses anos. A contribuição não é dedutível em IRC nem pode ser repercutida nos preços. A receita destina-se integralmente a mitigar o aumento do custo de vida e a apoiar os setores mais afetados, em especial pequenos produtores e micro, pequenas e médias empresas. A regulamentação, incluindo retenção na fonte semestral, ficaria para Decreto-Lei.",
+ "key_points": [
+  "Taxa de 20% sobre os lucros tributáveis acima de 35 milhões de euros.",
+  "Aplica-se a grandes empresas de todos os setores, nos anos de 2026 e 2027.",
+  "Não é dedutível em IRC e não pode ser passada para os preços.",
+  "Receita consignada a medidas contra o custo de vida e de apoio a pequenas e médias empresas."
+ ],
+ "plain_language": "As empresas com lucros muito grandes, acima de 35 milhões de euros, pagariam um valor extra de 20% sobre a parte que passa esse limite, em 2026 e 2027. O dinheiro seria usado para ajudar a enfrentar o aumento do custo de vida, incluindo apoios a pequenos produtores e pequenas empresas. Não poderiam subir preços para compensar.",
+ "context": "O PCP refere o aumento dos preços, os baixos salários e pensões e os lucros recorde da energia, alimentação, telecomunicações, banca e seguros. Considera a contribuição sobre o setor petrolífero proposta pelo Governo insuficiente e demasiado limitada. Diz que poucas empresas atingem lucros desta dimensão.",
+ "analysis": "É uma medida simples, abrangente e dirigida a poucas empresas, com destino definido para a receita. Há, contudo, inconsistências: a incidência subjetiva fala em lucros líquidos e a objetiva em lucros tributáveis; não distingue lucros normais de extraordinários, apesar de chamar excedentário a tudo o que passa 35 milhões. Aplicar-se a 2026, já quase concluído, suscita risco de inconstitucionalidade por retroatividade. Remeter a liquidação para Decreto-Lei pode levantar dúvidas de legalidade fiscal. A proibição de repercussão é difícil de fiscalizar e pode haver efeitos sobre o investimento.",
+ "fiscal_impact": {
+  "direction": "aumenta_receita",
+  "explanation": "Cria uma nova contribuição sobre grandes lucros, sem estimativa de receita no texto, que seria integralmente afeta a medidas de apoio."
+ },
+ "affected": [
+  "empresas com lucros superiores a 35 milhões de euros",
+  "famílias",
+  "micro, pequenas e médias empresas"
+ ],
+ "categories": [
+  "fiscalidade",
+  "economia"
+ ],
+ "tags": [
+  "lucros excedentários",
+  "grandes empresas",
+  "contribuição extraordinária",
+  "custo de vida"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

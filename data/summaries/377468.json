@@ -1,0 +1,40 @@
+{
+ "short_title": "Valorizar a comunicação e apoiar quem tem perturbações da comunicação",
+ "summary": "O PS propõe recomendar ao Governo três medidas sobre a comunicação e as suas perturbações. Primeiro, fazer o levantamento e articular as respostas, projetos e iniciativas existentes, identificando necessidades de reforço na prevenção, identificação precoce, intervenção e sensibilização. Segundo, integrar o tema no Plano Nacional de Saúde 2030 e noutros instrumentos de planeamento, incluindo estratégias de saúde pública, literacia em saúde e inclusão. Terceiro, incentivar as autarquias a promover, com serviços de saúde, escolas, instituições sociais e sociedade civil, iniciativas locais de sensibilização sobre os diferentes modos de comunicar e as necessidades das pessoas afetadas.",
+ "key_points": [
+  "Mapear e articular as respostas existentes e identificar necessidades.",
+  "Reforçar prevenção, identificação precoce, intervenção e sensibilização.",
+  "Integrar o tema no Plano Nacional de Saúde 2030 e no planeamento em saúde.",
+  "Incentivar iniciativas locais das autarquias com escolas, serviços de saúde e instituições."
+ ],
+ "plain_language": "Algumas pessoas, de qualquer idade, têm dificuldades em falar ou comunicar. O PS pede ao Governo que veja que apoios já existem e o que falta, que inclua este tema nos planos de saúde e que as câmaras ajudem a informar a população, incluindo sobre outras formas de comunicar. É uma recomendação.",
+ "context": "Os autores referem uma petição da Sociedade Portuguesa de Terapia da Fala e afirmam que as perturbações da comunicação podem limitar a educação, os cuidados de saúde e a participação social, sendo importantes a identificação atempada, o combate ao estigma e respostas além de uma data comemorativa.",
+ "analysis": "Dá visibilidade a uma área com impacto transversal e propõe começar por um diagnóstico, aproveitando recursos e planos existentes. É, contudo, pouco ambiciosa no acesso concreto a cuidados: não menciona o número de terapeutas da fala, tempos de espera, contratações, financiamento de produtos de apoio ou metas. Não apresenta dados sobre a dimensão do problema, prazos ou mecanismos de acompanhamento. O envolvimento das autarquias depende dos seus meios, podendo gerar respostas desiguais entre territórios.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O levantamento e a sensibilização podem usar recursos existentes, mas um eventual reforço das respostas teria custos não quantificados."
+ },
+ "affected": [
+  "pessoas com perturbações da comunicação",
+  "terapeutas da fala",
+  "autarquias",
+  "serviços de saúde"
+ ],
+ "categories": [
+  "saude",
+  "educacao"
+ ],
+ "tags": [
+  "terapia da fala",
+  "perturbações da comunicação",
+  "plano nacional de saúde 2030",
+  "inclusão"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

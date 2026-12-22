@@ -1,0 +1,38 @@
+{
+ "short_title": "Salário mínimo de 1050 euros em janeiro de 2027",
+ "summary": "Recomenda ao Governo que aumente o Salário Mínimo Nacional para 1050 euros, com efeitos a 1 de janeiro de 2027. A iniciativa tem uma única medida e, por ser um projeto de resolução, não é vinculativa: a fixação do valor continua a depender de decisão do Governo. O Bloco de Esquerda fundamenta o pedido com o custo de vida, em particular a habitação, a desigualdade salarial e a quebra do peso dos salários no rendimento nacional. Defende que o salário mínimo continue a ser atualizado como instrumento de redistribuição e justiça social.",
+ "key_points": [
+  "Aumentar o Salário Mínimo Nacional para 1050 euros.",
+  "Aplicar o novo valor a partir de 1 de janeiro de 2027.",
+  "Trata-se de uma recomendação ao Governo, sem efeito automático sobre os salários."
+ ],
+ "plain_language": "O Bloco de Esquerda pede que o salário mínimo passe para 1050 euros no início de 2027, porque considera que o valor atual não chega para pagar a casa e as despesas essenciais. A aprovação desta recomendação não mudaria por si só os salários dos trabalhadores: caberia ao Governo decidir.",
+ "context": "O BE indica que o salário mínimo está abaixo de mil euros, que abrangia 20,5% dos trabalhadores no 2.º trimestre de 2025 e que, entre 2021 e 2025, a inflação acumulada foi de 19,5%, com rendas a subir mais de 30% e prestações mais de 80%.",
+ "analysis": "A medida é clara, datada e apoiada em dados sobre custo de vida e distribuição do rendimento. Falta, porém, avaliar o impacto nas empresas, em especial nas pequenas e de baixa margem, no emprego, nos preços e na compressão dos salários intermédios. O texto cita previsões de inflação (2,9%) e produtividade (0,7%) para 2027, mas não mostra como delas resulta o valor de 1050 euros. Não indica o efeito nas contas públicas nem aborda a concertação social. Como resolução, tem alcance sobretudo político.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "O aumento afetaria a massa salarial pública e privada, as contribuições e os impostos, mas o texto não quantifica o efeito orçamental."
+ },
+ "affected": [
+  "trabalhadores com salário mínimo",
+  "empregadores",
+  "trabalhadores do setor público"
+ ],
+ "categories": [
+  "trabalho",
+  "economia"
+ ],
+ "tags": [
+  "salário mínimo",
+  "1050 euros",
+  "rendimentos",
+  "custo de vida"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

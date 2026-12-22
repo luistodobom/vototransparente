@@ -1,0 +1,44 @@
+{
+ "short_title": "Estratégia nacional contra a pirataria digital de conteúdos",
+ "summary": "Este projeto de resolução do CHEGA, sem caráter vinculativo, recomenda ao Governo a aprovação de uma Estratégia Nacional de Combate à Pirataria Digital de conteúdos audiovisuais, desportivos e jornalísticos, com objetivos, calendário, meios financeiros e indicadores públicos. Propõe reforçar a Inspeção-Geral das Atividades Culturais para intervir durante transmissões em direto, criar um mecanismo permanente de coordenação entre autoridades, titulares de direitos e intermediários, definir procedimentos para remover rapidamente edições integrais de jornais e revistas, aprovar boas práticas de clipping na Administração Pública, promover ofertas legais mais acessíveis sem fixar preços e apresentar um relatório anual ao Parlamento.",
+ "key_points": [
+  "Aprovar uma estratégia nacional com responsabilidades, calendário, meios e indicadores de execução.",
+  "Reforçar a Inspeção-Geral das Atividades Culturais para monitorizar e agir durante transmissões em direto.",
+  "Coordenar IGAC, Polícia Judiciária, Ministério Público, ANACOM, Autoridade Tributária, titulares de direitos e intermediários para bloquear serviços e cortar fluxos financeiros.",
+  "Criar procedimentos céleres contra a distribuição não autorizada de jornais e revistas pagos.",
+  "Promover ofertas legais mais flexíveis e acessíveis e entregar um relatório anual à Assembleia da República."
+ ],
+ "plain_language": "O CHEGA quer que o Governo tenha um plano contra a pirataria, como serviços ilegais de televisão pela Internet, transmissões de futebol não autorizadas e cópias de jornais partilhadas em grupos. A ideia é agir mais depressa, sobretudo durante os jogos, seguir o dinheiro de quem lucra e incentivar ofertas legais mais baratas e flexíveis. É uma recomendação, não uma lei.",
+ "context": "O proponente afirma que a pirataria pode financiar redes criminosas, expor consumidores a fraude e retirar receitas ao desporto, à cultura e à imprensa. Indica que, em 2025, a IGAC apreciou 2012 denúncias e determinou o bloqueio de 3950 domínios em 86 jogos, mas as redes ilegais adaptam-se rapidamente.",
+ "analysis": "A abordagem é abrangente e distingue a tecnologia IPTV do seu uso ilícito, combinando repressão, oferta legal e prestação de contas. Contudo, deixa em aberto custos, prazos e metas. A exposição defende bloqueios dinâmicos com garantias de proporcionalidade, correção de erros e recurso, mas essas salvaguardas não constam expressamente das recomendações, apesar do risco de afetar conteúdos legais. O número de 300 mil agregados e os cerca de 250 milhões de euros de prejuízo são, como o próprio texto admite, estimativas do setor não auditadas.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "O reforço da IGAC e a nova coordenação exigiriam meios humanos, tecnológicos e financeiros; o texto não quantifica custos."
+ },
+ "affected": [
+  "titulares de direitos e operadores audiovisuais",
+  "clubes e organizações desportivas",
+  "editores e jornalistas",
+  "prestadores intermediários de Internet",
+  "consumidores de conteúdos digitais"
+ ],
+ "categories": [
+  "cultura",
+  "comunicacao",
+  "ciencia"
+ ],
+ "tags": [
+  "pirataria digital",
+  "iptv ilegal",
+  "direitos de autor",
+  "transmissões desportivas",
+  "imprensa"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

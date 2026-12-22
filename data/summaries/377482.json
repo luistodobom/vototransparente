@@ -1,0 +1,40 @@
+{
+ "short_title": "Criação do Dia Nacional da Comunicação",
+ "summary": "Projeto de resolução, não vinculativo, que recomenda ao Governo a instituição do Dia Nacional da Comunicação, a assinalar todos os anos numa data a conciliar com as entidades relevantes. Propõe também que, em articulação com organizações da sociedade civil, sejam promovidas ações de sensibilização dirigidas à população, às comunidades educativas, aos profissionais de saúde e aos cuidadores. Essas ações deveriam usar linguagem acessível e formatos de comunicação aumentativa e alternativa, ou seja, meios que apoiam ou substituem a fala. A iniciativa acolhe a proposta de uma petição da Sociedade Portuguesa de Terapia da Fala, subscrita por 8626 pessoas.",
+ "key_points": [
+  "Instituir o Dia Nacional da Comunicação, com data a definir com as entidades relevantes.",
+  "Promover anualmente ações de sensibilização em articulação com a sociedade civil.",
+  "Dirigir as ações à população, escolas, profissionais de saúde e cuidadores.",
+  "Usar linguagem acessível e formatos de comunicação aumentativa e alternativa."
+ ],
+ "plain_language": "O LIVRE propõe que exista um dia por ano dedicado à comunicação. Serviria para chamar a atenção para problemas da fala e da linguagem, em crianças e adultos, por exemplo depois de um AVC, ajudar as pessoas a saber onde pedir ajuda e lembrar que também comunica quem usa outros meios além da fala.",
+ "context": "O LIVRE invoca a petição e dados segundo os quais 5,9% das crianças tinham distúrbios da fala e da comunicação em 2025. Refere ainda a deteção tardia de muitas perturbações, o fraco acompanhamento de pessoas com afasia após a alta e a escassez de terapeutas da fala no setor público.",
+ "analysis": "A medida responde a uma petição, tem baixo custo previsível e pode favorecer a deteção precoce e a inclusão, com atenção à acessibilidade. O seu efeito é essencialmente simbólico e de sensibilização: o próprio texto identifica a falta de terapeutas da fala, sobretudo nos cuidados de saúde primários, mas não recomenda reforçar esses profissionais nem o apoio após a alta. Não define data, entidade responsável, meios ou avaliação das ações.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Eventuais custos das ações de sensibilização seriam previsivelmente reduzidos; o texto não os estima."
+ },
+ "affected": [
+  "pessoas com perturbações da comunicação",
+  "crianças",
+  "terapeutas da fala",
+  "cuidadores"
+ ],
+ "categories": [
+  "saude",
+  "direitos"
+ ],
+ "tags": [
+  "comunicação",
+  "terapia da fala",
+  "afasia",
+  "sensibilização"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

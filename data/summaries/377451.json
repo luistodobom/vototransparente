@@ -1,0 +1,43 @@
+{
+ "short_title": "Advogados: suspensão de prazos na parentalidade, doença e luto",
+ "summary": "O projeto do BE altera o Decreto-Lei n.º 131/2009 para aproximar os direitos dos advogados aos dos restantes trabalhadores. Em caso de maternidade, paternidade ou adoção, permite adiar atos e suspender prazos processuais durante 120 dias (30 em processos urgentes), excluindo processos com arguidos presos ou em permanência na habitação. Nesses casos e nas últimas cinco semanas de gravidez, permite realizar diligências à distância. No falecimento de familiares, adia atos e suspende prazos pelos períodos do Código do Trabalho. Adita o adiamento de atos não urgentes por incapacidade temporária absoluta, tratamento médico inadiável ou assistência a filho menor de 12 anos.",
+ "key_points": [
+  "Adiamento de atos e suspensão de prazos por 120 dias após o nascimento ou adoção, reduzidos a 30 em processos urgentes.",
+  "Possibilidade de diligências à distância, também nas últimas cinco semanas de gravidez.",
+  "No luto, os períodos acompanham os previstos no Código do Trabalho.",
+  "Adiamento de atos não urgentes por incapacidade, tratamento inadiável ou assistência a filho menor de 12 anos.",
+  "Nestas situações de incapacidade ou assistência, a substituição do advogado só é permitida se o cliente a pedir."
+ ],
+ "plain_language": "Atualmente, a lei permite aos advogados adiar algumas diligências, mas os prazos continuam a correr. O BE quer que, quando têm um filho, adotam ou perdem um familiar, os prazos também parem. Quer ainda que possam participar à distância no fim da gravidez e adiar atos não urgentes quando estão incapacitados ou têm de cuidar de um filho doente.",
+ "context": "O BE afirma que o regime de 2009 não acompanhou a evolução da lei laboral, deixando os advogados com menos direitos. Sustenta que o justo impedimento depende da apreciação de cada julgador e que adiar apenas diligências não basta, porque o trabalho ligado aos prazos continua.",
+ "analysis": "O texto é curto e claro e estende a proteção aos prazos, à adoção e à incapacidade. Há, porém, uma incoerência: a exposição defende a inclusão dos prazos também na doença, mas o novo artigo 3.º-A só prevê o adiamento de atos não urgentes. Este não fixa duração máxima nem exige expressamente a doença do filho, referida na exposição. Também não regula como se requer a suspensão de prazos nem o efeito na prescrição, nem prevê salvaguardas para vítimas vulneráveis, podendo atrasar processos.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Trata-se de alterações processuais sem prestações ou despesa pública direta; o texto não apresenta estimativas."
+ },
+ "affected": [
+  "advogados",
+  "partes em processos judiciais",
+  "tribunais",
+  "filhos de advogados"
+ ],
+ "categories": [
+  "justica",
+  "familia",
+  "trabalho"
+ ],
+ "tags": [
+  "advogados",
+  "prazos processuais",
+  "parentalidade",
+  "luto",
+  "incapacidade temporária"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

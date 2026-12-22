@@ -1,0 +1,41 @@
+{
+ "short_title": "Contribuição climática permanente sobre lucros excedentários da energia",
+ "summary": "Projeto de Lei que cria uma contribuição permanente, devida nos anos em que haja lucros excedentários, sobre empresas do setor energético: petróleo, gás e eletricidade, da produção à venda. Considera excedentário o lucro (o maior entre o contabilístico e o tributável) que exceda em mais de 20% a média dos dois anos anteriores. A taxa é de 33%, subindo para 40% se a empresa não investir em descarbonização pelo menos 30% desses lucros ou investir em nova capacidade fóssil. A receita é consignada ao Fundo Ambiental, com prioridade à pobreza energética. Proíbe a repercussão nos preços, impõe publicação de dados e aplica-se desde os períodos iniciados em 2026.",
+ "key_points": [
+  "Incide sobre lucros que excedam em mais de 20% a média dos dois anos anteriores, excluindo renováveis e autoconsumo.",
+  "Taxa de 33%, agravada para 40% sem investimento suficiente na descarbonização ou com novos investimentos fósseis.",
+  "Exclui entidades com balanço inferior a 1 500 000 euros.",
+  "Receita consignada ao Fundo Ambiental, para eficiência das casas, transporte público, comunidades de energia e adaptação climática.",
+  "Proíbe passar o custo aos consumidores e exige publicar quanto pagou cada empresa."
+ ],
+ "plain_language": "Quando empresas de energia tiverem lucros muito acima do habitual, pagariam uma contribuição extra, todos os anos em que isso aconteça, sem ser preciso aprovar nova lei. O dinheiro serviria para ajudar famílias que não conseguem aquecer a casa, melhorar transportes públicos e combater as alterações climáticas. As empresas não poderiam subir preços para compensar.",
+ "context": "O PAN considera a contribuição proposta pelo Governo temporária, limitada à extração e refinação e sem ambição climática. Invoca o princípio do poluidor-pagador, os lucros da Galp em 2026 e a pobreza energética, que afetava 15,6% da população em 2025.",
+ "analysis": "Tem âmbito amplo, regras claras de cálculo, consignação a fins estruturais e fortes exigências de transparência. Porém, aplica-se a lucros de 2026 já em curso, afastando a regra da Lei Geral Tributária, o que suscita risco de litígio face à proibição constitucional de impostos retroativos. A base incluir o lucro contabilístico e o agravamento ligado a investimentos podem também ser contestados. Comparar com apenas dois anos pode qualificar como excedentário um lucro normal após um período fraco. Fiscalizar a não repercussão nos preços é difícil. A receita será volátil para financiar políticas estruturais.",
+ "fiscal_impact": {
+  "direction": "aumenta_receita",
+  "explanation": "Cria uma nova contribuição cuja receita, não estimada no texto, é consignada ao Fundo Ambiental e afeta a despesa com a transição energética."
+ },
+ "affected": [
+  "empresas do setor energético",
+  "famílias em pobreza energética",
+  "utilizadores de transporte público"
+ ],
+ "categories": [
+  "energia",
+  "fiscalidade",
+  "ambiente"
+ ],
+ "tags": [
+  "lucros excedentários",
+  "contribuição climática",
+  "pobreza energética",
+  "transição energética"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "short_title": "Proibir ministros de negociar ações e registar escusas",
+ "summary": "Proíbe os membros do Governo de negociar instrumentos financeiros durante o mandato, salvo fundos amplamente diversificados, mantendo restrições nos seis meses seguintes. Quanto ao que já detenham, podem vender, entregar a um gestor independente ou manter sem novas compras, ficando impedidos de decidir sobre os emitentes. Ganhos de operações proibidas são tributados em IRS a 80%. Membros do Governo e Deputados passam a comunicar em 30 dias cada transação, incluindo de familiares próximos, publicada por escalões, e a identificar as empresas em carteira. Cria um registo público de impedimentos e escusas dos governantes. Altera o Código dos Valores Mobiliários, agravando em um terço as penas por abuso de informação obtida no exercício dessas funções.",
+ "key_points": [
+  "Proibição de compra e venda de ações por membros do Governo, com exceção de fundos diversificados.",
+  "Três opções para carteiras existentes: venda, gestão discricionária ou manutenção com impedimento.",
+  "Comunicação de transações por governantes e Deputados em 30 dias, publicada em escalões de valor.",
+  "Registo público das situações em que um governante não intervém por conflito de interesses.",
+  "Imposto especial de 80% sobre ganhos proibidos e nulidade de atos praticados em violação do impedimento.",
+  "Penas agravadas em um terço para abuso de informação por governantes e Deputados."
+ ],
+ "plain_language": "O LIVRE quer impedir que ministros e secretários de Estado comprem ou vendam ações enquanto decidem sobre temas que mexem com o seu valor. Também quer que se saiba que transações fazem governantes e deputados, em que empresas investem e quando um governante fica de fora de uma decisão por ter interesses no assunto.",
+ "context": "O LIVRE afirma que nenhuma lei impede governantes de negociar ações, que só variações patrimoniais superiores a 50 salários mínimos obrigam a atualizar a declaração e que as escusas não têm de ser públicas, lacuna assinalada pelo GRECO. Invoca regras do BCE, de França e do Canadá.",
+ "analysis": "É um projeto detalhado, preventivo, com sanções graduadas e cuidado com a jurisprudência europeia sobre proteção de dados. Reduz conflitos sem depender da prova de abuso. Persistem dificuldades: o impedimento relativo a normas «dirigidas ao setor» dos emitentes pode ser difícil de delimitar e afetar o funcionamento do Governo, e a nulidade de contratos cria insegurança para terceiros. A publicação de operações de familiares, ainda sem nomes, restringe a privacidade e pode identificá-los indiretamente. As restrições podem desincentivar o recrutamento. Exige capacidade da Entidade para a Transparência; os Deputados ficam sujeitos a comunicação, mas não à proibição.",
+ "fiscal_impact": {
+  "direction": "incerto",
+  "explanation": "Exige a adaptação de plataformas e mais trabalho de fiscalização, podendo gerar receita pontual do imposto de 80%; o texto não quantifica."
+ },
+ "affected": [
+  "membros do Governo",
+  "Deputados",
+  "familiares dos titulares",
+  "Entidade para a Transparência"
+ ],
+ "categories": [
+  "instituicoes",
+  "justica",
+  "economia"
+ ],
+ "tags": [
+  "conflitos de interesses",
+  "ações",
+  "transparência",
+  "registo de escusas",
+  "abuso de informação"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

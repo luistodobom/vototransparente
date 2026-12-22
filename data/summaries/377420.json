@@ -1,0 +1,43 @@
+{
+ "short_title": "Advogados: assistência a filho, luto e interrupção da gravidez",
+ "summary": "O projeto do LIVRE altera o Decreto-Lei n.º 131/2009 e o Código de Processo Civil. Permite aos advogados adiar atos para assistência a filho doente ou acidentado: até 30 dias por ano (ou durante a hospitalização) para menores de 12 anos ou filhos com deficiência ou doença crónica, e até 15 dias para os restantes, com um dia extra por cada filho além do primeiro. Alarga o luto até 20 dias nos casos mais próximos, prevê 14 a 30 dias por interrupção da gravidez, permite suspender prazos penais até 60 dias na maternidade ou paternidade e suspender a instância civil até 60 dias por assistência a filho ou interrupção da gravidez.",
+ "key_points": [
+  "Adiamento de atos até 30 dias anuais por assistência a filho menor de 12 anos, com deficiência ou doença crónica, e até 15 dias para outros filhos.",
+  "Adiamento entre 14 e 30 dias após interrupção da gravidez, incluindo perda gestacional.",
+  "Luto de até 20 dias por falecimento de cônjuge, unido de facto, filho ou enteado.",
+  "Suspensão de prazos penais até 60 dias na maternidade ou paternidade, reduzida para 30 em processos urgentes e excluída com arguidos presos.",
+  "Suspensão da instância civil até 60 dias, decidida em 24 horas sem ouvir a parte contrária e sem recurso."
+ ],
+ "plain_language": "O LIVRE quer que os advogados possam adiar o trabalho num processo quando um filho adoece ou tem um acidente, quando há uma interrupção ou perda da gravidez e durante mais tempo de luto. Quando têm um filho, poderiam também parar alguns prazos em processos-crime. O objetivo é aproximar a sua proteção da dos outros trabalhadores.",
+ "context": "O LIVRE afirma que, mais de quinze anos após o diploma de 2009, continuam sem resposta situações como a doença ou acidente de um filho e a interrupção da gravidez. Invoca a proteção constitucional da família, o Código do Trabalho como referência e preocupações do Bastonário da Ordem dos Advogados.",
+ "analysis": "Cobre lacunas concretas, com limites anuais, regras de aplicação no tempo e exclusões para casos com prejuízo grave. A redação tem problemas: a alínea a) do luto atribui 20 dias a todos os parentes de 1.º grau em linha reta, esvaziando a alínea b) de cinco dias, ao contrário do que diz a exposição; há remissões para o n.º 2 onde parece pretender-se o n.º 5. Não cobre a doença do próprio advogado e a decisão sem contraditório nem recurso pode atrasar processos.",
+ "fiscal_impact": {
+  "direction": "neutro",
+  "explanation": "Altera regras processuais, sem criar prestações nem despesa pública direta; o texto não apresenta estimativas."
+ },
+ "affected": [
+  "advogados",
+  "filhos de advogados",
+  "partes em processos judiciais",
+  "tribunais"
+ ],
+ "categories": [
+  "justica",
+  "familia",
+  "trabalho"
+ ],
+ "tags": [
+  "advogados",
+  "assistência a filho",
+  "luto",
+  "interrupção da gravidez",
+  "prazos processuais"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

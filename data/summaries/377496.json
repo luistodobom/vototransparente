@@ -1,0 +1,41 @@
+{
+ "short_title": "Sede para a Academia de Amadores de Música e pagamentos ao ensino artístico",
+ "summary": "O Bloco de Esquerda propõe recomendar ao Governo que, com a Câmara de Lisboa, garanta instalações definitivas e adequadas para a Academia de Amadores de Música, comparticipando obras e assegurando a continuidade das aulas. Pede que imóveis públicos devolutos ou subutilizados sejam cedidos a escolas artísticas e instituições culturais sem fins lucrativos em condições não especulativas. Quanto ao ensino artístico especializado, recomenda o pagamento imediato das verbas vencidas, com juros, a proteção das escolas perante a Segurança Social e o Fisco, um calendário que garanta financiamento antes do ano letivo, a revisão do modelo de financiamento e um plano de alargamento da rede pública e do ensino articulado, com materiais gratuitos.",
+ "key_points": [
+  "Garantir instalações definitivas para a Academia, com comparticipação nas obras.",
+  "Disponibilizar imóveis do Estado sem uso a escolas artísticas e instituições culturais.",
+  "Pagar de imediato, com juros, as verbas em atraso dos contratos de patrocínio.",
+  "Fixar calendários de concursos e pagamentos antes de cada ano letivo.",
+  "Alargar o ensino artístico público e articulado, incluindo materiais gratuitos."
+ ],
+ "plain_language": "Uma escola de música de Lisboa, fundada em 1884, pode ficar sem sede porque a renda subiu muito. O Bloco pede ao Governo que ajude a encontrar um espaço definitivo, que pague a tempo o que deve às escolas de música e dança com contrato com o Estado e que alargue este tipo de ensino. É uma recomendação.",
+ "context": "O Bloco refere o aumento da renda de 542 para 3 728 euros, a saída até, no máximo, ao final de 2026/2027, o falhanço da compra de um imóvel do Estado e atrasos nos pagamentos, com dívidas denunciadas pela Academia de Almada e pela Metropolitana.",
+ "analysis": "Junta uma solução para um caso urgente a problemas estruturais de financiamento do setor, com medidas verificáveis sobre pagamentos e calendários. Não indica onde ficaria a Academia, o custo das obras ou um prazo para a solução. A comparticipação estatal a uma entidade privada exigiria critérios que evitem tratamento desigual face a outras escolas. A revisão do financiamento e o alargamento da rede pública são formulados em termos gerais, sem estimativa de despesa. Como resolução, não obriga o Governo.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "Obras, juros de mora, materiais gratuitos e alargamento da oferta aumentariam a despesa; o texto não quantifica esses encargos."
+ },
+ "affected": [
+  "Academia de Amadores de Música",
+  "alunos do ensino artístico especializado",
+  "professores e trabalhadores",
+  "escolas de ensino artístico"
+ ],
+ "categories": [
+  "educacao",
+  "cultura"
+ ],
+ "tags": [
+  "ensino artístico",
+  "academia de amadores de música",
+  "contratos de patrocínio",
+  "património público"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

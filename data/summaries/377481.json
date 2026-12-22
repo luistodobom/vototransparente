@@ -1,0 +1,42 @@
+{
+ "short_title": "Salvaguardar a Academia de Amadores de Música em Lisboa",
+ "summary": "Projeto de Resolução do LIVRE que recomenda ao Governo um memorando de entendimento com a Câmara Municipal de Lisboa e a Academia de Amadores de Música para a instalação desta na antiga escola de São Sebastião da Pedreira, definindo a participação do Estado no financiamento das obras. Antes disso, o LNEC deve atualizar a avaliação estrutural do edifício e estimar os custos. Pede ainda uma solução transitória para não interromper as aulas, a consulta aos municípios sobre imóveis da ESTAMO sem possibilidade de uso habitacional e o inventário e salvaguarda do espólio da Academia. Não é vinculativo.",
+ "key_points": [
+  "Memorando entre Governo, Câmara de Lisboa e Academia, com participação do Estado no custo das obras.",
+  "Atualização pelo LNEC do diagnóstico estrutural e da estimativa de custos do edifício.",
+  "Solução transitória de instalações até à conclusão das obras, se necessário em património público.",
+  "A ESTAMO deve consultar municípios sobre imóveis sem possibilidade de reconversão habitacional para fins de interesse público.",
+  "Inventariar e preservar o espólio documental, artístico e memorial através do Património Cultural, I.P."
+ ],
+ "plain_language": "A Academia de Amadores de Música, escola fundada em 1884, tem de sair da sede no Chiado porque a renda subiu muito. A Câmara de Lisboa encontrou outro edifício, mas precisa de grandes obras. O LIVRE pede ao Governo que ajude a pagar essas obras, garanta um local provisório para as aulas e proteja o arquivo histórico da escola.",
+ "context": "Segundo o LIVRE, a renda passou de 542 para 3728 euros mensais e falhou a compra de um edifício na Avenida de Berna à ESTAMO. A nova localização, anunciada a 2 de dezembro de 2026, exige obras estruturais, sem estarem definidos o custo, o financiamento nem a solução até ao fim das obras.",
+ "analysis": "A iniciativa identifica lacunas concretas (custos, obras e período transitório) e prevê um diagnóstico técnico antes de assumir compromissos, o que é prudente, até porque uma inspeção de 2018 apontou problemas de fundações. Falta, porém, um limite ou critério para a participação do Estado e um prazo, e a exigência de avaliação prévia pode atrasar o memorando. Apoiar uma entidade privada em particular pode levantar questões de igualdade face a outras escolas artísticas. A recomendação sobre imóveis da ESTAMO vai além do caso da Academia.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "Prevê participação do Estado no financiamento das obras, sem montante definido no texto."
+ },
+ "affected": [
+  "alunos e professores da Academia de Amadores de Música",
+  "escolas com ensino articulado em Lisboa",
+  "Câmara Municipal de Lisboa",
+  "ESTAMO"
+ ],
+ "categories": [
+  "cultura",
+  "educacao",
+  "territorio"
+ ],
+ "tags": [
+  "academia de amadores de música",
+  "ensino artístico",
+  "património público",
+  "lisboa"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}

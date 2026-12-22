@@ -1,0 +1,40 @@
+{
+ "short_title": "Valorizar os Bombeiros Sapadores e reconhecer a profissão como de risco",
+ "summary": "Projeto de Resolução, não vinculativo, que recomenda ao Governo que, em diálogo com as organizações representativas dos trabalhadores e com a Associação Nacional dos Municípios Portugueses, reveja o Estatuto de Pessoal dos Bombeiros Profissionais da Administração Local. Propõe atualizar tabelas salariais e suplementos, baixar a idade de aposentação para os 55 anos ou 36 anos de serviço, dispensar de turnos e do socorro operacional quem tenha 40 anos de serviço e criar um sistema de avaliação sem quotas. Recomenda ainda o reconhecimento da profissão de risco, penosidade e desgaste rápido, a regulamentação autónoma de subsídios e suplementos e a transferência de verbas para os municípios.",
+ "key_points": [
+  "Atualizar e valorizar as tabelas salariais e os suplementos remuneratórios.",
+  "Rever a aposentação para os 55 anos de idade ou 36 anos de serviço.",
+  "Dispensar de turnos e do serviço operacional de socorro os trabalhadores com 40 anos de serviço.",
+  "Reconhecer risco, penosidade e desgaste rápido, com reforma antecipada, suplemento próprio e mudança de funções operacionais após os 50 anos.",
+  "Transferir verbas para os municípios assegurarem as medidas."
+ ],
+ "plain_language": "O PCP pede ao Governo que melhore as condições dos bombeiros sapadores, que são bombeiros profissionais ligados às autarquias. Quer que ganhem mais, que a profissão seja considerada de risco e de grande desgaste, que possam reformar-se mais cedo e deixar as funções operacionais a partir de certa idade. Como se trata de uma recomendação, o Governo não é obrigado a segui-la.",
+ "context": "O PCP argumenta que os Bombeiros Sapadores exercem uma missão exigente e penosa, com riscos para a saúde e a vida, causando desgaste acelerado, sem que a profissão seja reconhecida como de risco nem devidamente remunerada. Refere expectativas transmitidas pelas organizações sindicais.",
+ "analysis": "A iniciativa identifica medidas concretas e prevê diálogo com sindicatos e municípios, além de acautelar a transferência de verbas, evitando que o encargo recaia apenas sobre as autarquias. Não apresenta, porém, qualquer estimativa de custos, número de abrangidos ou calendário. A aposentação aos 55 anos ou com 36 anos de serviço terá impacto no sistema de pensões e na renovação dos efetivos, não analisado. A redação não esclarece como se articulam a reforma antecipada, a mudança de funções aos 50 anos e a dispensa aos 40 anos de serviço. Não sendo vinculativa, o efeito depende do Governo.",
+ "fiscal_impact": {
+  "direction": "aumenta_despesa",
+  "explanation": "A aplicação das recomendações implicaria mais despesa com salários, suplementos, pensões antecipadas e transferências para os municípios. O texto não quantifica montantes."
+ },
+ "affected": [
+  "bombeiros sapadores",
+  "municípios"
+ ],
+ "categories": [
+  "trabalho",
+  "seguranca",
+  "administracao"
+ ],
+ "tags": [
+  "bombeiros sapadores",
+  "profissão de risco",
+  "aposentação",
+  "suplementos remuneratórios"
+ ],
+ "document_matches_title": true,
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "prompt_version": 1,
+  "generated": "2026-12-22",
+  "source": "pdf"
+ }
+}
