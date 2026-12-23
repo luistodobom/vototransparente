@@ -274,13 +274,13 @@
   }
  },
  "sources": {
-  "generated": "2026-12-22T18:13Z",
+  "generated": "2026-12-23T12:32Z",
   "files": [
    {
     "label": "Iniciativas — XIV Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
     "file": "IniciativasXIV.json",
-    "retrieved": "2026-11-25T20:24Z",
+    "retrieved": "2026-11-26T15:30Z",
     "bytes": 49412703,
     "sha256": "fcabddf205957c4c38a9577044bf27811bddf1bbd4f025069dbd6328a2b746e4"
    },
@@ -288,7 +288,7 @@
     "label": "Informação Base — deputados da XIV Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
     "file": "InformacaoBaseXIV.json",
-    "retrieved": "2026-11-25T22:09Z",
+    "retrieved": "2026-11-26T15:32Z",
     "bytes": 566027,
     "sha256": "33df8d95d40d9f090a3d5da333ef04a15349ec8befaecc2d316656857bcbdb3c"
    },
@@ -304,7 +304,7 @@
     "label": "Iniciativas — XV Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
     "file": "IniciativasXV.json",
-    "retrieved": "2026-11-25T20:24Z",
+    "retrieved": "2026-11-26T15:31Z",
     "bytes": 98959694,
     "sha256": "cf8496972c124aa7c60e7dbcd1e0072d5ed5154ce8f597172e12b7968197a2e7"
    },
@@ -312,7 +312,7 @@
     "label": "Informação Base — deputados da XV Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
     "file": "InformacaoBaseXV.json",
-    "retrieved": "2026-11-25T22:09Z",
+    "retrieved": "2026-11-26T15:32Z",
     "bytes": 530791,
     "sha256": "6a5d10edcd1acd935592260f0924f6bec2b3e6df5c0d2fae6b589d648ccb5cde"
    },
@@ -320,7 +320,7 @@
     "label": "Iniciativas — XVI Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
     "file": "IniciativasXVI.json",
-    "retrieved": "2026-11-25T20:24Z",
+    "retrieved": "2026-11-26T15:31Z",
     "bytes": 65148613,
     "sha256": "3800c68593577f53fc1a471969f038ea2737feb096a00116d02cf75a0aaea48a"
    },
@@ -328,7 +328,7 @@
     "label": "Informação Base — deputados da XVI Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
     "file": "InformacaoBaseXVI.json",
-    "retrieved": "2026-11-25T22:09Z",
+    "retrieved": "2026-11-26T15:32Z",
     "bytes": 600300,
     "sha256": "becc7b4c5af04bfa7a01f3c633a0518bcec8bedf700fce0e8a264e130e620dba"
    },
@@ -336,23 +336,23 @@
     "label": "Iniciativas — XVII Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAIniciativas.aspx",
     "file": "IniciativasXVII.json",
-    "retrieved": "2026-12-22T18:06Z",
-    "bytes": 109557474,
-    "sha256": "69153001524cee07335959436c7f71388f795a78c8aa8cea791e8fdd6e2e9a30"
+    "retrieved": "2026-12-23T12:32Z",
+    "bytes": 107236267,
+    "sha256": "8f4c159563406bd8936e42816699938af3ea23dcd57e55f5188aed83100752bb"
    },
    {
     "label": "Informação Base — deputados da XVII Legislatura (dados abertos)",
     "page": "https://www.parlamento.pt/Cidadania/Paginas/DAInformacaoBase.aspx",
     "file": "InformacaoBaseXVII.json",
-    "retrieved": "2026-12-22T18:06Z",
+    "retrieved": "2026-12-23T12:32Z",
     "bytes": 566117,
-    "sha256": "39151905ca123f8591bca207293369d047a0d45a9df3e8067eb8267f446016c7"
+    "sha256": "b675c9bd8ff68a606e06303c466bcc52f876c2a3b9f256330072e894859bec18"
    },
    {
     "label": "Registo de presenças nas reuniões plenárias (634 reuniões)",
     "page": "https://www.parlamento.pt/DeputadoGP/Paginas/reunioesplenarias.aspx",
     "file": "attendance.json",
-    "retrieved": "2026-12-22T18:07Z",
+    "retrieved": "2026-12-23T12:32Z",
     "bytes": 2070839,
     "sha256": "d1fdf8517d1f834a533aa6554455833061a25b1b9322a28e6a33b250f900106d"
    }
