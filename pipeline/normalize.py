@@ -14,6 +14,7 @@ from collections import Counter
 from datetime import date
 
 from .config import LEGISLATURES, OPENDATA_DIR, PROCESSED, SCRAPED, SITE_DATA
+from .fetch_opendata import warn
 
 VOTE_KEYS = {"A Favor": "favor", "Contra": "contra", "Abstenção": "abstencao", "Ausência": "ausente"}
 
@@ -213,18 +214,41 @@ def _fill_unanimous(rows):
                 v["inferred"] = True
 
 
-MAX_SHRINK = 0.01  # voted initiatives do not disappear; tolerate only small corrections
+MAX_SHRINK = 0.01  # voted initiatives do not disappear; tolerate only small corrections (at least 2 per session)
+EXPORT_ONLY = ("summary", "typeSlug", "keyVoteId", "status", "categories", "docUrl")  # added by export_site
 
 
-def check_not_truncated(rows: list[dict]) -> None:
-    """Stop if a legislature lost initiatives compared with the published site data: the Parliament sometimes
-    serves an incomplete dump (Dec 2026: ~105 of ~1650), which must not be published."""
+def published_rows() -> list[dict]:
     published = SITE_DATA / "initiatives.json"
-    if not published.exists():
-        return
-    old = Counter(r["leg"] for r in json.loads(published.read_text()))
-    new = Counter(r["leg"] for r in rows)
-    bad = [f"{leg}: {n} -> {new[leg]}" for leg, n in old.items() if new[leg] < n * (1 - MAX_SHRINK)]
+    return json.loads(published.read_text()) if published.exists() else []
+
+
+def missing_sessions(leg: str, data: list[dict], rows: list[dict], published: list[dict]) -> list[dict]:
+    """Published rows of the sessions that the open data no longer has at all.
+
+    The Parliament's file sometimes covers only the latest session (XVII since 26 Dec 2026; the XIV never got its
+    1st session back). The published rows hold everything `normalize_leg` produces, so they are carried over as they
+    are. A session that is only partly there is not touched: `check_not_truncated` stops the run."""
+    present = {str(i.get("IniSel")) for i in data}
+    have = {r["id"] for r in rows}
+    kept = []
+    for r in published:
+        if r["leg"] == leg and str(r["session"]) not in present and r["id"] not in have:
+            kept.append({**{k: v for k, v in r.items() if k not in EXPORT_ONLY}, "textUrl": r.get("docUrl")})
+    if kept:
+        sessions = ", ".join(sorted({str(r["session"]) for r in kept}))
+        warn(f"The Parliament's {leg} file has nothing from session {sessions}: keeping the {len(kept)} voted "
+             "initiatives already published. New votes on those initiatives are not picked up until it is back.")
+    return kept
+
+
+def check_not_truncated(rows: list[dict], published: list[dict]) -> None:
+    """Stop if a legislative session lost initiatives compared with the published site data: the Parliament
+    sometimes serves an incomplete dump (Dec 2026: ~105 of ~1650), which must not be published."""
+    old = Counter((r["leg"], str(r["session"])) for r in published)
+    new = Counter((r["leg"], str(r["session"])) for r in rows)
+    bad = [f"{leg} session {s}: {n} -> {new[leg, s]}" for (leg, s), n in old.items()
+           if n - new[leg, s] > max(2, n * MAX_SHRINK)]
     if bad:
         sys.exit(f"TRUNCATED open data, not publishing it (voted initiatives {'; '.join(bad)}). "
                  "Try again later; if the drop is real, rerun with --allow-shrink.")
@@ -232,6 +256,7 @@ def check_not_truncated(rows: list[dict]) -> None:
 
 def main():
     allrows = []
+    published = [] if "--allow-shrink" in sys.argv else published_rows()
     for leg in LEGISLATURES:
         data = json.loads((OPENDATA_DIR / f"Iniciativas{leg}.json").read_text())
         extra = SCRAPED / f"Iniciativas{leg}_s1.json"  # scraped 1st session (see fetch_xiv_session1)
@@ -243,10 +268,9 @@ def main():
         rows, parties = normalize_leg(leg, data)
         print(f"{leg}: {len(data)} initiatives, {len(rows)} with substantive votes, "
               f"{sum(len(r['votes']) for r in rows)} votes; parties={dict(parties.most_common())}")
-        allrows.extend(rows)
+        allrows.extend(rows + missing_sessions(leg, data, rows, published))
     allrows.sort(key=lambda r: r["lastVoteDate"] or "", reverse=True)
-    if "--allow-shrink" not in sys.argv:
-        check_not_truncated(allrows)
+    check_not_truncated(allrows, published)
     (PROCESSED / "initiatives.json").write_text(json.dumps(allrows, ensure_ascii=False, separators=(",", ":")))
     print(f"wrote {len(allrows)} initiatives")
 

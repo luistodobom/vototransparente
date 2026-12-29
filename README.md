@@ -104,8 +104,11 @@ which hosts the open-data files, does not. When `www` is refused, the run shows 
 - plenary attendance and the texts (hence AI descriptions) of new initiatives, which only `www` has, wait for the next
   `make update`.
 
-The run stops with `BLOCKED` if there is no known link, and with `TRUNCATED` when the Parliament serves an incomplete
-dump. Running the workflow on a branch other than `main` is a dry run: no Gemini, no commit, no deploy.
+When the Parliament's file has nothing at all from an earlier session (XVII since 26 Dec 2026: only the 2nd session), the
+votes of that session already published are kept, with a warning; new votes on its initiatives are not picked up until the
+file is complete again.
+
+The run stops with `BLOCKED` if there is no known link, and with `TRUNCATED` when a session is only partly in the file. Running the workflow on a branch other than `main` is a dry run: no Gemini, no commit, no deploy.
 
 To refresh from your own computer instead (same steps, then commit and push; `deploy.yml` picks it up):
 
