@@ -907,6 +907,20 @@
  },
  "XVII": {
   "votes": {
+   "BE": {
+    "favor": 1304,
+    "total": 1708,
+    "winning": 731,
+    "abstencao": 180,
+    "contra": 224
+   },
+   "CDS-PP": {
+    "favor": 498,
+    "total": 1763,
+    "winning": 1300,
+    "contra": 958,
+    "abstencao": 307
+   },
    "CH": {
     "favor": 1060,
     "total": 1768,
@@ -914,33 +928,12 @@
     "abstencao": 410,
     "contra": 298
    },
-   "L": {
-    "favor": 1275,
+   "IL": {
+    "favor": 794,
     "total": 1767,
-    "winning": 723,
-    "contra": 186,
-    "abstencao": 306
-   },
-   "PCP": {
-    "favor": 941,
-    "total": 1765,
-    "winning": 623,
-    "abstencao": 463,
-    "contra": 361
-   },
-   "BE": {
-    "favor": 1304,
-    "total": 1708,
-    "winning": 731,
-    "contra": 224,
-    "abstencao": 180
-   },
-   "PAN": {
-    "favor": 1432,
-    "total": 1714,
-    "winning": 733,
-    "abstencao": 176,
-    "contra": 106
+    "winning": 1020,
+    "contra": 513,
+    "abstencao": 460
    },
    "JPP": {
     "favor": 1540,
@@ -949,33 +942,40 @@
     "abstencao": 155,
     "contra": 60
    },
-   "PSD": {
-    "contra": 1060,
-    "total": 1768,
-    "winning": 1369,
-    "favor": 464,
-    "abstencao": 244
-   },
-   "IL": {
-    "contra": 513,
+   "L": {
+    "favor": 1275,
     "total": 1767,
-    "winning": 1020,
-    "favor": 794,
-    "abstencao": 460
+    "winning": 723,
+    "abstencao": 306,
+    "contra": 186
    },
-   "CDS-PP": {
-    "contra": 958,
-    "total": 1763,
-    "winning": 1300,
-    "favor": 498,
-    "abstencao": 307
+   "PAN": {
+    "favor": 1432,
+    "total": 1714,
+    "winning": 733,
+    "abstencao": 176,
+    "contra": 106
+   },
+   "PCP": {
+    "favor": 941,
+    "total": 1765,
+    "winning": 623,
+    "abstencao": 463,
+    "contra": 361
    },
    "PS": {
-    "abstencao": 535,
+    "favor": 961,
     "total": 1767,
     "winning": 915,
-    "contra": 271,
-    "favor": 961
+    "abstencao": 535,
+    "contra": 271
+   },
+   "PSD": {
+    "favor": 464,
+    "total": 1768,
+    "winning": 1369,
+    "contra": 1060,
+    "abstencao": 244
    }
   },
   "agreement": {
@@ -1161,51 +1161,11 @@
    }
   },
   "authored": {
-   "JPP": {
-    "total": 67,
-    "rejeitado": 40,
-    "aprovado": 27
-   },
-   "L": {
-    "total": 251,
-    "rejeitado": 172,
-    "aprovado": 73,
-    "em_curso": 6
-   },
-   "BE": {
-    "total": 175,
-    "rejeitado": 146,
-    "aprovado": 27,
-    "em_curso": 2
-   },
-   "PSD": {
-    "total": 70,
-    "aprovado": 60,
-    "em_curso": 9,
-    "rejeitado": 1
-   },
-   "IL": {
-    "total": 118,
-    "aprovado": 41,
-    "rejeitado": 67,
-    "em_curso": 10
-   },
-   "PCP": {
-    "total": 152,
-    "rejeitado": 113,
-    "aprovado": 35,
-    "em_curso": 4
-   },
    "CH": {
     "total": 324,
-    "aprovado": 131,
     "rejeitado": 179,
+    "aprovado": 131,
     "em_curso": 14
-   },
-   "CDS-PP": {
-    "total": 66,
-    "aprovado": 60,
-    "em_curso": 6
    },
    "PS": {
     "total": 182,
@@ -1213,16 +1173,56 @@
     "rejeitado": 60,
     "em_curso": 7
    },
+   "L": {
+    "total": 251,
+    "rejeitado": 172,
+    "aprovado": 73,
+    "em_curso": 6
+   },
+   "PCP": {
+    "total": 152,
+    "rejeitado": 113,
+    "aprovado": 35,
+    "em_curso": 4
+   },
    "PAN": {
     "total": 231,
-    "aprovado": 77,
     "rejeitado": 147,
+    "aprovado": 77,
     "em_curso": 7
+   },
+   "BE": {
+    "total": 175,
+    "aprovado": 27,
+    "rejeitado": 146,
+    "em_curso": 2
    },
    "Governo": {
     "total": 97,
     "aprovado": 83,
     "em_curso": 13,
+    "rejeitado": 1
+   },
+   "JPP": {
+    "total": 67,
+    "aprovado": 27,
+    "rejeitado": 40
+   },
+   "CDS-PP": {
+    "total": 66,
+    "aprovado": 60,
+    "em_curso": 6
+   },
+   "IL": {
+    "total": 118,
+    "aprovado": 41,
+    "rejeitado": 67,
+    "em_curso": 10
+   },
+   "PSD": {
+    "total": 70,
+    "aprovado": 60,
+    "em_curso": 9,
     "rejeitado": 1
    }
   }
